@@ -48,8 +48,9 @@ Matrix& Tokenizer::text_to_input(const std::string& text ) {
     Matrix new_input(d_seq, d_model);
     Matrix new_pe(d_seq, d_model);
 
-    size_t current_row = 0;
-    for(auto token: tokens ) {
+    size_t current_row = tokens.size() > this -> d_seq ? tokens.size() - this -> d_seq -1 : 0;
+    for(size_t i = current_row; i < tokens.size(); i++ ) {
+        std::string token = tokens[i];
         auto it = this -> dictionary.find(token);
         size_t token_index = 0;
         if (it != this -> dictionary.end() ) {
@@ -72,7 +73,7 @@ Matrix& Tokenizer::text_to_input(const std::string& text ) {
     }
     this -> input_token.push_back(new_input);
     this -> sequence.push_back(new_sequence);
-
+    
     Matrix::gema(new_input, this -> postional_encoding, new_pe);
 
     new_pe *= sqrt(float(this -> d_seq) );
@@ -123,5 +124,16 @@ void Tokenizer::step() {
     this -> adam.step(this -> d_embeddings);
 };
 
+float Tokenizer::squared_gradient_sum() {
+    return this -> d_embeddings.squared_sum();
+};
+void Tokenizer::apply_scale(float f) {
+    this -> d_embeddings *= f;
+};
 
+void Tokenizer::pop_last() {
+    this -> sequence.pop_back();
+    this -> input_token.pop_back();
+    this -> input_token_pe.pop_back();
+}
 #endif

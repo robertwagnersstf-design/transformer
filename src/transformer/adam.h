@@ -14,6 +14,8 @@ class Adam {
 public:
     Matrix d_w, m, v;
     int t = 0;
+    float alpha = ALPHA;
+    
     Adam(size_t r, size_t c);
     void step();
     void step(Matrix& d_w);

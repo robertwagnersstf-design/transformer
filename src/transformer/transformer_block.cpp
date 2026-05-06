@@ -75,4 +75,20 @@ void TransformerBlock::step() {
     this -> ln_attention.step();
     this -> mha.step();
 }
+
+float TransformerBlock::squared_gradient_sum() {
+    return  this -> ln_ffn      .squared_gradient_sum() +
+            this -> final       .squared_gradient_sum() +
+            this -> expansion   .squared_gradient_sum() +
+            this -> ln_attention.squared_gradient_sum() +
+            this -> mha         .squared_gradient_sum() ;
+}
+
+void TransformerBlock::apply_scale(float f) {
+    this -> ln_ffn      .apply_scale(f);
+    this -> final       .apply_scale(f);
+    this -> expansion   .apply_scale(f);
+    this -> ln_attention.apply_scale(f);
+    this -> mha         .apply_scale(f);
+}
 #endif

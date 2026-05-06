@@ -43,7 +43,7 @@ Matrix&  FeedForward::backward(Matrix& gradient) {
     if( this -> activate )
         this -> net.leaky_relu_backward(this -> d_net);
     else 
-        this -> net.copy(this -> d_net);
+        this -> net.value_init(1.f);
 
     Matrix::ewmm(this -> d_net, gradient, this -> err);
 
@@ -68,6 +68,14 @@ void FeedForward::learn() {
 void FeedForward::step() {
     this -> adam.step(this ->d_w);   
     this -> adam_b.step(this -> d_bias);
+};
+
+float FeedForward::squared_gradient_sum() {
+    return this -> d_w.squared_sum() + this -> d_bias.squared_sum();
+};
+void FeedForward::apply_scale(float f) {
+    this -> d_w *= f;
+    this -> d_bias *= f;
 };
 
 #endif

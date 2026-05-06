@@ -28,7 +28,7 @@ public:
     void learn();
     void step();
 
-    void squared_gradient_sum();
+    float squared_gradient_sum();
     void apply_scale(float f);
 };
 

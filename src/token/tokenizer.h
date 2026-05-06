@@ -21,6 +21,7 @@ public:
     Adam adam;
     const size_t dict_size, d_model, d_seq;
     dict_type dictionary;
+    
     std::vector<std::string> words;
     std::vector<std::vector<size_t>> sequence;
 
@@ -34,6 +35,10 @@ public:
     void backwards(Matrix & gradient, size_t seq_idx);
     void learn();
     void step();
+    float squared_gradient_sum();
+    void apply_scale(float f);
+
+    void pop_last();
 };
 
 

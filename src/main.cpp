@@ -286,9 +286,30 @@ int main() {
     tr.model[1].mha.adam_bq.m.print("AdamBQ expansion learned");
     tr.lm_head.adam.m.print("LM Head expansion learned");
     tr.model[1].ln_ffn.adam_beta.m.print("LM Head expansion learned");
+    std::string sentence {"Und bist du nicht willig so brauch ich Gewalt #"};
+    std::vector<std::string> chars =  {"U","n","d","b","i","s","t","u", "c","h","w","l","g","o","r","a", "G","e","w", " "}; 
+    Transformer tr_test(sentence.size() + 3, 32, 8, 6, chars, EmbeddingType::ByCharacter);
+    tr_test.save_model("/workspaces/DevC/models/goethe/goethe");
+    tr_test.training_loop({sentence});
 
-    Transformer tr_test(11, 6, 2, 2, {"Und", "bist", "du", "nicht", "willig", "so", "brauch", "ich", "Gewalt"}, EmbeddingType::ByWord);
-    tr_test.training_loop({"Und bist du nicht willig so brauch ich Gewalt #"});
+    //std::string start_string = "Und bist du nicht willig";
+    //std::string curr_word = tr_test.predict_word(start_string);
+    //std::cout <<"\n\nFull Prediction:" << start_string;
 
+    //while(curr_word != "#" && run < sentence.size() - start_string.size() ) {
+    //    start_string += curr_word;
+    //    std::cout << curr_word;
+    //    curr_word = tr_test.predict_word(start_string);
+    //}
+    tr_test.save_model("/workspaces/DevC/models/goethe/goethe");
+
+    Transformer loaded_model = Transformer::load_model("/workspaces/DevC/models/goethe/goethe");
+    std::cout << "\n";
+
+    std::cout << tr_test     .generate_text("Und bist du nicht willig") << "\n";
+    std::cout << loaded_model.generate_text("Und bist du nicht willig") << "\n";
+
+    tr_test     .lm_head.probs_cache.print("Old Props");
+    loaded_model.lm_head.probs_cache.print("New Props");
     return 0;
 }

@@ -339,6 +339,15 @@ void Matrix::clip_gradients() {
     }
 };
 
+float Matrix::squared_sum() {
+    double sum_sq = 0.0f;
+    // 1. Berechne die L2-Norm (Euklidische Länge)
+    for (size_t i = 0; i < rows * cols; i++) {
+        sum_sq += (*this -> data)[i] * (*this -> data)[i];
+    }
+    return float(sum_sq);
+};
+
  Matrix Matrix::copy() {
    Matrix m( this -> rows, this -> cols );
    m.transposed = this -> transposed;
@@ -394,5 +403,23 @@ void Matrix::clip_gradients() {
     }
     std::cout << std::endl;
  }
+
+ void Matrix::save(std::ostream& out) {
+    out.write(reinterpret_cast<const char*>(&rows), sizeof(rows));
+    out.write(reinterpret_cast<const char*>(&cols), sizeof(cols));
+    out.write(reinterpret_cast<const char*>(data->data()), data->size() * sizeof(float));
+};
+
+void Matrix::load(std::istream& in) {
+    size_t r, c;
+    in.read(reinterpret_cast<char*>(&r), sizeof(r));
+    in.read(reinterpret_cast<char*>(&c), sizeof(c));
+
+    if (r != rows || c != cols) {
+        throw std::runtime_error("Matrix dimension mismatch during load!");
+    }
+
+    in.read(reinterpret_cast<char*>(data->data()), data->size() * sizeof(float));
+}
 
  #endif

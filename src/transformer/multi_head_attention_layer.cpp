@@ -196,6 +196,7 @@ Matrix& MultiHeadAttention::backward_mha(Matrix & gradient) {
         ++head;
     }
 
+
     this -> cache.input.transpose();
     Matrix::gemm(this -> cache.input, this -> d_q, this -> d_wq);
     Matrix::gemm(this -> cache.input, this -> d_k, this -> d_wk);
@@ -241,7 +242,6 @@ void MultiHeadAttention::apply_backward_attention(Matrix& s_q, Matrix& s_k, Matr
     float scale = 1.0f / std::sqrt(static_cast<float>(this -> d_model/this->heads) );
     // apply the scale since f'(a*f(b)) -> a*f'(b) 
     d_score *= scale;
-    //d_score.clip_gradients();
 
     // now just transfer it through our s_q * s_k, to get their errors
     Matrix::gemm(d_score, s_k, sd_q);
@@ -272,5 +272,28 @@ void MultiHeadAttention::step() {
     this -> adam_bv .step(this -> d_bv);
 };
 
+float MultiHeadAttention::squared_gradient_sum() {
+    return this->d_wq.squared_sum() +
+           this->d_wk.squared_sum() +
+           this->d_wv.squared_sum() +
+           this->d_bq.squared_sum() +
+           this->d_bk.squared_sum() +
+           this->d_bv.squared_sum() +
+           this->d_w0.squared_sum() +
+           this->d_bw0.squared_sum();
+}
+
+void MultiHeadAttention::apply_scale(float f) {
+    this->d_wq  *= f;
+    this->d_wk  *= f;
+    this->d_wv  *= f;
+    this->d_bq  *= f;
+    this->d_bk  *= f;
+    this->d_bv  *= f;
+
+    // Output Projection
+    this->d_w0  *= f;
+    this->d_bw0 *= f;
+}
 
 #endif

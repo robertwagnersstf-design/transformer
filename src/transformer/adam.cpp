@@ -20,7 +20,7 @@ void Adam::store(Matrix & d_w) {
 
 void Adam::step() {
     this -> d_w *= 1/BATCHSIZE;
-    this -> d_w.clip_gradients();
+    //this -> d_w.clip_gradients();
     this -> step_local();
     this -> d_w.zero_init();
 }
@@ -52,12 +52,15 @@ void Adam::learn(Matrix& w) {
     
     for(size_t i = 0; i < this -> m.rows; i++ ) {
         for(size_t j = 0; j < this -> m.cols; j++ ) {
-            float m = this -> m(i, j) * bc1;
+            float m = this -> m(i, j) * bc1 ;
             float v = this -> v(i, j) * bc2;
+            float weight_decay = 0.0001f;
+            w(i,j) -= weight_decay * w(i,j);
             //std::cout << "W: " << w(i,j) <<", delta: " << (m/(sqrt(v)+EPSILON) * ALPHA) <<"\n";
             w(i,j) -= m/(sqrt(v)+EPSILON) * ALPHA;
         }
     }
     this -> t++;
+    if(t%ALPHA_DECREASE_CTR == 0 ) this -> alpha *= .95;
 }
 #endif

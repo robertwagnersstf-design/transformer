@@ -35,7 +35,8 @@ Matrix&  LayerNormCache::backward(Matrix& gradient) {
     for(size_t j = 0; j < gradient.cols;  j++ ) {
         for(size_t i = 0; i < gradient.rows;  i++ ) {
             this -> d_beta (0,j) += gradient(i,j);
-            this -> d_gamma(0,j) += gradient(i,j) * this -> normalized_input(i,j); 
+            float unnorm = (this -> normalized_input(i,j) - this -> means[j] ) * this -> inv_stds[j];
+            this -> d_gamma(0,j) += gradient(i,j) * unnorm; 
         }
     }
     return this -> d_normalized_input;
@@ -49,6 +50,14 @@ void LayerNormCache::learn() {
 void LayerNormCache::step() {
     this -> adam_beta.step(this -> d_beta);
     this -> adam_gamma.step(this -> d_gamma);
+};
+
+float LayerNormCache::squared_gradient_sum() {
+    return this -> d_beta.squared_sum() + this -> d_gamma.squared_sum();
+};
+void LayerNormCache::apply_scale(float f) {
+    this -> d_gamma *= f;
+    this -> d_beta *= f;
 };
 
 #endif

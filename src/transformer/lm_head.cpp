@@ -34,6 +34,9 @@ Matrix& LMHead::backward(std::vector<size_t>&  target, Matrix& transformer_outpu
 
     for(size_t i = 0; i < target.size() - 1; i++ ) {
         this -> d_logits(i, target[i + 1]) -= 1.f;
+        //for(size_t j = 0; j < d_logits.cols; j++) {
+        //    this -> d_logits(i, j) /= float(d_logits.rows);
+        //}
     }
     this -> d_logits.transpose();
     Matrix::gemm(this -> d_logits, transformer_output, this -> d_embeddings );
@@ -54,5 +57,11 @@ void LMHead::step() {
     this -> adam.step( this -> d_embeddings);
 };
 
+float LMHead::squared_gradient_sum() {
+    return this -> d_embeddings.squared_sum();
+};
+void LMHead::apply_scale(float f) {
+    this -> d_embeddings *= f;
+};
 
 #endif

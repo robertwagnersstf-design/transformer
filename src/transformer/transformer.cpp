@@ -8,14 +8,16 @@ Transformer::Transformer(size_t d_seq                            ,
                          size_t d_heads                          ,  
                          size_t repetitions                      , 
                          std::vector<std::string> dictionary_list, 
-                         EmbeddingType type                      ) :
+                         EmbeddingType type                      ,
+                         std::string save_path                   ) :
             d_seq      (d_seq                               ),
             d_model    (d_model                             ),
             d_heads    (d_heads                             ),
             repetitions(repetitions                         ),
             tokenizer  (dictionary_list, d_model, d_seq,type),
             model      (                                    ),
-            lm_head    (this -> tokenizer.embeddings, d_seq ) {
+            lm_head    (this -> tokenizer.embeddings, d_seq ),
+            save_path  (save_path                           ){
     for(size_t i = 0; i < this -> repetitions; i++ ) {
         this -> model.push_back(TransformerBlock(d_seq, d_model, d_heads) );
     }
@@ -71,6 +73,26 @@ void Transformer::step() {
     this -> tokenizer.step();
 };
 
+void Transformer::global_norm_clipping() {
+    float global_sum = this -> lm_head.squared_gradient_sum();
+
+    for(int i = this -> repetitions - 1; i >= 0; i-- ) {
+        global_sum += this -> model[i].squared_gradient_sum();
+    }
+
+    global_sum += this -> tokenizer.squared_gradient_sum();
+
+    if (global_sum > GRADIENT_THRESHOLD) {
+        float scale = GRADIENT_THRESHOLD/sqrt(global_sum + EPSILON);
+        this -> lm_head.apply_scale(scale);
+
+        for(int i = this -> repetitions - 1; i >= 0; i-- ) {
+            this -> model[i].apply_scale(scale);
+        }
+        this -> tokenizer.apply_scale(scale);
+    }
+    
+};
 
 void Transformer::training_loop(const std::vector<std::string> & data) {
     size_t amnt = data.size();
@@ -85,16 +107,9 @@ void Transformer::training_loop(const std::vector<std::string> & data) {
     while(run) {
         this -> run(curr_run);
         this -> backprop(curr_run);
+        //this -> global_norm_clipping();
         this -> step();
         this -> learn();
-        //this -> model[0].mha.d_q.print("D_Q");
-        //this -> model[0].ln_attention.d_beta.print("Attention D_BETA");
-        //this -> model[0].ln_attention.d_gamma.print("Attention D_GAMMA");
-        //this -> model[0].expansion.d_error.print("D Error Expansion");
-        //this -> model[0].final.d_error.print("D Error Final");
-        //this -> model[0].ln_ffn.d_beta.print("FFN D_BETA");
-        //this -> model[0].ln_ffn.d_gamma.print("FFN D_GAMMA");
-        //this -> lm_head.d_embeddings.print("D_EMBEDDINGS"); 
         float loss = this -> calc_loss(this -> tokenizer.sequence[curr_run]);
         if( loss < best_loss ) {
             best_loss = loss;
@@ -102,10 +117,13 @@ void Transformer::training_loop(const std::vector<std::string> & data) {
         } else {
             run_count_last_loss_impr ++;
         }
-        if(loss < .2f ) {
+        if(loss < .45f ) {
             run = false;
+            this -> save_model(this -> save_path);
         }
-
+        if(curr_run % SAVE_FREQUENCY == 0 ) {
+            this -> save_model(this -> save_path);
+        }
         curr_run = (curr_run + 1) % amnt;
         this -> run_count++;
     }
@@ -118,7 +136,16 @@ void Transformer::training_loop(const std::vector<std::string> & data) {
 void Transformer::feed(std::string text ) {
     this -> tokenizer.text_to_input(text);
 };
-
+std::string Transformer::generate_text(std::string query) {
+    std::string curr_word = this -> predict_word(query);
+    size_t run = 0;
+    while(curr_word != "#" && run < 100 ) {
+        query += curr_word;
+        curr_word = this -> predict_word(query);
+        ++run;
+    }
+    return query;
+}
 std::string Transformer::predict_word(std::string text){
     this -> tokenizer.text_to_input(text);
     size_t new_indx = tokenizer.padding_start_index.size() - 1 ;
@@ -135,7 +162,7 @@ std::string Transformer::predict_word(std::string text){
             break; // Erstes Padding/Stop erreicht
         }
     }
-    this -> lm_head.probs_cache.print("Probs for " + text);
+    //this -> lm_head.probs_cache.print("Probs for " + text);
     size_t next_token_idx = this->predict(this->lm_head.probs_cache, last_valid_pos);
     return this->word_from_index(next_token_idx);
 }
@@ -148,9 +175,8 @@ void Transformer::test_result(Matrix& r) {
     }
 
     std::cout << "\n";
-    r.print("Props");
 
-    std::cout << "Prediction: Und ";
+    std::cout << "Prediction: ";
     for(size_t i = 0; i < r.rows; i++ ) {
         size_t token_index = this -> predict(r,i);
         std::string word = this -> word_from_index(token_index);
@@ -210,4 +236,82 @@ size_t Transformer::predict_k(Matrix& res, size_t k ) {
 std::string Transformer::word_from_index(size_t index) {
     return this -> tokenizer.words[index];
 }
+
+void Transformer::save_model(const std::string& filename) {
+    std::ofstream out_meta(filename +".meta");
+    if (!out_meta) throw std::runtime_error("Could not open file for saving! - " + filename );
+
+    std::ofstream out_model(filename +".model", std::ios::binary);
+    if (!out_model) throw std::runtime_error("Could not open file for saving!");
+
+    out_meta << this -> d_seq << "," << this -> d_heads << "," << this -> d_model<<  "," << this -> repetitions << "," << this -> tokenizer.embeddingtype <<"\n";
+    for (size_t i = 3; i < this -> tokenizer.words.size(); i++) { 
+        out_meta << this -> tokenizer.words[i].length() << " " << this -> tokenizer.words[i] << "\n";
+    }
+    out_meta.close();
+
+    this -> tokenizer.embeddings.save(out_model);
+    this -> tokenizer.adam.m.save(out_model);
+    this -> tokenizer.adam.v.save(out_model);
+
+    for(auto m: this -> model) {
+        m.ln_attention.beta.save(out_model);
+        m.ln_attention.gamma.save(out_model);
+        m.ln_attention.adam_beta.m.save(out_model);
+        m.ln_attention.adam_beta.v.save(out_model);
+        m.ln_attention.adam_gamma.m.save(out_model);
+        m.ln_attention.adam_gamma.v.save(out_model);
+
+        m.mha.w0.save(out_model);
+        m.mha.b_w0.save(out_model);
+        m.mha.adam_w0.m.save(out_model);
+        m.mha.adam_w0.v.save(out_model);
+        m.mha.adam_bw0.m.save(out_model);
+        m.mha.adam_bw0.v.save(out_model);
+
+        m.mha.w_k.save(out_model);
+        m.mha.b_k.save(out_model);
+        m.mha.adam_k.m.save(out_model);
+        m.mha.adam_k.v.save(out_model);
+        m.mha.adam_bk.m.save(out_model);
+        m.mha.adam_bk.v.save(out_model);
+        
+        m.mha.w_q.save(out_model);
+        m.mha.b_q.save(out_model);
+        m.mha.adam_q.m.save(out_model);
+        m.mha.adam_q.v.save(out_model);
+        m.mha.adam_bq.m.save(out_model);
+        m.mha.adam_bq.v.save(out_model);
+
+        m.mha.w_v.save(out_model);
+        m.mha.b_v.save(out_model);
+        m.mha.adam_v.m.save(out_model);
+        m.mha.adam_v.v.save(out_model);
+        m.mha.adam_bv.m.save(out_model);
+        m.mha.adam_bv.v.save(out_model);
+
+        m.expansion.w.save(out_model);
+        m.expansion.adam.m.save(out_model);
+        m.expansion.adam.v.save(out_model);
+        m.expansion.bias.save(out_model);
+        m.expansion.adam_b.m.save(out_model);
+        m.expansion.adam_b.v.save(out_model);
+
+        m.final.w.save(out_model);
+        m.final.adam.m.save(out_model);
+        m.final.adam.v.save(out_model);
+        m.final.bias.save(out_model);
+        m.final.adam_b.m.save(out_model);
+        m.final.adam_b.v.save(out_model);
+
+         m.ln_ffn.beta.save(out_model);
+         m.ln_ffn.gamma.save(out_model);
+         m.ln_ffn.adam_beta.m.save(out_model);
+         m.ln_ffn.adam_beta.v.save(out_model);
+         m.ln_ffn.adam_gamma.m.save(out_model);
+         m.ln_ffn.adam_gamma.v.save(out_model);
+    }
+}
+
+
 #endif

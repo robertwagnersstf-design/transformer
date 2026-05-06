@@ -3,6 +3,7 @@
 
 #include <vector>
 #include <iostream>
+#include <fstream>
 #include <random>
 #include <memory>
 #include "../consts.h"
@@ -57,12 +58,17 @@ public:
     void value_init(float val);
     void positional_encoding_init( );
     void clip_gradients();
+
+    float squared_sum();
+
     Matrix copy();
     Matrix copy(Matrix& m);
 
     std::vector<float> get_row(size_t row); 
 
     void set_row(size_t row, float value);
+    void save(std::ostream& out);
+    void load(std::istream& in);
     
     // static stuff
     static void gemm(const Matrix& a, const Matrix& b, Matrix& target ) {
