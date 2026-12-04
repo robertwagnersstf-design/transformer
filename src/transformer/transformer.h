@@ -120,7 +120,6 @@ public:
         in_meta.close();
 
         // 3. Den Transformer mit der Liste initialisieren
-        // Hier wird dein normaler Konstruktor aufgerufen
        Transformer model(d_s, d_m, d_h, d_r, vocab, t, filename);
        model.boundary_prefix = prefix;
 
