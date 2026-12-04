@@ -14,6 +14,7 @@ class LayerNormCache {
 public:
         Matrix normalized_input; 
         Matrix d_normalized_input; 
+        Matrix x_hat;
         Matrix gamma,beta;
         Matrix d_gamma,d_beta;
         Adam adam_gamma, adam_beta;

@@ -20,10 +20,14 @@ public:
     Adam adam;
 
     std::vector<size_t> max_idx;
+    float inv_temperature = TEMPERATURE;   // Logits * inv_temperature beim Generieren
 
     LMHead(Matrix& embeddings, size_t d_seq );
+    LMHead( );
 
     Matrix& forward(Matrix& transformer_output);
+
+    Matrix& forward_predict(Matrix& transformer_output, std::vector<size_t>& already_seen);
 
     Matrix& backward(std::vector<size_t>&  target, Matrix& transformer_output);
 

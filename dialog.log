@@ -1,0 +1,4179 @@
+
+Preparing Tokens from text
+
+Done, found 6266 Token
+
+Building model for Dimensions 64 x 128 x 4 x 4
+Done
+
+Converting Text to Sequence
+
+Sequence of size 36067 created
+Printing Subsequence samples
+ihr naht euch wieder , schwankende gestalten , die frueh sich einst dem trueben blick gezeigt . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+vorspiel auf dem theater direktor . 
+vorspiel auf dem theater direktor . theatherdichter . 
+vorspiel auf dem theater direktor . theatherdichter . lustige person : <andere> ihr beiden , die ihr mir so oft , in not und truebsal , beigestanden , sagt , was ihr wohl in deutschen landen von unsrer unternehmung hofft ? ich wuenschte sehr der menge zu behagen , besonders weil sie lebt und leben laeßt . 
+theatherdichter . 
+
+Starting training. Input sequence  processed in shufflemode
+Grenzen ('<') im Text: 900
+
+-------  Loss of Run 64: 9.07409 - Smooth Loss: 95.4537--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: befinde herzen herzen befinde herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen cum herzen huete huete huete herzen verschafft verschafft hinausgekehrt hinausgekehrt hinausgekehrt hinausgekehrt hingeschmolzen herzen herzen vorueberruecken vorueberruecken hals eratmend eratmend eratmend eratmend vorueberruecken vorueberruecken vorueberruecken herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen herzen aug 
+ 
+Doing Generalizationtest with new Sequence
+ueberirdische ueberirdische nie sakramente sind altmayer herzen abend abend gehen unhoefliches weinstock ueberirdische herzen goettergleichen abend wann zofe deckt cum verschafft ergeben ueberirdische ueberirdische wann keinen verschafft verschafft hinausgekehrt hingeschmolzen zofe wann altmayer ergeben abend erquickendem kauz kauz altmayer meinung ueberirdische erdensoehne vorueberruecken goettergleichen pflug rock ueberirdische ueberirdische reitet wann zofe pflug abend meinung reitet goettergleichen goettergleichen pflug ueberirdische ueberirdische reitet haelse goettergleichen pflug
+
+-------  Loss of Run 128: 8.61668 - Smooth Loss: 9.05122--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: befinde befinde befinde befinde ueberirdische ueberirdische herzen zauberspiel ueberirdische herzen herzen ueberirdische ueberirdische abend abend abend abend ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische verschafft verschafft verschafft verschafft verschafft ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische abend ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische ueberirdische 
+ 
+Doing Generalizationtest with new Sequence
+, , ueberirdische hoere sucht sucht himmelsenge , , abend abend wann sucht ueberirdische , , abend wann und ueberirdische ueberirdische verschafft . wann , abend keinen verschafft verschafft hexenkueche wann , altmayer das bescheidne keinen kauz , ueberirdische ueberirdische hart sorge bescheidne , , ueberirdische verehren wann hexenkueche hexenkueche , abend verfluchtes burschen ueberirdische ueberirdische , , goettergleichen abend wann ueberirdische ueberirdische ,
+
+-------  Loss of Run 192: 8.38196 - Smooth Loss: 8.60495--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , und haelse verschafft verschafft , verschafft , verschafft , , , , wann , hexenkueche verfluchtes , , ueberirdische , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , hoere beherzt hexenkueche und , , sucht himmelsenge hoere , , , sucht . und abend , , ueberirdische . und abend , , , himmelsenge das das hexenkueche , , sorge . das hexenkueche , , ueberirdische hoere hart und , , , teile hexenkueche wann verfluchtes , , abend meinung burschen ueberirdische , , , wann . und ueberirdische ,
+
+-------  Loss of Run 256: 8.178 - Smooth Loss: 8.37176--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , , zu und . , , , sucht himmelsenge hoere , , , . und abend , , , . und abend , , , . das das und , , , . das hexenkueche sogleich , , , das . und , , , burschen hoere hexenkueche und , , , hoere manneswuerde . und , , , hoere . und
+
+-------  Loss of Run 320: 8.01147 - Smooth Loss: 8.16968--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , , zu . und , , , doch . und , , , verwirrenden . und , , , ! . und , , , das . und , , , das . und , , , das . und , , , ! . und , , , zu . und , , , zu . und , , , zu
+
+-------  Loss of Run 384: 7.89021 - Smooth Loss: 8.0054--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , , zu und . , , , doch und . , , , ! und . , , , ! und . , , , ! das . und , , , das . und , , , das . und , , , ! . und , , , zu . und , , , zu . und , , ,
+
+-------  Loss of Run 448: 7.71339 - Smooth Loss: 7.88136--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , zu und . doch , , , und . doch zu , , , . und das ! , , . und zu ! , , . und zu das , , . und doch ! , , . und , ! , , . und , ! zu , . und , , zu , . und , , zu ,
+
+-------  Loss of Run 512: 7.48684 - Smooth Loss: 7.70207--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , und . ! zu , , und . doch zu , , und . das ! , , und . . ! , , und das . doch , , und das . doch , , ! und . das , , ! und . doch , , ! und . doch , , ! und . doch , , ! und
+
+-------  Loss of Run 576: 7.35476 - Smooth Loss: 7.48023--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, und . ! , zu , und . doch das , , und . ! das , , und . ! ich , , und . ! das , , und . ! das , , und . ! das , , und . ! doch , , und . zu ! , , und . doch ! , , und . doch
+
+-------  Loss of Run 640: 7.20702 - Smooth Loss: 7.34738--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, . und ! ich zu , . und ! ich zu , . und ! , ich , . und ! . ich , , und ! . das doch , und ! . das doch , , ! . und das , , ! . und ich , , ! . und das , , ! . und zu , , !
+
+-------  Loss of Run 704: 7.13671 - Smooth Loss: 7.2035--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, . und ! ich zu , . und ! ich zu , . und ! ich das , . und ! ich . , , und ! ich . das , und ! ich . . , und ! ich das . , , ! und ich . , , ! und ich . , , ! und ich . . , !
+
+-------  Loss of Run 768: 6.82202 - Smooth Loss: 7.12098--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , . , . , . ! . . , , ! , . , , , , . , , , , , . . . . . . , . , . , . , . . , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! . ich und
+
+-------  Loss of Run 832: 6.98982 - Smooth Loss: 6.83041--------
+
+
+-------  Loss of Run 896: 6.77337 - Smooth Loss: 6.97899--------
+
+
+-------  Loss of Run 960: 6.69725 - Smooth Loss: 6.76956--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , ! , , , , , , , , , , , , , , , , , , , , , , , ich ich ! , , , . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! ich . und ? , ! ich . der und , ! ich .
+
+-------  Loss of Run 1024: 6.48027 - Smooth Loss: 6.6864--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , ich , , , . , , ! , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! . ich
+
+-------  Loss of Run 1088: 6.79542 - Smooth Loss: 6.49602--------
+
+
+-------  Loss of Run 1152: 6.48096 - Smooth Loss: 6.7797--------
+
+
+-------  Loss of Run 1216: 6.49923 - Smooth Loss: 6.48188--------
+
+
+Loading Model from /workspaces/DevC/models/faust_dialog/model
+64,4
+
+Building model for Dimensions 64 x 128 x 4 x 4
+Done
+
+Model loaded
+
+Converting Text to Sequence
+
+Sequence of size 36067 created
+Printing Subsequence samples
+ihr naht euch wieder , schwankende gestalten , die frueh sich einst dem trueben blick gezeigt . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+vorspiel auf dem theater direktor . 
+vorspiel auf dem theater direktor . theatherdichter . 
+vorspiel auf dem theater direktor . theatherdichter . lustige person : <andere> ihr beiden , die ihr mir so oft , in not und truebsal , beigestanden , sagt , was ihr wohl in deutschen landen von unsrer unternehmung hofft ? ich wuenschte sehr der menge zu behagen , besonders weil sie lebt und leben laeßt . 
+theatherdichter . 
+
+Starting training. Input sequence  processed in shufflemode
+Grenzen ('<') im Text: 900
+
+-------  Loss of Run 64: 6.57231 - Smooth Loss: 95.3286--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! . und
+
+-------  Loss of Run 128: 6.56598 - Smooth Loss: 6.57199--------
+
+
+-------  Loss of Run 192: 6.56414 - Smooth Loss: 6.56589--------
+
+
+-------  Loss of Run 256: 6.41 - Smooth Loss: 6.55643--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , ! , , , , ! , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! . ich und ? , ! . ich und , , ! . ich und , , ! . ich und nicht , ! . ich und der , ! . ich und der , ! . ich und , , ! . ich nicht , , ! . ich und , , ! . ich und , , ! . ich
+
+-------  Loss of Run 320: 6.46027 - Smooth Loss: 6.41251--------
+
+
+-------  Loss of Run 384: 6.41675 - Smooth Loss: 6.45809--------
+
+
+-------  Loss of Run 448: 6.36576 - Smooth Loss: 6.4142--------
+
+
+-------  Loss of Run 512: 6.43498 - Smooth Loss: 6.36922--------
+
+
+-------  Loss of Run 576: 6.42875 - Smooth Loss: 6.43467--------
+
+
+-------  Loss of Run 640: 6.31692 - Smooth Loss: 6.42316--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! .
+
+-------  Loss of Run 704: 6.37434 - Smooth Loss: 6.31979--------
+
+
+-------  Loss of Run 768: 6.34162 - Smooth Loss: 6.3727--------
+
+
+-------  Loss of Run 832: 6.45896 - Smooth Loss: 6.34749--------
+
+
+-------  Loss of Run 896: 6.34252 - Smooth Loss: 6.45314--------
+
+
+Loading Model from /workspaces/DevC/models/faust_dialog/model
+64,4
+
+Building model for Dimensions 64 x 128 x 4 x 4
+Done
+
+Model loaded
+
+Converting Text to Sequence
+
+Sequence of size 36067 created
+Printing Subsequence samples
+ihr naht euch wieder , schwankende gestalten , die frueh sich einst dem trueben blick gezeigt . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+vorspiel auf dem theater direktor . 
+vorspiel auf dem theater direktor . theatherdichter . 
+vorspiel auf dem theater direktor . theatherdichter . lustige person : <andere> ihr beiden , die ihr mir so oft , in not und truebsal , beigestanden , sagt , was ihr wohl in deutschen landen von unsrer unternehmung hofft ? ich wuenschte sehr der menge zu behagen , besonders weil sie lebt und leben laeßt . 
+theatherdichter . 
+
+Starting training. Input sequence  processed in shufflemode
+Grenzen ('<') im Text: 900
+
+-------  Loss of Run 64: 6.50814 - Smooth Loss: 95.3254--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , . . , . . , , , , , , , , , , , , , . , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! .
+
+-------  Loss of Run 128: 6.39618 - Smooth Loss: 6.50254--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! . ich und
+
+-------  Loss of Run 192: 6.35489 - Smooth Loss: 6.39412--------
+
+
+-------  Loss of Run 256: 6.55964 - Smooth Loss: 6.36513--------
+
+
+-------  Loss of Run 320: 6.44817 - Smooth Loss: 6.55407--------
+
+
+-------  Loss of Run 384: 6.34621 - Smooth Loss: 6.44307--------
+
+
+-------  Loss of Run 448: 6.35453 - Smooth Loss: 6.34662--------
+
+
+-------  Loss of Run 512: 6.38338 - Smooth Loss: 6.35597--------
+
+
+-------  Loss of Run 576: 6.2069 - Smooth Loss: 6.37456--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , . , und , . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ! .
+
+-------  Loss of Run 640: 6.32636 - Smooth Loss: 6.21287--------
+
+
+-------  Loss of Run 704: 6.30352 - Smooth Loss: 6.32522--------
+
+
+-------  Loss of Run 768: 6.27866 - Smooth Loss: 6.30228--------
+
+
+-------  Loss of Run 832: 6.3663 - Smooth Loss: 6.28304--------
+
+
+-------  Loss of Run 896: 6.33503 - Smooth Loss: 6.36474--------
+
+
+-------  Loss of Run 960: 6.30956 - Smooth Loss: 6.33376--------
+
+
+-------  Loss of Run 1024: 6.22515 - Smooth Loss: 6.30534--------
+
+
+-------  Loss of Run 1088: 6.30347 - Smooth Loss: 6.22907--------
+
+
+-------  Loss of Run 1152: 6.19 - Smooth Loss: 6.2978--------
+
+
+-------  Loss of Run 1216: 6.19223 - Smooth Loss: 6.19011--------
+
+
+-------  Loss of Run 1280: 6.30303 - Smooth Loss: 6.19777--------
+
+
+-------  Loss of Run 1344: 6.33304 - Smooth Loss: 6.30453--------
+
+
+-------  Loss of Run 1408: 6.15401 - Smooth Loss: 6.32409--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich , , , , , , , die , <andere> . <andere> , , <andere> , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ich und du !
+
+-------  Loss of Run 1472: 6.30003 - Smooth Loss: 6.16131--------
+
+
+-------  Loss of Run 1536: 6.27992 - Smooth Loss: 6.29903--------
+
+
+-------  Loss of Run 1600: 6.22312 - Smooth Loss: 6.27708--------
+
+
+-------  Loss of Run 1664: 6.19681 - Smooth Loss: 6.22181--------
+
+
+-------  Loss of Run 1728: 6.15032 - Smooth Loss: 6.19449--------
+
+
+-------  Loss of Run 1792: 6.18621 - Smooth Loss: 6.15211--------
+
+
+-------  Loss of Run 1856: 6.22025 - Smooth Loss: 6.18791--------
+
+
+-------  Loss of Run 1920: 6.15031 - Smooth Loss: 6.21675--------
+
+
+-------  Loss of Run 1984: 6.02451 - Smooth Loss: 6.14402--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: den , , , , mit , , <andere> das , , das das , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, ein ich du das ist , ein nicht der das ist , ein ein nicht der das ist , ein ein nicht die mit ich , der ein ein nicht ist das das der ein nicht die zu , das ist ein nicht die die zu , der ein nicht die zu , der dem dem .
+
+-------  Loss of Run 2048: 6.03212 - Smooth Loss: 6.02489--------
+
+
+-------  Loss of Run 2112: 6.03047 - Smooth Loss: 6.03204--------
+
+
+-------  Loss of Run 2176: 6.03144 - Smooth Loss: 6.03052--------
+
+
+-------  Loss of Run 2240: 6.09201 - Smooth Loss: 6.03447--------
+
+
+-------  Loss of Run 2304: 6.1492 - Smooth Loss: 6.09487--------
+
+
+-------  Loss of Run 2368: 5.98877 - Smooth Loss: 6.14117--------
+
+
+-------  Loss of Run 2432: 6.01477 - Smooth Loss: 5.99007--------
+
+
+-------  Loss of Run 2496: 5.95181 - Smooth Loss: 6.01162--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ! ! ich ich ! ! ! , ! ! und ! ich , die der ! ! . . ! <andere> ich der , und den du und der ! ! der der , die , ! , , der ! , die ! , und , die , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich , der ein nicht mir , und der das ist mir , und der ein nicht mir , und ich ein nicht mir , der das ist die ein mir , und der das ist die mir , der ein nicht und die zu , der nicht mir die ich , der dem dem ist nicht , und zu , .
+
+-------  Loss of Run 2560: 5.96387 - Smooth Loss: 5.95242--------
+
+
+-------  Loss of Run 2624: 6.01056 - Smooth Loss: 5.96621--------
+
+
+-------  Loss of Run 2688: 6.09976 - Smooth Loss: 6.01502--------
+
+
+-------  Loss of Run 2752: 6.04332 - Smooth Loss: 6.09694--------
+
+
+-------  Loss of Run 2816: 6.01254 - Smooth Loss: 6.04178--------
+
+
+-------  Loss of Run 2880: 6.01833 - Smooth Loss: 6.01283--------
+
+
+-------  Loss of Run 2944: 5.94651 - Smooth Loss: 6.01474--------
+
+
+-------  Loss of Run 3008: 5.92918 - Smooth Loss: 5.94564--------
+
+
+-------  Loss of Run 3072: 5.90211 - Smooth Loss: 5.92783--------
+
+
+-------  Loss of Run 3136: 5.89203 - Smooth Loss: 5.9016--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich , , , <andere> , ! . <andere> ! die ! . die ich die . . ein die . , ich , die ein , die die die , , die , die die , , , <andere> das . die , , die . , , die , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich nicht , du du dich ! ich nicht , der ein mann .
+
+-------  Loss of Run 3200: 5.96006 - Smooth Loss: 5.89543--------
+
+
+-------  Loss of Run 3264: 5.94687 - Smooth Loss: 5.9594--------
+
+
+-------  Loss of Run 3328: 5.86782 - Smooth Loss: 5.94292--------
+
+
+-------  Loss of Run 3392: 5.84754 - Smooth Loss: 5.8668--------
+
+
+-------  Loss of Run 3456: 5.81335 - Smooth Loss: 5.84583--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ich , , , , ich , der teufel ist , nicht , , der teufel der , . der , , und , dem teufel , , , <andere> ich dem , der , , und , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du du dich ! ich nicht , du auf der ein nicht , du dich ! ich nicht , du in die ich nicht , der teufel zu dich !
+
+-------  Loss of Run 3520: 5.80019 - Smooth Loss: 5.81269--------
+
+
+-------  Loss of Run 3584: 5.91979 - Smooth Loss: 5.80617--------
+
+
+-------  Loss of Run 3648: 5.88518 - Smooth Loss: 5.91806--------
+
+
+-------  Loss of Run 3712: 5.85227 - Smooth Loss: 5.88353--------
+
+
+-------  Loss of Run 3776: 5.90344 - Smooth Loss: 5.85483--------
+
+
+-------  Loss of Run 3840: 5.76384 - Smooth Loss: 5.89646--------
+
+
+-------  Loss of Run 3904: 5.84465 - Smooth Loss: 5.76788--------
+
+
+-------  Loss of Run 3968: 5.80567 - Smooth Loss: 5.8427--------
+
+
+-------  Loss of Run 4032: 5.81798 - Smooth Loss: 5.80628--------
+
+
+-------  Loss of Run 4096: 5.76266 - Smooth Loss: 5.81521--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ! ich nicht ! ! <andere> ! ich ! mich , , und ich die ! , . , , der , welt . ! . und , , , , , , , , , , ! ! ! ! ! , ! , , , . . . ! ! ! ! ! , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich nicht , du dich ! ich nicht , und ein mann !
+
+-------  Loss of Run 4160: 5.70357 - Smooth Loss: 5.7597--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ich , ist dem , , ! <andere> das ! , , ist , , , . <andere> , , und ein , , ! , , , , , , , , , , , , ! ! ! , , , , , , , , , , , , , , , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du dich nicht mir ein mann , und ich nicht !
+
+-------  Loss of Run 4224: 5.65952 - Smooth Loss: 5.70136--------
+
+
+-------  Loss of Run 4288: 5.62398 - Smooth Loss: 5.65774--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ist das ich , der was nicht , und und nicht , die welt und . der ich . mutter zu , , und ich . ein und welt , , <andere> die , ein die und , , der . <mephisto> die ich , , und die ein die , , den dem , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich mich mir nicht , du dich ! ich nicht , du dich ! ich nicht , du dich ! ich nicht , du mir die welt ! ich nicht zu dich , du du nicht mir ein ganzer , du nicht mir ein dich , der teufel nicht mir ein dich , die teufel , und nicht ! ich mir , und nicht
+
+-------  Loss of Run 4352: 5.78559 - Smooth Loss: 5.63206--------
+
+
+-------  Loss of Run 4416: 5.66697 - Smooth Loss: 5.77966--------
+
+
+-------  Loss of Run 4480: 5.84527 - Smooth Loss: 5.67588--------
+
+
+-------  Loss of Run 4544: 5.63918 - Smooth Loss: 5.83497--------
+
+
+-------  Loss of Run 4608: 5.83547 - Smooth Loss: 5.649--------
+
+
+-------  Loss of Run 4672: 5.81452 - Smooth Loss: 5.83443--------
+
+
+-------  Loss of Run 4736: 5.62821 - Smooth Loss: 5.8052--------
+
+
+-------  Loss of Run 4800: 5.67486 - Smooth Loss: 5.63054--------
+
+
+-------  Loss of Run 4864: 5.63501 - Smooth Loss: 5.67287--------
+
+
+-------  Loss of Run 4928: 5.64704 - Smooth Loss: 5.63561--------
+
+
+-------  Loss of Run 4992: 5.75162 - Smooth Loss: 5.65227--------
+
+
+-------  Loss of Run 5056: 5.71209 - Smooth Loss: 5.74964--------
+
+
+-------  Loss of Run 5120: 5.73412 - Smooth Loss: 5.71319--------
+
+
+-------  Loss of Run 5184: 5.55504 - Smooth Loss: 5.72516--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , <andere> ich ich ist , ! <andere> ! und , , <andere> ist ist ganzer , und ein , und mann . <andere> , zu . die ist nicht ! , , , , ! ! ! ! ! ! ! ! ! , , . . . ! ! ! ! ! ! , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du du dich ! ich nicht , und du dich ! ich nicht , du mich ! ich nicht , so nicht ! ich mich , der teufel nicht !
+
+-------  Loss of Run 5248: 5.5966 - Smooth Loss: 5.55712--------
+
+
+-------  Loss of Run 5312: 5.48154 - Smooth Loss: 5.59085--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: und <andere> einem andern , der andern , der ist nicht teufel , ist die andern , , , , , , , , , . . . , , , . . , , , , ! ! ! , , , , , , , , . . . , , , , ! . , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du du dich nicht in dem teufel , der teufel , daß ich nicht !
+
+-------  Loss of Run 5376: 5.71688 - Smooth Loss: 5.4933--------
+
+
+-------  Loss of Run 5440: 5.61589 - Smooth Loss: 5.71183--------
+
+
+-------  Loss of Run 5504: 5.64217 - Smooth Loss: 5.61721--------
+
+
+-------  Loss of Run 5568: 5.61747 - Smooth Loss: 5.64093--------
+
+
+-------  Loss of Run 5632: 5.3788 - Smooth Loss: 5.60553--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ! <andere> ! <andere> ist ist der ! ! <andere> nicht ! nicht , der ich nicht nicht , , <andere> das freund , und ! ! ! , ! . ! ! ! ! ! ! ! ! ! ! ! ! ! ! . . . . . ! ! ! ! ! , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du du dich nicht mir , daß ich mich nicht .
+
+-------  Loss of Run 5696: 5.49633 - Smooth Loss: 5.38467--------
+
+
+-------  Loss of Run 5760: 5.45331 - Smooth Loss: 5.49417--------
+
+
+-------  Loss of Run 5824: 5.56915 - Smooth Loss: 5.4591--------
+
+
+-------  Loss of Run 5888: 5.56926 - Smooth Loss: 5.56915--------
+
+
+-------  Loss of Run 5952: 5.51809 - Smooth Loss: 5.5667--------
+
+
+-------  Loss of Run 6016: 5.46456 - Smooth Loss: 5.51541--------
+
+
+-------  Loss of Run 6080: 5.54999 - Smooth Loss: 5.46883--------
+
+
+-------  Loss of Run 6144: 5.4535 - Smooth Loss: 5.54517--------
+
+
+-------  Loss of Run 6208: 5.34871 - Smooth Loss: 5.44826--------
+
+
+-------  Loss of Run 6272: 5.31747 - Smooth Loss: 5.34715--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ich ich , , , , und , , , , und mann , zu und mir zu , und welt und die dem zu . <andere> , , , . . ! ! ! ! ! ! ! ! ! ! ! ! ! . . . . . ! ! ! ! ! , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+ich mich , du hast du dich ! ich nicht , du dich ! ich nicht , du dich ! ich nicht , so mir die welt !
+
+-------  Loss of Run 6336: 5.43949 - Smooth Loss: 5.32357--------
+
+
+-------  Loss of Run 6400: 5.50029 - Smooth Loss: 5.44253--------
+
+
+-------  Loss of Run 6464: 5.50528 - Smooth Loss: 5.50054--------
+
+
+-------  Loss of Run 6528: 5.47395 - Smooth Loss: 5.50372--------
+
+
+-------  Loss of Run 6592: 5.2744 - Smooth Loss: 5.46397--------
+
+
+-------  Loss of Run 6656: 5.38577 - Smooth Loss: 5.27997--------
+
+
+-------  Loss of Run 6720: 5.34256 - Smooth Loss: 5.38361--------
+
+
+-------  Loss of Run 6784: 5.36329 - Smooth Loss: 5.34359--------
+
+
+-------  Loss of Run 6848: 5.44092 - Smooth Loss: 5.36717--------
+
+
+-------  Loss of Run 6912: 5.36277 - Smooth Loss: 5.43702--------
+
+
+-------  Loss of Run 6976: 5.29895 - Smooth Loss: 5.35957--------
+
+
+-------  Loss of Run 7040: 5.30496 - Smooth Loss: 5.29925--------
+
+
+-------  Loss of Run 7104: 5.31558 - Smooth Loss: 5.30549--------
+
+
+-------  Loss of Run 7168: 5.26401 - Smooth Loss: 5.313--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ist ein nicht , . <andere> ich ich du die ich mann ! ich sie <mephisto> . <faust> ich , ? <andere> ist das ! <andere> ? nicht nicht ! <andere> ich ! mich , , , ! ! , , , , , , , , , , , ! ! ! ! , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin ich mich !
+
+-------  Loss of Run 7232: 5.22705 - Smooth Loss: 5.26217--------
+
+
+-------  Loss of Run 7296: 5.23445 - Smooth Loss: 5.22742--------
+
+
+-------  Loss of Run 7360: 5.22372 - Smooth Loss: 5.23391--------
+
+
+-------  Loss of Run 7424: 5.22294 - Smooth Loss: 5.22369--------
+
+
+-------  Loss of Run 7488: 5.26057 - Smooth Loss: 5.22482--------
+
+
+-------  Loss of Run 7552: 5.10809 - Smooth Loss: 5.25294--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: die , und und , <faust> du , und bin ich menschen schoenen , und ist du du , daß er ich bin , <andere> und . den zu , und . dem . der und . . und du bin ich ist , und ich mich teufel , , , und , , sie und zu zu . <andere> mann , , , 
+ 
+Doing Generalizationtest with new Sequence
+hast du bist du dich , und hast du wirst , der teufel .
+
+-------  Loss of Run 7616: 5.14813 - Smooth Loss: 5.11009--------
+
+
+-------  Loss of Run 7680: 5.29151 - Smooth Loss: 5.15529--------
+
+
+-------  Loss of Run 7744: 5.16334 - Smooth Loss: 5.2851--------
+
+
+-------  Loss of Run 7808: 5.27517 - Smooth Loss: 5.16893--------
+
+
+-------  Loss of Run 7872: 5.19035 - Smooth Loss: 5.27093--------
+
+
+-------  Loss of Run 7936: 5.18069 - Smooth Loss: 5.18987--------
+
+
+-------  Loss of Run 8000: 5.19428 - Smooth Loss: 5.18137--------
+
+
+-------  Loss of Run 8064: 5.19555 - Smooth Loss: 5.19435--------
+
+
+-------  Loss of Run 8128: 5.19526 - Smooth Loss: 5.19554--------
+
+
+-------  Loss of Run 8192: 5.14953 - Smooth Loss: 5.19298--------
+
+
+-------  Loss of Run 8256: 5.12912 - Smooth Loss: 5.14851--------
+
+
+-------  Loss of Run 8320: 5.05602 - Smooth Loss: 5.12547--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ? <andere> du ist ! <andere> ist , , das ich hat . , , , , ! ! . ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! , , . . . ! ! ! ! ! ! ! , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+das ist ein mann , der teufel ist das ist ein mann .
+
+-------  Loss of Run 8384: 5.31461 - Smooth Loss: 5.06895--------
+
+
+-------  Loss of Run 8448: 5.03178 - Smooth Loss: 5.30047--------
+
+
+-------  Loss of Run 8512: 5.11741 - Smooth Loss: 5.03606--------
+
+
+-------  Loss of Run 8576: 4.92855 - Smooth Loss: 5.10796--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich bin , der , der ! der der er . <andere> . . ist er , welt er . der , , , ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! , , , , . ! ! ! ! ! , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin ich mich , was ein mann .
+
+-------  Loss of Run 8640: 5.22207 - Smooth Loss: 4.94323--------
+
+
+-------  Loss of Run 8704: 5.01132 - Smooth Loss: 5.21153--------
+
+
+-------  Loss of Run 8768: 5.13619 - Smooth Loss: 5.01756--------
+
+
+-------  Loss of Run 8832: 5.03286 - Smooth Loss: 5.13102--------
+
+
+-------  Loss of Run 8896: 5.17148 - Smooth Loss: 5.03979--------
+
+
+-------  Loss of Run 8960: 4.92744 - Smooth Loss: 5.15928--------
+
+
+-------  Loss of Run 9024: 4.97608 - Smooth Loss: 4.92987--------
+
+
+-------  Loss of Run 9088: 5.01371 - Smooth Loss: 4.97796--------
+
+
+-------  Loss of Run 9152: 4.92244 - Smooth Loss: 5.00914--------
+
+
+-------  Loss of Run 9216: 4.99842 - Smooth Loss: 4.92624--------
+
+
+-------  Loss of Run 9280: 4.94189 - Smooth Loss: 4.99559--------
+
+
+-------  Loss of Run 9344: 4.90014 - Smooth Loss: 4.9398--------
+
+
+-------  Loss of Run 9408: 4.76295 - Smooth Loss: 4.89328--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich , nicht mann ! <andere> ich ich ihr , so andern zu <faust> ich nicht ein gutes stueck ! <andere> ich , , nicht dem machen . so andern machen , menschen und und teufel . <andere> , , , , , , ! ! , , , ! ! ! ! ! ! ! , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich habe mich , du dich nicht ! ich habe mich , du dich nicht ! ich mich , daß du dich nicht zu , so sehr , daß ich nicht zu nacht .
+
+-------  Loss of Run 9472: 4.99245 - Smooth Loss: 4.77442--------
+
+
+-------  Loss of Run 9536: 4.78283 - Smooth Loss: 4.98197--------
+
+
+-------  Loss of Run 9600: 4.77465 - Smooth Loss: 4.78242--------
+
+
+-------  Loss of Run 9664: 4.86667 - Smooth Loss: 4.77925--------
+
+
+-------  Loss of Run 9728: 4.84339 - Smooth Loss: 4.8655--------
+
+
+-------  Loss of Run 9792: 4.93267 - Smooth Loss: 4.84786--------
+
+
+-------  Loss of Run 9856: 4.94494 - Smooth Loss: 4.93329--------
+
+
+-------  Loss of Run 9920: 4.87641 - Smooth Loss: 4.94151--------
+
+
+-------  Loss of Run 9984: 4.8643 - Smooth Loss: 4.8758--------
+
+
+-------  Loss of Run 10048: 5.01981 - Smooth Loss: 4.87207--------
+
+
+-------  Loss of Run 10112: 4.83619 - Smooth Loss: 5.01062--------
+
+
+-------  Loss of Run 10176: 4.89385 - Smooth Loss: 4.83907--------
+
+
+-------  Loss of Run 10240: 4.84341 - Smooth Loss: 4.89132--------
+
+
+-------  Loss of Run 10304: 4.91472 - Smooth Loss: 4.84697--------
+
+
+-------  Loss of Run 10368: 4.72701 - Smooth Loss: 4.90533--------
+
+
+-------  Loss of Run 10432: 4.77544 - Smooth Loss: 4.72944--------
+
+
+-------  Loss of Run 10496: 4.83912 - Smooth Loss: 4.77863--------
+
+
+-------  Loss of Run 10560: 4.74714 - Smooth Loss: 4.83452--------
+
+
+-------  Loss of Run 10624: 4.74965 - Smooth Loss: 4.74726--------
+
+
+-------  Loss of Run 10688: 4.77759 - Smooth Loss: 4.75105--------
+
+
+-------  Loss of Run 10752: 4.92986 - Smooth Loss: 4.78521--------
+
+
+-------  Loss of Run 10816: 4.85291 - Smooth Loss: 4.92601--------
+
+
+-------  Loss of Run 10880: 4.72105 - Smooth Loss: 4.84632--------
+
+
+-------  Loss of Run 10944: 4.73752 - Smooth Loss: 4.72187--------
+
+
+-------  Loss of Run 11008: 4.8005 - Smooth Loss: 4.74067--------
+
+
+-------  Loss of Run 11072: 4.74465 - Smooth Loss: 4.7977--------
+
+
+-------  Loss of Run 11136: 4.84188 - Smooth Loss: 4.74951--------
+
+
+-------  Loss of Run 11200: 4.80262 - Smooth Loss: 4.83992--------
+
+
+-------  Loss of Run 11264: 4.6831 - Smooth Loss: 4.79664--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ! ! , , , an , daß wenn die andern , die an die die stuendchen mich dem , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ! , , , , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+nun , wie die ketten sagen ?
+
+-------  Loss of Run 11328: 4.7417 - Smooth Loss: 4.68603--------
+
+
+-------  Loss of Run 11392: 4.83323 - Smooth Loss: 4.74628--------
+
+
+-------  Loss of Run 11456: 4.60215 - Smooth Loss: 4.82167--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ich mich nicht nicht ! der geist leben , und mir , welt . <faust> soll , und ich das , , , , ! ! ! , , , , ! ! ! , ! ! ! ! , , , , , , , , , , ! ! ! ! ! ! , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+nun , mein freund ! ich habe mich , daß ich dich !
+
+-------  Loss of Run 11520: 4.48403 - Smooth Loss: 4.59624--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: nicht die ewige sagen . <faust> teufel ist , so darf nicht ! <andere> nicht nicht nicht nicht nicht , besten male ! . <andere> ich , , , , ! ! ! ! ! , , ! ! ! ! ! ! ! ! , , , , ! ! ! ! ! ! ! ! , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+nun mir , du bist mich nicht ein zeugnis nieder , und bist du wirst , daß ich mich nicht .
+
+-------  Loss of Run 11584: 4.89765 - Smooth Loss: 4.50471--------
+
+
+-------  Loss of Run 11648: 4.73436 - Smooth Loss: 4.88948--------
+
+
+-------  Loss of Run 11712: 4.61352 - Smooth Loss: 4.72832--------
+
+
+-------  Loss of Run 11776: 4.57635 - Smooth Loss: 4.61167--------
+
+
+-------  Loss of Run 11840: 4.59187 - Smooth Loss: 4.57712--------
+
+
+-------  Loss of Run 11904: 4.50033 - Smooth Loss: 4.5873--------
+
+
+-------  Loss of Run 11968: 4.52378 - Smooth Loss: 4.50151--------
+
+
+-------  Loss of Run 12032: 4.61619 - Smooth Loss: 4.5284--------
+
+
+-------  Loss of Run 12096: 4.54054 - Smooth Loss: 4.6124--------
+
+
+-------  Loss of Run 12160: 4.57394 - Smooth Loss: 4.54221--------
+
+
+-------  Loss of Run 12224: 4.56295 - Smooth Loss: 4.57339--------
+
+
+-------  Loss of Run 12288: 4.45656 - Smooth Loss: 4.55763--------
+
+
+-------  Loss of Run 12352: 4.67389 - Smooth Loss: 4.46742--------
+
+
+-------  Loss of Run 12416: 4.52637 - Smooth Loss: 4.66651--------
+
+
+-------  Loss of Run 12480: 4.5567 - Smooth Loss: 4.52789--------
+
+
+-------  Loss of Run 12544: 4.73142 - Smooth Loss: 4.56544--------
+
+
+-------  Loss of Run 12608: 4.47044 - Smooth Loss: 4.71837--------
+
+
+-------  Loss of Run 12672: 4.52884 - Smooth Loss: 4.47336--------
+
+
+-------  Loss of Run 12736: 4.4801 - Smooth Loss: 4.5264--------
+
+
+-------  Loss of Run 12800: 4.46567 - Smooth Loss: 4.47937--------
+
+
+-------  Loss of Run 12864: 4.4929 - Smooth Loss: 4.46703--------
+
+
+-------  Loss of Run 12928: 4.45433 - Smooth Loss: 4.49097--------
+
+
+-------  Loss of Run 12992: 4.47721 - Smooth Loss: 4.45548--------
+
+
+-------  Loss of Run 13056: 4.47238 - Smooth Loss: 4.47697--------
+
+
+-------  Loss of Run 13120: 4.3934 - Smooth Loss: 4.46843--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich muß muß , wenn leid mich , . <andere> ich nur ein lebens schluß ! <mephisto> ich er in padua begraben . heiligen . an . ! , ! ! ! ! ! ! ! ! ! ! ! ! ! ! , , , , , , ! ! ! ! ! ! ! , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin ein mann , so sehr wohl !
+
+-------  Loss of Run 13184: 4.46448 - Smooth Loss: 4.39695--------
+
+
+-------  Loss of Run 13248: 4.1831 - Smooth Loss: 4.45041--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: die , ich ein sind sich zu erde . <andere> ich nicht ein wort und das zu . <andere> euch , und . tode , so leibe zu , zu , es euch , , und sich nicht . <andere> , ein nicht , , ein zu ! es was mußt ja , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , mein herz ist ein armes kind !
+
+-------  Loss of Run 13312: 4.36769 - Smooth Loss: 4.19233--------
+
+
+-------  Loss of Run 13376: 4.48712 - Smooth Loss: 4.37366--------
+
+
+-------  Loss of Run 13440: 4.3788 - Smooth Loss: 4.48171--------
+
+
+-------  Loss of Run 13504: 4.3212 - Smooth Loss: 4.37592--------
+
+
+-------  Loss of Run 13568: 4.53521 - Smooth Loss: 4.3319--------
+
+
+-------  Loss of Run 13632: 4.41429 - Smooth Loss: 4.52916--------
+
+
+-------  Loss of Run 13696: 4.36986 - Smooth Loss: 4.41207--------
+
+
+-------  Loss of Run 13760: 4.40059 - Smooth Loss: 4.3714--------
+
+
+-------  Loss of Run 13824: 4.26851 - Smooth Loss: 4.39399--------
+
+
+-------  Loss of Run 13888: 4.30909 - Smooth Loss: 4.27054--------
+
+
+-------  Loss of Run 13952: 4.29316 - Smooth Loss: 4.3083--------
+
+
+-------  Loss of Run 14016: 4.36758 - Smooth Loss: 4.29688--------
+
+
+-------  Loss of Run 14080: 4.37713 - Smooth Loss: 4.36805--------
+
+
+-------  Loss of Run 14144: 4.36946 - Smooth Loss: 4.37674--------
+
+
+-------  Loss of Run 14208: 4.24837 - Smooth Loss: 4.36341--------
+
+
+-------  Loss of Run 14272: 4.31318 - Smooth Loss: 4.25161--------
+
+
+-------  Loss of Run 14336: 4.21306 - Smooth Loss: 4.30817--------
+
+
+-------  Loss of Run 14400: 4.27804 - Smooth Loss: 4.21631--------
+
+
+-------  Loss of Run 14464: 4.23715 - Smooth Loss: 4.276--------
+
+
+-------  Loss of Run 14528: 4.07879 - Smooth Loss: 4.22923--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich sum miser dicturus dicturus ? <andere> du ! <andere> ! ! , , , , , ! ! ! ! ! ! ! ! ! ! ! , , , , ! ! ! , , , , , , , , , , , , , , , , , , , ! ! , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , mein herr doktor ist ein nicht , so sehr wohl !
+
+-------  Loss of Run 14592: 4.25729 - Smooth Loss: 4.08772--------
+
+
+-------  Loss of Run 14656: 4.38628 - Smooth Loss: 4.26374--------
+
+
+-------  Loss of Run 14720: 4.00408 - Smooth Loss: 4.36717--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich , ich ist ein , , , ich ein ein ersten tag und sie ihr ihr ist doch so einem viel , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , mein herr doktor ist ein nicht , so sehr wohl !
+
+-------  Loss of Run 14784: 4.35518 - Smooth Loss: 4.02163--------
+
+
+-------  Loss of Run 14848: 4.33232 - Smooth Loss: 4.35403--------
+
+
+-------  Loss of Run 14912: 4.15113 - Smooth Loss: 4.32326--------
+
+
+-------  Loss of Run 14976: 4.3149 - Smooth Loss: 4.15932--------
+
+
+-------  Loss of Run 15040: 4.29726 - Smooth Loss: 4.31402--------
+
+
+-------  Loss of Run 15104: 4.15746 - Smooth Loss: 4.29027--------
+
+
+-------  Loss of Run 15168: 4.15982 - Smooth Loss: 4.15758--------
+
+
+-------  Loss of Run 15232: 4.15328 - Smooth Loss: 4.15949--------
+
+
+-------  Loss of Run 15296: 4.11626 - Smooth Loss: 4.15143--------
+
+
+-------  Loss of Run 15360: 4.24004 - Smooth Loss: 4.12245--------
+
+
+-------  Loss of Run 15424: 4.06343 - Smooth Loss: 4.23121--------
+
+
+-------  Loss of Run 15488: 4.08949 - Smooth Loss: 4.06473--------
+
+
+-------  Loss of Run 15552: 4.03642 - Smooth Loss: 4.08683--------
+
+
+-------  Loss of Run 15616: 3.9501 - Smooth Loss: 4.0321--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: und die alte , der der ein und ein , braver , und wird auf der menschen reich zu zu raetsel . <andere> und <faust> da , , , , , , , ! , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+das letzte mann , mein herz ist das letzte mann , und laß er liebt dich !
+
+-------  Loss of Run 15680: 4.16724 - Smooth Loss: 3.96096--------
+
+
+-------  Loss of Run 15744: 4.1632 - Smooth Loss: 4.16704--------
+
+
+-------  Loss of Run 15808: 4.05678 - Smooth Loss: 4.15788--------
+
+
+-------  Loss of Run 15872: 4.19204 - Smooth Loss: 4.06354--------
+
+
+-------  Loss of Run 15936: 3.89668 - Smooth Loss: 4.17727--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: teil , , <mephisto> <andere> recht es der zu , . und schmuck gaben . <andere> doch das ist , was freude , und nur , , und wird , , und , , und und , . , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , du bist mich nicht ein wenig ding , ich habe dir .
+
+-------  Loss of Run 16000: 3.98798 - Smooth Loss: 3.90125--------
+
+
+-------  Loss of Run 16064: 3.99331 - Smooth Loss: 3.98825--------
+
+
+-------  Loss of Run 16128: 4.06292 - Smooth Loss: 3.99679--------
+
+
+-------  Loss of Run 16192: 4.05301 - Smooth Loss: 4.06243--------
+
+
+-------  Loss of Run 16256: 3.99862 - Smooth Loss: 4.05029--------
+
+
+-------  Loss of Run 16320: 4.27446 - Smooth Loss: 4.01241--------
+
+
+-------  Loss of Run 16384: 4.03714 - Smooth Loss: 4.2626--------
+
+
+-------  Loss of Run 16448: 4.04432 - Smooth Loss: 4.0375--------
+
+
+-------  Loss of Run 16512: 3.9757 - Smooth Loss: 4.04089--------
+
+
+-------  Loss of Run 16576: 3.96399 - Smooth Loss: 3.97511--------
+
+
+-------  Loss of Run 16640: 3.98058 - Smooth Loss: 3.96482--------
+
+
+-------  Loss of Run 16704: 3.91006 - Smooth Loss: 3.97706--------
+
+
+-------  Loss of Run 16768: 3.88982 - Smooth Loss: 3.90905--------
+
+
+-------  Loss of Run 16832: 3.91722 - Smooth Loss: 3.89119--------
+
+
+-------  Loss of Run 16896: 4.19699 - Smooth Loss: 3.93121--------
+
+
+-------  Loss of Run 16960: 4.00046 - Smooth Loss: 4.18717--------
+
+
+Prediction: , er das der volkes ton mir zu zu . <andere> die sich der die die der ! sich ! des welt , , und ist ! der ist zeilen zeilen , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das grab drauß , so nicht ein leben !
+
+-------  Loss of Run 17088: 4.00923 - Smooth Loss: 3.84985--------
+
+
+-------  Loss of Run 17152: 3.94701 - Smooth Loss: 4.00612--------
+
+
+-------  Loss of Run 17216: 3.77028 - Smooth Loss: 3.93818--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: das wohl ! <faust> ist und mephistopheles . <andere> ich sicut deus , als bonum et malum . die die zu . die sich . <andere> die , , , , , ! ! ! ! ! ! ! ! ! ! ! ! ! , , , , ! ! ! ! ! ! ! ! , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , du bist mich nicht ein teil , die freiheit .
+
+-------  Loss of Run 17280: 3.83308 - Smooth Loss: 3.77342--------
+
+
+-------  Loss of Run 17344: 3.97645 - Smooth Loss: 3.84025--------
+
+
+-------  Loss of Run 17408: 3.83372 - Smooth Loss: 3.96931--------
+
+
+-------  Loss of Run 17472: 3.88024 - Smooth Loss: 3.83604--------
+
+
+-------  Loss of Run 17536: 4.0369 - Smooth Loss: 3.88807--------
+
+
+-------  Loss of Run 17600: 3.86183 - Smooth Loss: 4.02814--------
+
+
+-------  Loss of Run 17664: 3.74764 - Smooth Loss: 3.85612--------
+
+
+-------  Loss of Run 17728: 3.75242 - Smooth Loss: 3.74788--------
+
+
+-------  Loss of Run 17792: 4.04732 - Smooth Loss: 3.76716--------
+
+
+-------  Loss of Run 17856: 3.67443 - Smooth Loss: 4.02868--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ist ? ? <andere> herr ihr ihr den , <andere> ich euch die hexe euch , ich ihn mutter . ! ! ! , ! ! ! , , , ! ! ! ! ! ! ! ! ! ! ! ! ! ! , , , , , ! ! ! ! ! ! ! ! , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+ich bin’s , du bist mich in den liebchen , und bist du wirst dir .
+
+-------  Loss of Run 17920: 3.71215 - Smooth Loss: 3.67632--------
+
+
+-------  Loss of Run 17984: 3.86504 - Smooth Loss: 3.71979--------
+
+
+-------  Loss of Run 18048: 3.87906 - Smooth Loss: 3.86574--------
+
+
+-------  Loss of Run 18112: 3.847 - Smooth Loss: 3.87746--------
+
+
+-------  Loss of Run 18176: 3.79555 - Smooth Loss: 3.84443--------
+
+
+-------  Loss of Run 18240: 3.97814 - Smooth Loss: 3.80468--------
+
+
+-------  Loss of Run 18304: 3.81914 - Smooth Loss: 3.97019--------
+
+
+-------  Loss of Run 18368: 3.92673 - Smooth Loss: 3.82452--------
+
+
+-------  Loss of Run 18432: 3.90099 - Smooth Loss: 3.92545--------
+
+
+-------  Loss of Run 18496: 4.01866 - Smooth Loss: 3.90688--------
+
+
+Prediction: ich ich dir nicht , mehr der ! <mephisto> ich dir die deine ! ! ! <mephisto> das du herz strebt . meiner und ? du sagen , und bist bist , . <faust> du ? das ? ist . das . in , <andere> ist das ? <faust> und darf <andere> das sagen war . , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das ist ein tier .
+
+-------  Loss of Run 18624: 3.97212 - Smooth Loss: 3.57108--------
+
+
+-------  Loss of Run 18688: 3.64692 - Smooth Loss: 3.95586--------
+
+
+-------  Loss of Run 18752: 3.70284 - Smooth Loss: 3.64972--------
+
+
+-------  Loss of Run 18816: 3.87584 - Smooth Loss: 3.71149--------
+
+
+-------  Loss of Run 18880: 3.83513 - Smooth Loss: 3.8738--------
+
+
+-------  Loss of Run 18944: 3.79029 - Smooth Loss: 3.83289--------
+
+
+-------  Loss of Run 19008: 3.92779 - Smooth Loss: 3.79717--------
+
+
+-------  Loss of Run 19072: 3.62575 - Smooth Loss: 3.91268--------
+
+
+-------  Loss of Run 19136: 3.8576 - Smooth Loss: 3.63735--------
+
+
+-------  Loss of Run 19200: 3.65573 - Smooth Loss: 3.84751--------
+
+
+-------  Loss of Run 19264: 3.67484 - Smooth Loss: 3.65669--------
+
+
+-------  Loss of Run 19328: 3.81332 - Smooth Loss: 3.68176--------
+
+
+Prediction: nun , der tut mir herzlich leid ! er sein . . und nicht verzettelt . <andere> . er seine fehler sehr , und , und gut sein ! sein grob zu . <andere> ich ! <andere> er menschen sind ungluecklich sind ! <andere> , und bin ich mich , , , , , , , , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+nun fort !
+
+-------  Loss of Run 19456: 3.72342 - Smooth Loss: 3.50555--------
+
+
+-------  Loss of Run 19520: 3.69358 - Smooth Loss: 3.72192--------
+
+
+-------  Loss of Run 19584: 3.7573 - Smooth Loss: 3.69677--------
+
+
+-------  Loss of Run 19648: 3.66069 - Smooth Loss: 3.75247--------
+
+
+-------  Loss of Run 19712: 3.76728 - Smooth Loss: 3.66602--------
+
+
+-------  Loss of Run 19776: 3.58418 - Smooth Loss: 3.75812--------
+
+
+-------  Loss of Run 19840: 3.8057 - Smooth Loss: 3.59525--------
+
+
+-------  Loss of Run 19904: 3.90972 - Smooth Loss: 3.8109--------
+
+
+-------  Loss of Run 19968: 3.53731 - Smooth Loss: 3.8911--------
+
+
+-------  Loss of Run 20032: 3.65378 - Smooth Loss: 3.54314--------
+
+
+-------  Loss of Run 20096: 3.44709 - Smooth Loss: 3.64344--------
+
+
+-------  Loss of Run 20160: 3.50393 - Smooth Loss: 3.44993--------
+
+
+-------  Loss of Run 20224: 3.56522 - Smooth Loss: 3.50699--------
+
+
+-------  Loss of Run 20288: 3.7033 - Smooth Loss: 3.57213--------
+
+
+-------  Loss of Run 20352: 3.53066 - Smooth Loss: 3.69466--------
+
+
+-------  Loss of Run 20416: 3.45483 - Smooth Loss: 3.52686--------
+
+
+-------  Loss of Run 20480: 3.66846 - Smooth Loss: 3.46551--------
+
+
+-------  Loss of Run 20544: 3.72222 - Smooth Loss: 3.67114--------
+
+
+-------  Loss of Run 20608: 3.59683 - Smooth Loss: 3.71595--------
+
+
+-------  Loss of Run 20672: 3.53023 - Smooth Loss: 3.5935--------
+
+
+-------  Loss of Run 20736: 3.81919 - Smooth Loss: 3.54468--------
+
+
+-------  Loss of Run 20800: 3.44155 - Smooth Loss: 3.80031--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: . , zu ich nicht , , traenken , so grob und hoert gut welt zu ist gern gespenst , lang , , ich mein’ ich habe an welt , , und von nicht die kraft , leg fuer zu geheimnis geheimnis mich habe ich , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+nun fort !
+
+-------  Loss of Run 20864: 3.6298 - Smooth Loss: 3.45097--------
+
+
+-------  Loss of Run 20928: 3.75643 - Smooth Loss: 3.63613--------
+
+
+-------  Loss of Run 20992: 3.65834 - Smooth Loss: 3.75153--------
+
+
+-------  Loss of Run 21056: 3.4685 - Smooth Loss: 3.64885--------
+
+
+-------  Loss of Run 21120: 3.48438 - Smooth Loss: 3.46929--------
+
+
+-------  Loss of Run 21184: 3.49446 - Smooth Loss: 3.48488--------
+
+
+-------  Loss of Run 21248: 3.49699 - Smooth Loss: 3.49459--------
+
+
+-------  Loss of Run 21312: 3.66329 - Smooth Loss: 3.50531--------
+
+
+-------  Loss of Run 21376: 3.54062 - Smooth Loss: 3.65716--------
+
+
+-------  Loss of Run 21440: 3.33843 - Smooth Loss: 3.53051--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: himmel haette lust <andere> seid ihr gegrueßt , ihr wohl , ihr ich dank zum gegengruß . <mephisto> , den wiedersehn seinen seite ansehend . ein hinkt der kerl ? einem jeden ? er ich euch ist , ihr ein euch setzen zu setzen , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das arme tier !
+
+-------  Loss of Run 21504: 3.40746 - Smooth Loss: 3.34188--------
+
+
+-------  Loss of Run 21568: 3.46803 - Smooth Loss: 3.41049--------
+
+
+-------  Loss of Run 21632: 3.51086 - Smooth Loss: 3.47017--------
+
+
+-------  Loss of Run 21696: 3.50453 - Smooth Loss: 3.51055--------
+
+
+-------  Loss of Run 21760: 3.37927 - Smooth Loss: 3.49826--------
+
+
+-------  Loss of Run 21824: 3.28292 - Smooth Loss: 3.37445--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: du hast du bist dir armes , der sophiste . <faust> komm , es du du ein gartenhaeuschen tiefer wueßte . <faust> , , , in , ! ! , ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! , , , , ! ! ! ! , ! ! , , , , , , , ! 
+ 
+Doing Generalizationtest with new Sequence
+das lerne wohl , daß ich habe dir nicht mehr .
+
+-------  Loss of Run 21888: 3.50941 - Smooth Loss: 3.29425--------
+
+
+-------  Loss of Run 21952: 3.54302 - Smooth Loss: 3.51109--------
+
+
+-------  Loss of Run 22016: 3.35405 - Smooth Loss: 3.53357--------
+
+
+-------  Loss of Run 22080: 3.40519 - Smooth Loss: 3.35661--------
+
+
+-------  Loss of Run 22144: 3.36592 - Smooth Loss: 3.40323--------
+
+
+-------  Loss of Run 22208: 3.31985 - Smooth Loss: 3.36361--------
+
+
+-------  Loss of Run 22272: 3.35301 - Smooth Loss: 3.32151--------
+
+
+-------  Loss of Run 22336: 3.22231 - Smooth Loss: 3.34648--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: wenn . das nicht , nicht und ein und ein , der gefuehl meer , der verliebter wehen , , rotes leben , und wird mir mich ende webstuhl der neue der der der neue ! kleid . du du mensch mir , , , , , , , , , , , , , , , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+das lerne wohl , ohne verlangen .
+
+-------  Loss of Run 22400: 3.20683 - Smooth Loss: 3.22153--------
+
+
+-------  Loss of Run 22464: 3.15758 - Smooth Loss: 3.20436--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich fuhr herum , sie fuhr heraus , sie sie sie spanien pfuetzen , sie , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das lerne wohl , ohne verlangen .
+
+-------  Loss of Run 22528: 3.66287 - Smooth Loss: 3.18284--------
+
+
+-------  Loss of Run 22592: 3.07612 - Smooth Loss: 3.63353--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich bin mutter ward’s , begehrt lust bekommen ? <andere> seid hat sich auch , hoeflich aufgenommen . <andere> ich wollte sagen : ward’s nie ernst in eurem herzen ? <mephisto> ich frauen soll man sich unterstehn ernst zu scherzen ! <andere> , , , , , , , , , , ! ! ! ! ! , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+nun fort !
+
+-------  Loss of Run 22656: 3.31832 - Smooth Loss: 3.08823--------
+
+
+-------  Loss of Run 22720: 3.31445 - Smooth Loss: 3.31812--------
+
+
+-------  Loss of Run 22784: 3.44039 - Smooth Loss: 3.32075--------
+
+
+-------  Loss of Run 22848: 3.31065 - Smooth Loss: 3.4339--------
+
+
+-------  Loss of Run 22912: 3.35241 - Smooth Loss: 3.31274--------
+
+
+-------  Loss of Run 22976: 3.26522 - Smooth Loss: 3.34805--------
+
+
+-------  Loss of Run 23040: 3.44513 - Smooth Loss: 3.27421--------
+
+
+-------  Loss of Run 23104: 3.16296 - Smooth Loss: 3.43102--------
+
+
+-------  Loss of Run 23168: 3.19704 - Smooth Loss: 3.16466--------
+
+
+-------  Loss of Run 23232: 3.39049 - Smooth Loss: 3.20671--------
+
+
+-------  Loss of Run 23296: 3.51522 - Smooth Loss: 3.39673--------
+
+
+-------  Loss of Run 23360: 3.29622 - Smooth Loss: 3.50427--------
+
+
+-------  Loss of Run 23424: 3.18406 - Smooth Loss: 3.29061--------
+
+
+-------  Loss of Run 23488: 3.22869 - Smooth Loss: 3.18629--------
+
+
+-------  Loss of Run 23552: 3.28844 - Smooth Loss: 3.23168--------
+
+
+-------  Loss of Run 23616: 3.47872 - Smooth Loss: 3.29795--------
+
+
+-------  Loss of Run 23680: 3.02838 - Smooth Loss: 3.4562--------
+
+
+-------  Loss of Run 23744: 3.31671 - Smooth Loss: 3.04279--------
+
+
+-------  Loss of Run 23808: 3.24214 - Smooth Loss: 3.31298--------
+
+
+-------  Loss of Run 23872: 3.43821 - Smooth Loss: 3.25194--------
+
+
+-------  Loss of Run 23936: 3.41068 - Smooth Loss: 3.43683--------
+
+
+-------  Loss of Run 24000: 3.19479 - Smooth Loss: 3.39989--------
+
+
+-------  Loss of Run 24064: 3.08618 - Smooth Loss: 3.18936--------
+
+
+-------  Loss of Run 24128: 3.14524 - Smooth Loss: 3.08913--------
+
+
+-------  Loss of Run 24192: 3.16214 - Smooth Loss: 3.14609--------
+
+
+-------  Loss of Run 24256: 3.47319 - Smooth Loss: 3.17769--------
+
+
+-------  Loss of Run 24320: 3.08662 - Smooth Loss: 3.45386--------
+
+
+-------  Loss of Run 24384: 3.14087 - Smooth Loss: 3.08933--------
+
+
+-------  Loss of Run 24448: 3.1084 - Smooth Loss: 3.13925--------
+
+
+-------  Loss of Run 24512: 3.3188 - Smooth Loss: 3.11892--------
+
+
+-------  Loss of Run 24576: 3.05756 - Smooth Loss: 3.30574--------
+
+
+-------  Loss of Run 24640: 3.15435 - Smooth Loss: 3.0624--------
+
+
+-------  Loss of Run 24704: 3.18756 - Smooth Loss: 3.15601--------
+
+
+-------  Loss of Run 24768: 3.24162 - Smooth Loss: 3.19026--------
+
+
+-------  Loss of Run 24832: 3.07687 - Smooth Loss: 3.23339--------
+
+
+-------  Loss of Run 24896: 3.19392 - Smooth Loss: 3.08272--------
+
+
+-------  Loss of Run 24960: 2.93701 - Smooth Loss: 3.18107--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: das jungfrau ist nicht ! ist , weg ist zu sagen . <andere> ist ist ich ist der schaedelspalten ! <andere> nun doktor , es gewichen ! <andere> ! er an ! zu ! hoff ! ! ! ! ! ! ! ! ! ! , , , , , , ! , , , , , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+das arme tier .
+
+-------  Loss of Run 25024: 3.13496 - Smooth Loss: 2.9469--------
+
+
+-------  Loss of Run 25088: 2.92043 - Smooth Loss: 3.12423--------
+
+
+-------  Loss of Run 25152: 3.28994 - Smooth Loss: 2.9389--------
+
+
+-------  Loss of Run 25216: 3.20371 - Smooth Loss: 3.28562--------
+
+
+-------  Loss of Run 25280: 3.0164 - Smooth Loss: 3.19435--------
+
+
+-------  Loss of Run 25344: 3.18464 - Smooth Loss: 3.02481--------
+
+
+-------  Loss of Run 25408: 3.04109 - Smooth Loss: 3.17746--------
+
+
+-------  Loss of Run 25472: 3.14254 - Smooth Loss: 3.04616--------
+
+
+-------  Loss of Run 25536: 3.00578 - Smooth Loss: 3.1357--------
+
+
+-------  Loss of Run 25600: 3.0771 - Smooth Loss: 3.00935--------
+
+
+-------  Loss of Run 25664: 2.97831 - Smooth Loss: 3.07216--------
+
+
+-------  Loss of Run 25728: 3.23056 - Smooth Loss: 2.99092--------
+
+
+-------  Loss of Run 25792: 3.2906 - Smooth Loss: 3.23356--------
+
+
+-------  Loss of Run 25856: 3.09639 - Smooth Loss: 3.28089--------
+
+
+-------  Loss of Run 25920: 3.00686 - Smooth Loss: 3.09191--------
+
+
+-------  Loss of Run 25984: 2.97804 - Smooth Loss: 3.00542--------
+
+
+-------  Loss of Run 26048: 2.99605 - Smooth Loss: 2.97894--------
+
+
+-------  Loss of Run 26112: 3.28288 - Smooth Loss: 3.01039--------
+
+
+-------  Loss of Run 26176: 3.01556 - Smooth Loss: 3.26952--------
+
+
+-------  Loss of Run 26240: 2.8759 - Smooth Loss: 3.00857--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich nur , , er schneider einzuschaerfen , daß er liebt . genauste mißt , und macht , und ist die . und an die daß fueße an falten werfen ! in in rotem und in rotem ist er in ist ist das auf dem herzen , die ich die dampf daran und macht er gottes , und macht ich augenblick tag . . 
+ 
+Doing Generalizationtest with new Sequence
+das treue herz , du bist !
+
+-------  Loss of Run 26304: 3.11996 - Smooth Loss: 2.8881--------
+
+
+-------  Loss of Run 26368: 2.95 - Smooth Loss: 3.11146--------
+
+
+-------  Loss of Run 26432: 2.93045 - Smooth Loss: 2.94902--------
+
+
+-------  Loss of Run 26496: 2.92537 - Smooth Loss: 2.93019--------
+
+
+-------  Loss of Run 26560: 3.09608 - Smooth Loss: 2.9339--------
+
+
+-------  Loss of Run 26624: 3.16403 - Smooth Loss: 3.09948--------
+
+
+-------  Loss of Run 26688: 3.28111 - Smooth Loss: 3.16989--------
+
+
+-------  Loss of Run 26752: 3.02386 - Smooth Loss: 3.26825--------
+
+
+-------  Loss of Run 26816: 3.02382 - Smooth Loss: 3.02386--------
+
+
+-------  Loss of Run 26880: 3.11975 - Smooth Loss: 3.02862--------
+
+
+-------  Loss of Run 26944: 2.98342 - Smooth Loss: 3.11293--------
+
+
+-------  Loss of Run 27008: 2.83054 - Smooth Loss: 2.97577--------
+
+
+-------  Loss of Run 27072: 3.1044 - Smooth Loss: 2.84423--------
+
+
+-------  Loss of Run 27136: 2.99559 - Smooth Loss: 3.09896--------
+
+
+-------  Loss of Run 27200: 2.6622 - Smooth Loss: 2.97892--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ein nicht allein ihr seid ihr herr haeufig , seht sind wir , und traenk bin . <andere> wie wuerfle ! <mephisto> , und das das sehr nennt , daß gar mehr mehr und kurzsinn . <andere> ich die <andere> wie ! die ich einfalt der die , , , , , , , , , , , , , , , ! ! 
+ 
+Doing Generalizationtest with new Sequence
+das treue rein .
+
+-------  Loss of Run 27264: 2.78912 - Smooth Loss: 2.66855--------
+
+
+-------  Loss of Run 27328: 2.96525 - Smooth Loss: 2.79792--------
+
+
+-------  Loss of Run 27392: 2.87452 - Smooth Loss: 2.96071--------
+
+
+-------  Loss of Run 27456: 2.83249 - Smooth Loss: 2.87242--------
+
+
+-------  Loss of Run 27520: 2.79567 - Smooth Loss: 2.83065--------
+
+
+-------  Loss of Run 27584: 2.77055 - Smooth Loss: 2.79441--------
+
+
+-------  Loss of Run 27648: 3.06228 - Smooth Loss: 2.78514--------
+
+
+-------  Loss of Run 27712: 2.86751 - Smooth Loss: 3.05254--------
+
+
+-------  Loss of Run 27776: 2.89651 - Smooth Loss: 2.86896--------
+
+
+-------  Loss of Run 27840: 3.11533 - Smooth Loss: 2.90745--------
+
+
+-------  Loss of Run 27904: 2.93567 - Smooth Loss: 3.10635--------
+
+
+-------  Loss of Run 27968: 2.97473 - Smooth Loss: 2.93762--------
+
+
+-------  Loss of Run 28032: 2.99311 - Smooth Loss: 2.97565--------
+
+
+-------  Loss of Run 28096: 2.98833 - Smooth Loss: 2.99287--------
+
+
+-------  Loss of Run 28160: 2.71962 - Smooth Loss: 2.9749--------
+
+
+-------  Loss of Run 28224: 2.86946 - Smooth Loss: 2.72711--------
+
+
+-------  Loss of Run 28288: 2.82799 - Smooth Loss: 2.86739--------
+
+
+-------  Loss of Run 28352: 2.75793 - Smooth Loss: 2.82449--------
+
+
+-------  Loss of Run 28416: 2.8908 - Smooth Loss: 2.76458--------
+
+
+-------  Loss of Run 28480: 2.67793 - Smooth Loss: 2.88015--------
+
+
+-------  Loss of Run 28544: 2.79916 - Smooth Loss: 2.68399--------
+
+
+-------  Loss of Run 28608: 2.88711 - Smooth Loss: 2.80356--------
+
+
+-------  Loss of Run 28672: 2.76448 - Smooth Loss: 2.88098--------
+
+
+-------  Loss of Run 28736: 3.02613 - Smooth Loss: 2.77756--------
+
+
+-------  Loss of Run 28800: 2.75511 - Smooth Loss: 3.01258--------
+
+
+-------  Loss of Run 28864: 2.79794 - Smooth Loss: 2.75725--------
+
+
+-------  Loss of Run 28928: 2.60851 - Smooth Loss: 2.78847--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: beichte mich , wehe mich in magst , mich und leib bahn sohn . tiefe , glauben . in faust , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das treue liebe pein ?
+
+-------  Loss of Run 28992: 2.59225 - Smooth Loss: 2.6077--------
+
+
+-------  Loss of Run 29056: 2.6478 - Smooth Loss: 2.59502--------
+
+
+-------  Loss of Run 29120: 2.7952 - Smooth Loss: 2.65517--------
+
+
+-------  Loss of Run 29184: 2.6846 - Smooth Loss: 2.78967--------
+
+
+-------  Loss of Run 29248: 2.75113 - Smooth Loss: 2.68792--------
+
+
+-------  Loss of Run 29312: 2.83526 - Smooth Loss: 2.75533--------
+
+
+-------  Loss of Run 29376: 2.5325 - Smooth Loss: 2.82012--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: mittag . und dem selbstgesteckten felsennasen wenn geist , und soll nun , , das , mir . was gleichfalls anzulegen nieder mir , und , und , so , so dort herz ! , <faust> du , kleide , ich , , macht noch engen erdelebens fuehlen , um , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ja , und stehst nur ?
+
+-------  Loss of Run 29440: 2.54021 - Smooth Loss: 2.53289--------
+
+
+-------  Loss of Run 29504: 2.71924 - Smooth Loss: 2.54916--------
+
+
+-------  Loss of Run 29568: 2.66977 - Smooth Loss: 2.71676--------
+
+
+-------  Loss of Run 29632: 2.59346 - Smooth Loss: 2.66595--------
+
+
+-------  Loss of Run 29696: 2.71309 - Smooth Loss: 2.59944--------
+
+
+-------  Loss of Run 29760: 2.67202 - Smooth Loss: 2.71104--------
+
+
+-------  Loss of Run 29824: 2.72393 - Smooth Loss: 2.67461--------
+
+
+-------  Loss of Run 29888: 2.62969 - Smooth Loss: 2.71921--------
+
+
+-------  Loss of Run 29952: 2.66768 - Smooth Loss: 2.63159--------
+
+
+-------  Loss of Run 30016: 2.81069 - Smooth Loss: 2.67483--------
+
+
+-------  Loss of Run 30080: 2.68537 - Smooth Loss: 2.80442--------
+
+
+-------  Loss of Run 30144: 2.673 - Smooth Loss: 2.68475--------
+
+
+-------  Loss of Run 30208: 2.93614 - Smooth Loss: 2.68616--------
+
+
+-------  Loss of Run 30272: 2.65069 - Smooth Loss: 2.92187--------
+
+
+-------  Loss of Run 30336: 2.61421 - Smooth Loss: 2.64887--------
+
+
+-------  Loss of Run 30400: 2.6111 - Smooth Loss: 2.61405--------
+
+
+-------  Loss of Run 30464: 2.5454 - Smooth Loss: 2.60781--------
+
+
+-------  Loss of Run 30528: 2.91645 - Smooth Loss: 2.56395--------
+
+
+-------  Loss of Run 30592: 2.84059 - Smooth Loss: 2.91266--------
+
+
+-------  Loss of Run 30656: 2.61029 - Smooth Loss: 2.82907--------
+
+
+-------  Loss of Run 30720: 2.77341 - Smooth Loss: 2.61844--------
+
+
+-------  Loss of Run 30784: 2.61715 - Smooth Loss: 2.7656--------
+
+
+-------  Loss of Run 30848: 2.68912 - Smooth Loss: 2.62074--------
+
+
+-------  Loss of Run 30912: 2.65839 - Smooth Loss: 2.68759--------
+
+
+-------  Loss of Run 30976: 2.60943 - Smooth Loss: 2.65594--------
+
+
+-------  Loss of Run 31040: 2.56945 - Smooth Loss: 2.60743--------
+
+
+-------  Loss of Run 31104: 2.48483 - Smooth Loss: 2.56522--------
+
+
+-------  Loss of Run 31168: 2.74261 - Smooth Loss: 2.49772--------
+
+
+-------  Loss of Run 31232: 2.68372 - Smooth Loss: 2.73967--------
+
+
+-------  Loss of Run 31296: 2.81238 - Smooth Loss: 2.69015--------
+
+
+-------  Loss of Run 31360: 2.63943 - Smooth Loss: 2.80373--------
+
+
+-------  Loss of Run 31424: 2.69835 - Smooth Loss: 2.64237--------
+
+
+-------  Loss of Run 31488: 2.72452 - Smooth Loss: 2.69966--------
+
+
+-------  Loss of Run 31552: 2.47931 - Smooth Loss: 2.71226--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ach , der kannibalisch wohl , als wie fuenfhundert saeuen ! <mephisto> das volk ist , , seht , , wie wohl’s ihm geht ! <andere> wie ! ! ! ! ! ! ! ! ! ! , , , , , ! ! , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ja , der herr doktor wohl zu gut , so sehr wohl zu schauen , so gut und wenn ich nicht so ein wahres kunststueck hoeren . die welt mit einem fenster , die vier winde haben . ist ein ueberirdisches vergnuegen , dann in den gebirgen liegen und erd und taten zu machen , und ziel . und draengt , und laeßt sich
+
+-------  Loss of Run 31616: 2.46936 - Smooth Loss: 2.47881--------
+
+
+-------  Loss of Run 31680: 2.45551 - Smooth Loss: 2.46866--------
+
+
+-------  Loss of Run 31744: 2.5764 - Smooth Loss: 2.46156--------
+
+
+-------  Loss of Run 31808: 2.78334 - Smooth Loss: 2.58674--------
+
+
+-------  Loss of Run 31872: 2.55406 - Smooth Loss: 2.77188--------
+
+
+-------  Loss of Run 31936: 2.32609 - Smooth Loss: 2.54266--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , den ihr zu , schoen so schoen wir seid . wenn . <andere> fliegenschnauz und mueckennas umschwaermt mir die so nackte ! frosch . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das arme tier !
+
+-------  Loss of Run 32000: 2.48525 - Smooth Loss: 2.33405--------
+
+
+-------  Loss of Run 32064: 2.24923 - Smooth Loss: 2.47345--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich auf unter auf von zu jenem stein , von ins wir von der wandrung rasten und in durch ich in gedankenvoll allein und und mich mit mit und mit mit und wie mich mann , mit dunkeln mit . mit bunter , und , und , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das arme tier !
+
+-------  Loss of Run 32128: 2.43403 - Smooth Loss: 2.25847--------
+
+
+-------  Loss of Run 32192: 2.39869 - Smooth Loss: 2.43226--------
+
+
+-------  Loss of Run 32256: 2.67678 - Smooth Loss: 2.41259--------
+
+
+-------  Loss of Run 32320: 2.45432 - Smooth Loss: 2.66566--------
+
+
+-------  Loss of Run 32384: 2.31367 - Smooth Loss: 2.44728--------
+
+
+-------  Loss of Run 32448: 2.3516 - Smooth Loss: 2.31556--------
+
+
+-------  Loss of Run 32512: 2.51613 - Smooth Loss: 2.35983--------
+
+
+-------  Loss of Run 32576: 2.39519 - Smooth Loss: 2.51009--------
+
+
+-------  Loss of Run 32640: 2.69776 - Smooth Loss: 2.41032--------
+
+
+-------  Loss of Run 32704: 2.61483 - Smooth Loss: 2.69361--------
+
+
+-------  Loss of Run 32768: 2.33478 - Smooth Loss: 2.60083--------
+
+
+-------  Loss of Run 32832: 2.38387 - Smooth Loss: 2.33723--------
+
+
+-------  Loss of Run 32896: 2.57376 - Smooth Loss: 2.39336--------
+
+
+-------  Loss of Run 32960: 2.42214 - Smooth Loss: 2.56618--------
+
+
+-------  Loss of Run 33024: 2.56972 - Smooth Loss: 2.42952--------
+
+
+-------  Loss of Run 33088: 2.22657 - Smooth Loss: 2.55257--------
+
+
+-------  Loss of Run 33152: 2.50479 - Smooth Loss: 2.24048--------
+
+
+-------  Loss of Run 33216: 2.49604 - Smooth Loss: 2.50435--------
+
+
+-------  Loss of Run 33280: 2.61508 - Smooth Loss: 2.50199--------
+
+
+-------  Loss of Run 33344: 2.36741 - Smooth Loss: 2.6027--------
+
+
+-------  Loss of Run 33408: 2.35568 - Smooth Loss: 2.36682--------
+
+
+-------  Loss of Run 33472: 2.77829 - Smooth Loss: 2.37681--------
+
+
+-------  Loss of Run 33536: 2.52443 - Smooth Loss: 2.7656--------
+
+
+-------  Loss of Run 33600: 2.51336 - Smooth Loss: 2.52388--------
+
+
+-------  Loss of Run 33664: 2.40613 - Smooth Loss: 2.50799--------
+
+
+-------  Loss of Run 33728: 2.5665 - Smooth Loss: 2.41414--------
+
+
+-------  Loss of Run 33792: 2.32035 - Smooth Loss: 2.55419--------
+
+
+-------  Loss of Run 33856: 2.40854 - Smooth Loss: 2.32476--------
+
+
+-------  Loss of Run 33920: 2.3216 - Smooth Loss: 2.40419--------
+
+
+-------  Loss of Run 33984: 2.37505 - Smooth Loss: 2.32427--------
+
+
+-------  Loss of Run 34048: 2.49225 - Smooth Loss: 2.38091--------
+
+
+-------  Loss of Run 34112: 2.37488 - Smooth Loss: 2.48638--------
+
+
+-------  Loss of Run 34176: 2.38164 - Smooth Loss: 2.37522--------
+
+
+-------  Loss of Run 34240: 2.48264 - Smooth Loss: 2.38669--------
+
+
+-------  Loss of Run 34304: 2.13529 - Smooth Loss: 2.46527--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich muß , ich muß es frohere maer ! ich hoffe , sie , , , , , , , , ! und , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das hat ein marterort ? was heißt das arme gretchen nicht ungetroestet gehn , dann wird von deinen rock und muetze die maske muß mich nicht mehr .
+
+-------  Loss of Run 34368: 2.50034 - Smooth Loss: 2.15354--------
+
+
+-------  Loss of Run 34432: 2.39334 - Smooth Loss: 2.49499--------
+
+
+-------  Loss of Run 34496: 2.31559 - Smooth Loss: 2.38945--------
+
+
+-------  Loss of Run 34560: 2.43362 - Smooth Loss: 2.32149--------
+
+
+-------  Loss of Run 34624: 2.51305 - Smooth Loss: 2.43759--------
+
+
+-------  Loss of Run 34688: 2.24031 - Smooth Loss: 2.49941--------
+
+
+-------  Loss of Run 34752: 2.44412 - Smooth Loss: 2.2505--------
+
+
+-------  Loss of Run 34816: 2.38251 - Smooth Loss: 2.44104--------
+
+
+-------  Loss of Run 34880: 2.33895 - Smooth Loss: 2.38033--------
+
+
+-------  Loss of Run 34944: 2.55178 - Smooth Loss: 2.34959--------
+
+
+-------  Loss of Run 35008: 2.34619 - Smooth Loss: 2.5415--------
+
+
+-------  Loss of Run 35072: 2.19185 - Smooth Loss: 2.33847--------
+
+
+-------  Loss of Run 35136: 2.38508 - Smooth Loss: 2.20151--------
+
+
+-------  Loss of Run 35200: 2.27889 - Smooth Loss: 2.37977--------
+
+
+-------  Loss of Run 35264: 2.34174 - Smooth Loss: 2.28204--------
+
+
+-------  Loss of Run 35328: 2.21629 - Smooth Loss: 2.33547--------
+
+
+-------  Loss of Run 35392: 2.24637 - Smooth Loss: 2.2178--------
+
+
+-------  Loss of Run 35456: 2.23388 - Smooth Loss: 2.24575--------
+
+
+-------  Loss of Run 35520: 2.27612 - Smooth Loss: 2.23599--------
+
+
+-------  Loss of Run 35584: 2.29822 - Smooth Loss: 2.27722--------
+
+
+-------  Loss of Run 35648: 2.32281 - Smooth Loss: 2.29945--------
+
+
+-------  Loss of Run 35712: 2.18845 - Smooth Loss: 2.3161--------
+
+
+-------  Loss of Run 35776: 2.28275 - Smooth Loss: 2.19317--------
+
+
+-------  Loss of Run 35840: 2.3358 - Smooth Loss: 2.2854--------
+
+
+-------  Loss of Run 35904: 2.1682 - Smooth Loss: 2.32742--------
+
+
+-------  Loss of Run 35968: 2.11172 - Smooth Loss: 2.16537--------
+
+
+-------  Loss of Run 36032: 2.1983 - Smooth Loss: 2.11605--------
+
+
+-------  Loss of Run 36096: 2.18594 - Smooth Loss: 2.19768--------
+
+
+-------  Loss of Run 36160: 2.11541 - Smooth Loss: 2.18242--------
+
+
+-------  Loss of Run 36224: 2.16055 - Smooth Loss: 2.11767--------
+
+
+-------  Loss of Run 36288: 2.19568 - Smooth Loss: 2.16231--------
+
+
+-------  Loss of Run 36352: 1.99726 - Smooth Loss: 2.18576--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich moerder baubo bei ! , als reitet auf dem sie . <andere> nun , du , du ehre gebuehrt ! frau baubo vor ! und angefuehrt ! und tuechtig schwein und mutter drauf , im guckt der der hexenhauf . <andere> der , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das treue herz ! o weh , mein freund ! komm mit dem himmel , die menge zu nur der herr , ihr ein schauer kornigen eises in der naehe ueber die natur , mit vielen graden , die eine flasche , der sinken regen . die kunst , der ich nur die sonne duldet kein weißes , das ende in der sinn und
+
+-------  Loss of Run 36416: 2.24469 - Smooth Loss: 2.00964--------
+
+
+-------  Loss of Run 36480: 2.25361 - Smooth Loss: 2.24514--------
+
+
+-------  Loss of Run 36544: 2.29092 - Smooth Loss: 2.25548--------
+
+
+-------  Loss of Run 36608: 2.13936 - Smooth Loss: 2.28334--------
+
+
+-------  Loss of Run 36672: 2.18279 - Smooth Loss: 2.14154--------
+
+
+-------  Loss of Run 36736: 2.23472 - Smooth Loss: 2.18539--------
+
+
+-------  Loss of Run 36800: 1.98247 - Smooth Loss: 2.22211--------
+
+
+-------  Loss of Run 36864: 2.17906 - Smooth Loss: 1.9923--------
+
+
+-------  Loss of Run 36928: 1.94666 - Smooth Loss: 2.16744--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , zu fenster . tausend <andere> das bruder , wer ! ich gehe ein einmal ein . geschwind ! geschwind wir muessen wort nicht begegnen . die hand mir die welt ihren besen fuehrt die wird dich am besten karessieren . <faust> der du , du will , nicht , , , , , , , , , , , . . . , 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , so komm mit einem haus , wenn ich nicht halb bist du nichts zu erscheinen ich dich am endewas du bist . liebkosend .
+
+-------  Loss of Run 36992: 2.01546 - Smooth Loss: 1.9501--------
+
+
+-------  Loss of Run 37056: 2.15805 - Smooth Loss: 2.02259--------
+
+
+-------  Loss of Run 37120: 2.33798 - Smooth Loss: 2.16704--------
+
+
+-------  Loss of Run 37184: 2.0861 - Smooth Loss: 2.32538--------
+
+
+-------  Loss of Run 37248: 2.26306 - Smooth Loss: 2.09495--------
+
+
+-------  Loss of Run 37312: 2.04911 - Smooth Loss: 2.25236--------
+
+
+-------  Loss of Run 37376: 2.2477 - Smooth Loss: 2.05904--------
+
+
+-------  Loss of Run 37440: 2.26202 - Smooth Loss: 2.24841--------
+
+
+-------  Loss of Run 37504: 2.06631 - Smooth Loss: 2.25224--------
+
+
+-------  Loss of Run 37568: 2.00964 - Smooth Loss: 2.06348--------
+
+
+-------  Loss of Run 37632: 2.43446 - Smooth Loss: 2.03088--------
+
+
+-------  Loss of Run 37696: 2.15323 - Smooth Loss: 2.4204--------
+
+
+-------  Loss of Run 37760: 2.23091 - Smooth Loss: 2.15711--------
+
+
+-------  Loss of Run 37824: 2.11213 - Smooth Loss: 2.22497--------
+
+
+-------  Loss of Run 37888: 1.9563 - Smooth Loss: 2.10434--------
+
+
+-------  Loss of Run 37952: 1.99693 - Smooth Loss: 1.95833--------
+
+
+-------  Loss of Run 38016: 2.09707 - Smooth Loss: 2.00194--------
+
+
+-------  Loss of Run 38080: 2.01828 - Smooth Loss: 2.09313--------
+
+
+-------  Loss of Run 38144: 2.24241 - Smooth Loss: 2.02948--------
+
+
+-------  Loss of Run 38208: 2.0097 - Smooth Loss: 2.23077--------
+
+
+-------  Loss of Run 38272: 2.02086 - Smooth Loss: 2.01026--------
+
+
+-------  Loss of Run 38336: 2.12042 - Smooth Loss: 2.02584--------
+
+
+-------  Loss of Run 38400: 2.24714 - Smooth Loss: 2.12676--------
+
+
+-------  Loss of Run 38464: 2.06636 - Smooth Loss: 2.2381--------
+
+
+-------  Loss of Run 38528: 2.00221 - Smooth Loss: 2.06315--------
+
+
+-------  Loss of Run 38592: 1.85012 - Smooth Loss: 1.99461--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: goettergleichen , und wie dreht man euch auf alten weg erreicht , was ein , lieber teufel . . <faust> ja heißt , nun das , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ja , der herr ist ein spiel .
+
+-------  Loss of Run 38656: 2.06743 - Smooth Loss: 1.86099--------
+
+
+-------  Loss of Run 38720: 2.05015 - Smooth Loss: 2.06656--------
+
+
+-------  Loss of Run 38784: 2.03229 - Smooth Loss: 2.04925--------
+
+
+-------  Loss of Run 38848: 2.09603 - Smooth Loss: 2.03548--------
+
+
+-------  Loss of Run 38912: 2.14374 - Smooth Loss: 2.09842--------
+
+
+-------  Loss of Run 38976: 2.09878 - Smooth Loss: 2.1415--------
+
+
+-------  Loss of Run 39040: 1.91599 - Smooth Loss: 2.08964--------
+
+
+-------  Loss of Run 39104: 1.91721 - Smooth Loss: 1.91605--------
+
+
+-------  Loss of Run 39168: 2.33585 - Smooth Loss: 1.93814--------
+
+
+-------  Loss of Run 39232: 1.98993 - Smooth Loss: 2.31855--------
+
+
+-------  Loss of Run 39296: 2.03458 - Smooth Loss: 1.99216--------
+
+
+-------  Loss of Run 39360: 2.06295 - Smooth Loss: 2.036--------
+
+
+-------  Loss of Run 39424: 2.0489 - Smooth Loss: 2.06225--------
+
+
+-------  Loss of Run 39488: 2.17691 - Smooth Loss: 2.0553--------
+
+
+-------  Loss of Run 39552: 1.99585 - Smooth Loss: 2.16786--------
+
+
+-------  Loss of Run 39616: 1.90078 - Smooth Loss: 1.99109--------
+
+
+-------  Loss of Run 39680: 1.93135 - Smooth Loss: 1.90231--------
+
+
+-------  Loss of Run 39744: 2.00846 - Smooth Loss: 1.93521--------
+
+
+-------  Loss of Run 39808: 2.22694 - Smooth Loss: 2.01939--------
+
+
+-------  Loss of Run 39872: 1.80124 - Smooth Loss: 2.20565--------
+
+
+-------  Loss of Run 39936: 1.94387 - Smooth Loss: 1.80837--------
+
+
+-------  Loss of Run 40000: 2.15916 - Smooth Loss: 1.95463--------
+
+
+-------  Loss of Run 40064: 2.12521 - Smooth Loss: 2.15746--------
+
+
+-------  Loss of Run 40128: 2.01086 - Smooth Loss: 2.11949--------
+
+
+-------  Loss of Run 40192: 1.96423 - Smooth Loss: 2.00853--------
+
+
+-------  Loss of Run 40256: 2.03102 - Smooth Loss: 1.96757--------
+
+
+-------  Loss of Run 40320: 2.05089 - Smooth Loss: 2.03201--------
+
+
+-------  Loss of Run 40384: 1.776 - Smooth Loss: 2.03715--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich , es es schon zu nichts <andere> die mir winterlich im leibe , ich wuenschte schnee und frost auf meiner bahn . die traurig steigt die unvollkommne , , , und , , , , und , , , , , und und und , , und und , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+das treue liebe puppe , fuercht ihn !
+
+-------  Loss of Run 40448: 1.8878 - Smooth Loss: 1.78159--------
+
+
+-------  Loss of Run 40512: 2.13257 - Smooth Loss: 1.90004--------
+
+
+-------  Loss of Run 40576: 2.03369 - Smooth Loss: 2.12762--------
+
+
+-------  Loss of Run 40640: 1.84082 - Smooth Loss: 2.02404--------
+
+
+-------  Loss of Run 40704: 1.85825 - Smooth Loss: 1.84169--------
+
+
+-------  Loss of Run 40768: 2.05911 - Smooth Loss: 1.8683--------
+
+
+-------  Loss of Run 40832: 1.8061 - Smooth Loss: 2.04646--------
+
+
+-------  Loss of Run 40896: 1.80519 - Smooth Loss: 1.80606--------
+
+
+-------  Loss of Run 40960: 2.05702 - Smooth Loss: 1.81778--------
+
+
+-------  Loss of Run 41024: 1.86641 - Smooth Loss: 2.04749--------
+
+
+-------  Loss of Run 41088: 1.9467 - Smooth Loss: 1.87043--------
+
+
+-------  Loss of Run 41152: 2.05345 - Smooth Loss: 1.95204--------
+
+
+-------  Loss of Run 41216: 1.8906 - Smooth Loss: 2.0453--------
+
+
+-------  Loss of Run 41280: 1.95588 - Smooth Loss: 1.89386--------
+
+
+-------  Loss of Run 41344: 1.75892 - Smooth Loss: 1.94603--------
+
+
+-------  Loss of Run 41408: 1.97894 - Smooth Loss: 1.76992--------
+
+
+-------  Loss of Run 41472: 1.70283 - Smooth Loss: 1.96513--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: zu in fangen ! dem dampfe gestanden wahrheit , das . sich in der und klarheit , und abgestreift den erdensohn ich , und , cherub , dessen freie kraft , durch die nirgends der arzenei , , , , , , , , , , , , , , , , , , , , , , , , , . , , 
+ 
+Doing Generalizationtest with new Sequence
+doch ein dienst ist wohl des andern wert .
+
+-------  Loss of Run 41536: 2.07608 - Smooth Loss: 1.72149--------
+
+
+-------  Loss of Run 41600: 1.91798 - Smooth Loss: 2.06818--------
+
+
+-------  Loss of Run 41664: 1.79707 - Smooth Loss: 1.91193--------
+
+
+-------  Loss of Run 41728: 2.04026 - Smooth Loss: 1.80923--------
+
+
+-------  Loss of Run 41792: 1.92653 - Smooth Loss: 2.03458--------
+
+
+-------  Loss of Run 41856: 1.7084 - Smooth Loss: 1.91562--------
+
+
+-------  Loss of Run 41920: 1.70831 - Smooth Loss: 1.7084--------
+
+
+-------  Loss of Run 41984: 1.92593 - Smooth Loss: 1.71919--------
+
+
+-------  Loss of Run 42048: 1.76487 - Smooth Loss: 1.91788--------
+
+
+-------  Loss of Run 42112: 1.80439 - Smooth Loss: 1.76684--------
+
+
+-------  Loss of Run 42176: 1.90331 - Smooth Loss: 1.80934--------
+
+
+-------  Loss of Run 42240: 1.8341 - Smooth Loss: 1.89985--------
+
+
+-------  Loss of Run 42304: 1.90168 - Smooth Loss: 1.83748--------
+
+
+-------  Loss of Run 42368: 2.01275 - Smooth Loss: 1.90724--------
+
+
+-------  Loss of Run 42432: 1.98154 - Smooth Loss: 2.01119--------
+
+
+-------  Loss of Run 42496: 2.0051 - Smooth Loss: 1.98272--------
+
+
+-------  Loss of Run 42560: 1.83665 - Smooth Loss: 1.99667--------
+
+
+-------  Loss of Run 42624: 1.98802 - Smooth Loss: 1.84422--------
+
+
+-------  Loss of Run 42688: 1.8302 - Smooth Loss: 1.98013--------
+
+
+-------  Loss of Run 42752: 1.80091 - Smooth Loss: 1.82874--------
+
+
+-------  Loss of Run 42816: 1.93534 - Smooth Loss: 1.80763--------
+
+
+-------  Loss of Run 42880: 1.90868 - Smooth Loss: 1.934--------
+
+
+-------  Loss of Run 42944: 1.82105 - Smooth Loss: 1.9043--------
+
+
+-------  Loss of Run 43008: 1.72382 - Smooth Loss: 1.81619--------
+
+
+-------  Loss of Run 43072: 1.97281 - Smooth Loss: 1.73627--------
+
+
+-------  Loss of Run 43136: 1.68065 - Smooth Loss: 1.9582--------
+
+
+-------  Loss of Run 43200: 1.90748 - Smooth Loss: 1.69199--------
+
+
+-------  Loss of Run 43264: 1.95652 - Smooth Loss: 1.90993--------
+
+
+-------  Loss of Run 43328: 1.87747 - Smooth Loss: 1.95256--------
+
+
+-------  Loss of Run 43392: 1.73218 - Smooth Loss: 1.87021--------
+
+
+-------  Loss of Run 43456: 1.77543 - Smooth Loss: 1.73434--------
+
+
+-------  Loss of Run 43520: 2.07775 - Smooth Loss: 1.79054--------
+
+
+-------  Loss of Run 43584: 1.77186 - Smooth Loss: 2.06246--------
+
+
+-------  Loss of Run 43648: 1.94452 - Smooth Loss: 1.78049--------
+
+
+-------  Loss of Run 43712: 1.71263 - Smooth Loss: 1.93292--------
+
+
+-------  Loss of Run 43776: 1.77943 - Smooth Loss: 1.71597--------
+
+
+-------  Loss of Run 43840: 1.90595 - Smooth Loss: 1.78575--------
+
+
+-------  Loss of Run 43904: 1.60064 - Smooth Loss: 1.89069--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: . <andere> ein schauer tor ! euch schaden , der und alle sterne erde ersten an alle in dem luft . und . und nachbarin ! , ! ! <andere> ! meinem schoß , ! ! , , , , , , ! ! , , , , und , und und , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+ein teil von jener kraft , der stets das gute geist . es ist nicht saettigt , du kannst ! wohin soll bei dir gefaellt . die ferne liebender sterne lust . die kraft ist jahrelang geschaeftig , die tiefe nacht .
+
+-------  Loss of Run 43968: 1.82553 - Smooth Loss: 1.61189--------
+
+
+-------  Loss of Run 44032: 1.7624 - Smooth Loss: 1.82238--------
+
+
+-------  Loss of Run 44096: 1.79194 - Smooth Loss: 1.76388--------
+
+
+-------  Loss of Run 44160: 1.60202 - Smooth Loss: 1.78244--------
+
+
+-------  Loss of Run 44224: 1.79976 - Smooth Loss: 1.61191--------
+
+
+-------  Loss of Run 44288: 1.61164 - Smooth Loss: 1.79036--------
+
+
+-------  Loss of Run 44352: 1.97504 - Smooth Loss: 1.62981--------
+
+
+-------  Loss of Run 44416: 1.73006 - Smooth Loss: 1.96279--------
+
+
+-------  Loss of Run 44480: 1.78939 - Smooth Loss: 1.73303--------
+
+
+-------  Loss of Run 44544: 1.74539 - Smooth Loss: 1.78719--------
+
+
+-------  Loss of Run 44608: 1.72371 - Smooth Loss: 1.7443--------
+
+
+-------  Loss of Run 44672: 1.69325 - Smooth Loss: 1.72218--------
+
+
+-------  Loss of Run 44736: 1.66578 - Smooth Loss: 1.69188--------
+
+
+-------  Loss of Run 44800: 1.7348 - Smooth Loss: 1.66923--------
+
+
+-------  Loss of Run 44864: 1.63005 - Smooth Loss: 1.72957--------
+
+
+-------  Loss of Run 44928: 1.83176 - Smooth Loss: 1.64014--------
+
+
+-------  Loss of Run 44992: 1.60551 - Smooth Loss: 1.82045--------
+
+
+-------  Loss of Run 45056: 1.84222 - Smooth Loss: 1.61735--------
+
+
+-------  Loss of Run 45120: 1.77396 - Smooth Loss: 1.83881--------
+
+
+-------  Loss of Run 45184: 1.78308 - Smooth Loss: 1.77442--------
+
+
+-------  Loss of Run 45248: 1.79 - Smooth Loss: 1.78342--------
+
+
+-------  Loss of Run 45312: 1.68023 - Smooth Loss: 1.78451--------
+
+
+-------  Loss of Run 45376: 1.61778 - Smooth Loss: 1.67711--------
+
+
+-------  Loss of Run 45440: 1.65522 - Smooth Loss: 1.61965--------
+
+
+-------  Loss of Run 45504: 1.54027 - Smooth Loss: 1.64947--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ! welche not ! <andere> ich sterbe ! das ist bald gesagt und balder noch getan getan was steht ihr weiber , heult und klagt ? her her und hoert mich an ! alle treten . ihn . ich erster , sieh ! du , , , , , , , , , , , , , , . . . , , 
+ 
+Doing Generalizationtest with new Sequence
+doch ein dienst ist wohl des andern wert .
+
+-------  Loss of Run 45568: 1.78926 - Smooth Loss: 1.55272--------
+
+
+-------  Loss of Run 45632: 1.80595 - Smooth Loss: 1.7901--------
+
+
+-------  Loss of Run 45696: 1.71864 - Smooth Loss: 1.80158--------
+
+
+-------  Loss of Run 45760: 1.70675 - Smooth Loss: 1.71805--------
+
+
+-------  Loss of Run 45824: 1.62166 - Smooth Loss: 1.7025--------
+
+
+-------  Loss of Run 45888: 1.64354 - Smooth Loss: 1.62276--------
+
+
+-------  Loss of Run 45952: 1.60324 - Smooth Loss: 1.64152--------
+
+
+-------  Loss of Run 46016: 1.67379 - Smooth Loss: 1.60677--------
+
+
+-------  Loss of Run 46080: 1.60691 - Smooth Loss: 1.67045--------
+
+
+-------  Loss of Run 46144: 1.54113 - Smooth Loss: 1.60363--------
+
+
+-------  Loss of Run 46208: 1.79274 - Smooth Loss: 1.55371--------
+
+
+-------  Loss of Run 46272: 1.79853 - Smooth Loss: 1.79303--------
+
+
+-------  Loss of Run 46336: 1.64812 - Smooth Loss: 1.79101--------
+
+
+-------  Loss of Run 46400: 1.95128 - Smooth Loss: 1.66328--------
+
+
+-------  Loss of Run 46464: 1.68838 - Smooth Loss: 1.93814--------
+
+
+-------  Loss of Run 46528: 1.66152 - Smooth Loss: 1.68703--------
+
+
+-------  Loss of Run 46592: 1.92791 - Smooth Loss: 1.67484--------
+
+
+-------  Loss of Run 46656: 1.47801 - Smooth Loss: 1.90541--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: das ! einen floh ! habt ihr das wohl gefaßt <mephisto> <mephisto> wort ist ein ein saubrer gast . <mephisto> es war einmal ein koenig der hatt einen großen floh <andere> den liebt’ er gar , als wenig als wie seinen eignen sohn . siebel rief er seinen eignen , der ! ! ! , , , , , . . . . ! 
+ 
+Doing Generalizationtest with new Sequence
+doch ein teil von jener kraft , der stets das boese will sich nicht freventlich verscherzen ! wodurch bewegt er ganz willkommner gast .
+
+-------  Loss of Run 46720: 1.45272 - Smooth Loss: 1.47674--------
+
+
+-------  Loss of Run 46784: 1.68807 - Smooth Loss: 1.46449--------
+
+
+-------  Loss of Run 46848: 1.82493 - Smooth Loss: 1.69491--------
+
+
+-------  Loss of Run 46912: 1.52896 - Smooth Loss: 1.81013--------
+
+
+-------  Loss of Run 46976: 1.56531 - Smooth Loss: 1.53078--------
+
+
+-------  Loss of Run 47040: 1.75777 - Smooth Loss: 1.57493--------
+
+
+-------  Loss of Run 47104: 1.77796 - Smooth Loss: 1.75878--------
+
+
+-------  Loss of Run 47168: 1.77979 - Smooth Loss: 1.77805--------
+
+
+-------  Loss of Run 47232: 1.69121 - Smooth Loss: 1.77536--------
+
+
+-------  Loss of Run 47296: 1.7514 - Smooth Loss: 1.69422--------
+
+
+-------  Loss of Run 47360: 1.66645 - Smooth Loss: 1.74715--------
+
+
+-------  Loss of Run 47424: 1.53491 - Smooth Loss: 1.65988--------
+
+
+-------  Loss of Run 47488: 1.69619 - Smooth Loss: 1.54298--------
+
+
+-------  Loss of Run 47552: 1.46558 - Smooth Loss: 1.68466--------
+
+
+-------  Loss of Run 47616: 1.52495 - Smooth Loss: 1.46854--------
+
+
+-------  Loss of Run 47680: 1.79093 - Smooth Loss: 1.53825--------
+
+
+-------  Loss of Run 47744: 1.71061 - Smooth Loss: 1.78691--------
+
+
+-------  Loss of Run 47808: 1.42305 - Smooth Loss: 1.69624--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich deuchte eng dem so dumm , als ging , als eine muehlrad im kopf herum . <mephisto> nachher , vor , andern , , mueßt ihr euch , , , , , , , , , und und und und und und und und , und und und und und und und , , , , , , und und und und , 
+ 
+Doing Generalizationtest with new Sequence
+nun fort !
+
+-------  Loss of Run 47872: 1.60676 - Smooth Loss: 1.43224--------
+
+
+-------  Loss of Run 47936: 1.6856 - Smooth Loss: 1.6107--------
+
+
+-------  Loss of Run 48000: 1.60151 - Smooth Loss: 1.6814--------
+
+
+-------  Loss of Run 48064: 1.7075 - Smooth Loss: 1.60681--------
+
+
+-------  Loss of Run 48128: 1.49676 - Smooth Loss: 1.69696--------
+
+
+-------  Loss of Run 48192: 1.6358 - Smooth Loss: 1.50371--------
+
+
+-------  Loss of Run 48256: 1.75873 - Smooth Loss: 1.64195--------
+
+
+-------  Loss of Run 48320: 1.67775 - Smooth Loss: 1.75469--------
+
+
+-------  Loss of Run 48384: 1.51378 - Smooth Loss: 1.66955--------
+
+
+-------  Loss of Run 48448: 1.73433 - Smooth Loss: 1.52481--------
+
+
+-------  Loss of Run 48512: 1.51921 - Smooth Loss: 1.72357--------
+
+
+-------  Loss of Run 48576: 1.7457 - Smooth Loss: 1.53054--------
+
+
+-------  Loss of Run 48640: 1.63619 - Smooth Loss: 1.74023--------
+
+
+-------  Loss of Run 48704: 1.47313 - Smooth Loss: 1.62804--------
+
+
+-------  Loss of Run 48768: 1.48641 - Smooth Loss: 1.4738--------
+
+
+-------  Loss of Run 48832: 1.73496 - Smooth Loss: 1.49884--------
+
+
+-------  Loss of Run 48896: 1.62461 - Smooth Loss: 1.72944--------
+
+
+-------  Loss of Run 48960: 1.66054 - Smooth Loss: 1.62641--------
+
+
+-------  Loss of Run 49024: 1.5689 - Smooth Loss: 1.65596--------
+
+
+-------  Loss of Run 49088: 1.73796 - Smooth Loss: 1.57736--------
+
+
+-------  Loss of Run 49152: 1.45693 - Smooth Loss: 1.72391--------
+
+
+-------  Loss of Run 49216: 1.55893 - Smooth Loss: 1.46203--------
+
+
+-------  Loss of Run 49280: 1.55905 - Smooth Loss: 1.55894--------
+
+
+-------  Loss of Run 49344: 1.49966 - Smooth Loss: 1.55608--------
+
+
+-------  Loss of Run 49408: 1.59175 - Smooth Loss: 1.50427--------
+
+
+-------  Loss of Run 49472: 1.53992 - Smooth Loss: 1.58916--------
+
+
+-------  Loss of Run 49536: 1.60862 - Smooth Loss: 1.54335--------
+
+
+-------  Loss of Run 49600: 1.5694 - Smooth Loss: 1.60666--------
+
+
+-------  Loss of Run 49664: 1.90614 - Smooth Loss: 1.58623--------
+
+
+-------  Loss of Run 49728: 1.56944 - Smooth Loss: 1.8893--------
+
+
+-------  Loss of Run 49792: 1.45789 - Smooth Loss: 1.56386--------
+
+
+-------  Loss of Run 49856: 1.70816 - Smooth Loss: 1.47041--------
+
+
+-------  Loss of Run 49920: 1.59773 - Smooth Loss: 1.70264--------
+
+
+-------  Loss of Run 49984: 1.63386 - Smooth Loss: 1.59953--------
+
+
+-------  Loss of Run 50048: 1.5329 - Smooth Loss: 1.62882--------
+
+
+-------  Loss of Run 50112: 1.61552 - Smooth Loss: 1.53703--------
+
+
+-------  Loss of Run 50176: 1.37026 - Smooth Loss: 1.60326--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: seid , was des , , probiert ein jeder er was man , , schonet mir an ihre tag , ! ! ! ! , , , , , , , ! , , , , und und und und und und und und und und und und und und und und und , , , , , , , , und , , 
+ 
+Doing Generalizationtest with new Sequence
+ich bin , so komm mit ! ich bin , mein freund !
+
+-------  Loss of Run 50240: 1.75783 - Smooth Loss: 1.38964--------
+
+
+-------  Loss of Run 50304: 1.4805 - Smooth Loss: 1.74397--------
+
+
+-------  Loss of Run 50368: 1.64625 - Smooth Loss: 1.48879--------
+
+
+-------  Loss of Run 50432: 1.64313 - Smooth Loss: 1.6461--------
+
+
+-------  Loss of Run 50496: 1.37452 - Smooth Loss: 1.6297--------
+
+
+-------  Loss of Run 50560: 1.40468 - Smooth Loss: 1.37602--------
+
+
+-------  Loss of Run 50624: 1.53313 - Smooth Loss: 1.41111--------
+
+
+-------  Loss of Run 50688: 1.52111 - Smooth Loss: 1.53253--------
+
+
+-------  Loss of Run 50752: 1.56702 - Smooth Loss: 1.5234--------
+
+
+-------  Loss of Run 50816: 1.45453 - Smooth Loss: 1.56139--------
+
+
+-------  Loss of Run 50880: 1.56065 - Smooth Loss: 1.45983--------
+
+
+-------  Loss of Run 50944: 1.38441 - Smooth Loss: 1.55184--------
+
+
+-------  Loss of Run 51008: 1.34721 - Smooth Loss: 1.38255--------
+
+
+-------  Loss of Run 51072: 1.26684 - Smooth Loss: 1.34319--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: sueße vergebens die ohren nennen , was keusche herzen nicht entbehren koennen . und kurz und kurz . was goenn , , , und , , , , , , und und und und und und und und und und und und und und und und und und und und und und und und , , , , , , , , und , 
+ 
+Doing Generalizationtest with new Sequence
+nun fort !
+
+-------  Loss of Run 51136: 1.42264 - Smooth Loss: 1.27463--------
+
+
+-------  Loss of Run 51200: 1.44475 - Smooth Loss: 1.42375--------
+
+
+-------  Loss of Run 51264: 1.60693 - Smooth Loss: 1.45286--------
+
+
+-------  Loss of Run 51328: 1.62428 - Smooth Loss: 1.6078--------
+
+
+-------  Loss of Run 51392: 1.5446 - Smooth Loss: 1.6203--------
+
+
+-------  Loss of Run 51456: 1.43541 - Smooth Loss: 1.53914--------
+
+
+-------  Loss of Run 51520: 1.47202 - Smooth Loss: 1.43724--------
+
+
+-------  Loss of Run 51584: 1.58235 - Smooth Loss: 1.47753--------
+
+
+-------  Loss of Run 51648: 1.63304 - Smooth Loss: 1.58489--------
+
+
+-------  Loss of Run 51712: 1.4558 - Smooth Loss: 1.62417--------
+
+
+-------  Loss of Run 51776: 1.6166 - Smooth Loss: 1.46384--------
+
+
+-------  Loss of Run 51840: 1.43946 - Smooth Loss: 1.60774--------
+
+
+-------  Loss of Run 51904: 1.36437 - Smooth Loss: 1.4357--------
+
+
+-------  Loss of Run 51968: 1.39428 - Smooth Loss: 1.36587--------
+
+
+-------  Loss of Run 52032: 1.39815 - Smooth Loss: 1.39447--------
+
+
+-------  Loss of Run 52096: 1.45522 - Smooth Loss: 1.401--------
+
+
+-------  Loss of Run 52160: 1.45559 - Smooth Loss: 1.45524--------
+
+
+-------  Loss of Run 52224: 1.70849 - Smooth Loss: 1.46823--------
+
+
+-------  Loss of Run 52288: 1.5773 - Smooth Loss: 1.70193--------
+
+
+-------  Loss of Run 52352: 1.43 - Smooth Loss: 1.56994--------
+
+
+-------  Loss of Run 52416: 1.37559 - Smooth Loss: 1.42728--------
+
+
+-------  Loss of Run 52480: 1.49696 - Smooth Loss: 1.38166--------
+
+
+-------  Loss of Run 52544: 1.2716 - Smooth Loss: 1.48569--------
+
+
+-------  Loss of Run 52608: 1.62455 - Smooth Loss: 1.28925--------
+
+
+-------  Loss of Run 52672: 1.50283 - Smooth Loss: 1.61846--------
+
+
+-------  Loss of Run 52736: 1.44628 - Smooth Loss: 1.5--------
+
+
+-------  Loss of Run 52800: 1.45938 - Smooth Loss: 1.44693--------
+
+
+-------  Loss of Run 52864: 1.36679 - Smooth Loss: 1.45475--------
+
+
+-------  Loss of Run 52928: 1.47899 - Smooth Loss: 1.3724--------
+
+
+-------  Loss of Run 52992: 1.37636 - Smooth Loss: 1.47386--------
+
+
+-------  Loss of Run 53056: 1.57998 - Smooth Loss: 1.38654--------
+
+
+-------  Loss of Run 53120: 1.53689 - Smooth Loss: 1.57782--------
+
+
+-------  Loss of Run 53184: 1.47388 - Smooth Loss: 1.53374--------
+
+
+-------  Loss of Run 53248: 1.37618 - Smooth Loss: 1.469--------
+
+
+-------  Loss of Run 53312: 1.54273 - Smooth Loss: 1.38451--------
+
+
+-------  Loss of Run 53376: 1.5101 - Smooth Loss: 1.5411--------
+
+
+-------  Loss of Run 53440: 1.49709 - Smooth Loss: 1.50945--------
+
+
+-------  Loss of Run 53504: 1.4405 - Smooth Loss: 1.49426--------
+
+
+-------  Loss of Run 53568: 1.43224 - Smooth Loss: 1.44008--------
+
+
+-------  Loss of Run 53632: 1.4212 - Smooth Loss: 1.43169--------
+
+
+-------  Loss of Run 53696: 1.5197 - Smooth Loss: 1.42612--------
+
+
+-------  Loss of Run 53760: 1.43798 - Smooth Loss: 1.51561--------
+
+
+-------  Loss of Run 53824: 1.41153 - Smooth Loss: 1.43666--------
+
+
+-------  Loss of Run 53888: 1.35106 - Smooth Loss: 1.40851--------
+
+
+-------  Loss of Run 53952: 1.80807 - Smooth Loss: 1.37391--------
+
+
+-------  Loss of Run 54016: 1.31917 - Smooth Loss: 1.78362--------
+
+
+-------  Loss of Run 54080: 1.41791 - Smooth Loss: 1.3241--------
+
+
+-------  Loss of Run 54144: 1.393 - Smooth Loss: 1.41666--------
+
+
+-------  Loss of Run 54208: 1.37991 - Smooth Loss: 1.39235--------
+
+
+-------  Loss of Run 54272: 1.2602 - Smooth Loss: 1.37393--------
+
+
+-------  Loss of Run 54336: 1.50524 - Smooth Loss: 1.27246--------
+
+
+-------  Loss of Run 54400: 1.49271 - Smooth Loss: 1.50462--------
+
+
+-------  Loss of Run 54464: 1.35916 - Smooth Loss: 1.48604--------
+
+
+-------  Loss of Run 54528: 1.37831 - Smooth Loss: 1.36012--------
+
+
+-------  Loss of Run 54592: 1.57126 - Smooth Loss: 1.38795--------
+
+
+-------  Loss of Run 54656: 1.52373 - Smooth Loss: 1.56889--------
+
+
+-------  Loss of Run 54720: 1.40991 - Smooth Loss: 1.51804--------
+
+
+-------  Loss of Run 54784: 1.60443 - Smooth Loss: 1.41964--------
+
+
+-------  Loss of Run 54848: 1.55305 - Smooth Loss: 1.60186--------
+
+
+-------  Loss of Run 54912: 1.33009 - Smooth Loss: 1.5419--------
+
+
+-------  Loss of Run 54976: 1.28339 - Smooth Loss: 1.32775--------
+
+
+-------  Loss of Run 55040: 1.35942 - Smooth Loss: 1.28719--------
+
+
+-------  Loss of Run 55104: 1.44531 - Smooth Loss: 1.36371--------
+
+
+-------  Loss of Run 55168: 1.43737 - Smooth Loss: 1.44491--------
+
+
+-------  Loss of Run 55232: 1.42071 - Smooth Loss: 1.43654--------
+
+
+-------  Loss of Run 55296: 1.33993 - Smooth Loss: 1.41667--------
+
+
+-------  Loss of Run 55360: 1.42407 - Smooth Loss: 1.34413--------
+
+
+-------  Loss of Run 55424: 1.42689 - Smooth Loss: 1.42421--------
+
+
+-------  Loss of Run 55488: 1.35395 - Smooth Loss: 1.42324--------
+
+
+-------  Loss of Run 55552: 1.23727 - Smooth Loss: 1.34811--------
+
+
+-------  Loss of Run 55616: 1.37105 - Smooth Loss: 1.24396--------
+
+
+-------  Loss of Run 55680: 1.44677 - Smooth Loss: 1.37483--------
+
+
+-------  Loss of Run 55744: 1.44753 - Smooth Loss: 1.44681--------
+
+
+-------  Loss of Run 55808: 1.31594 - Smooth Loss: 1.44095--------
+
+
+-------  Loss of Run 55872: 1.36928 - Smooth Loss: 1.31861--------
+
+
+-------  Loss of Run 55936: 1.4633 - Smooth Loss: 1.37398--------
+
+
+-------  Loss of Run 56000: 1.41441 - Smooth Loss: 1.46085--------
+
+
+-------  Loss of Run 56064: 1.39057 - Smooth Loss: 1.41322--------
+
+
+-------  Loss of Run 56128: 1.59776 - Smooth Loss: 1.40093--------
+
+
+-------  Loss of Run 56192: 1.31162 - Smooth Loss: 1.58346--------
+
+
+-------  Loss of Run 56256: 1.23486 - Smooth Loss: 1.30778--------
+
+
+-------  Loss of Run 56320: 1.48776 - Smooth Loss: 1.24751--------
+
+
+-------  Loss of Run 56384: 1.36346 - Smooth Loss: 1.48155--------
+
+
+-------  Loss of Run 56448: 1.28749 - Smooth Loss: 1.35966--------
+
+
+-------  Loss of Run 56512: 1.41495 - Smooth Loss: 1.29387--------
+
+
+-------  Loss of Run 56576: 1.39608 - Smooth Loss: 1.41401--------
+
+
+-------  Loss of Run 56640: 1.22531 - Smooth Loss: 1.38754--------
+
+
+-------  Loss of Run 56704: 1.35081 - Smooth Loss: 1.23158--------
+
+
+-------  Loss of Run 56768: 1.22914 - Smooth Loss: 1.34473--------
+
+
+-------  Loss of Run 56832: 1.34777 - Smooth Loss: 1.23507--------
+
+
+-------  Loss of Run 56896: 1.46532 - Smooth Loss: 1.35364--------
+
+
+-------  Loss of Run 56960: 1.36893 - Smooth Loss: 1.4605--------
+
+
+-------  Loss of Run 57024: 1.49117 - Smooth Loss: 1.37504--------
+
+
+-------  Loss of Run 57088: 1.21781 - Smooth Loss: 1.4775--------
+
+
+-------  Loss of Run 57152: 1.37417 - Smooth Loss: 1.22562--------
+
+
+-------  Loss of Run 57216: 1.55312 - Smooth Loss: 1.38312--------
+
+
+-------  Loss of Run 57280: 1.3474 - Smooth Loss: 1.54284--------
+
+
+-------  Loss of Run 57344: 1.37543 - Smooth Loss: 1.3488--------
+
+
+-------  Loss of Run 57408: 1.23448 - Smooth Loss: 1.36838--------
+
+
+-------  Loss of Run 57472: 1.26074 - Smooth Loss: 1.23579--------
+
+
+-------  Loss of Run 57536: 1.30617 - Smooth Loss: 1.26301--------
+
+
+-------  Loss of Run 57600: 1.26746 - Smooth Loss: 1.30424--------
+
+
+-------  Loss of Run 57664: 1.19232 - Smooth Loss: 1.2637--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , allzu doch jetzo kehrt sich um um und um und und dann fuer . fest . wollten . <andere> wer mag wohl ueberhaupt jetzt eine schrift von maeßig klugem inhalt lesen ! und was das liebe liebe volk , , das ist noch viel geboren naseweis gewesen . <mephisto> zum juengsten tag fuehl ich das volk gereift , was ich , , , 
+ 
+Doing Generalizationtest with new Sequence
+ein teil von jener kraft , der stets das boese will und kurz von mir in allen ehren , wenn sich nicht ein braver mann von keinem wohlgetan .
+
+-------  Loss of Run 57728: 1.28484 - Smooth Loss: 1.19695--------
+
+
+-------  Loss of Run 57792: 1.23546 - Smooth Loss: 1.28237--------
+
+
+-------  Loss of Run 57856: 1.17705 - Smooth Loss: 1.23254--------
+
+
+-------  Loss of Run 57920: 1.46609 - Smooth Loss: 1.1915--------
+
+
+-------  Loss of Run 57984: 1.31021 - Smooth Loss: 1.45829--------
+
+
+-------  Loss of Run 58048: 1.41004 - Smooth Loss: 1.3152--------
+
+
+-------  Loss of Run 58112: 1.44579 - Smooth Loss: 1.41183--------
+
+
+-------  Loss of Run 58176: 1.30985 - Smooth Loss: 1.43899--------
+
+
+-------  Loss of Run 58240: 1.35414 - Smooth Loss: 1.31206--------
+
+
+-------  Loss of Run 58304: 1.34392 - Smooth Loss: 1.35363--------
+
+
+-------  Loss of Run 58368: 1.25546 - Smooth Loss: 1.33949--------
+
+
+-------  Loss of Run 58432: 1.22887 - Smooth Loss: 1.25413--------
+
+
+-------  Loss of Run 58496: 1.3858 - Smooth Loss: 1.23672--------
+
+
+-------  Loss of Run 58560: 1.38495 - Smooth Loss: 1.38576--------
+
+
+-------  Loss of Run 58624: 1.16361 - Smooth Loss: 1.37388--------
+
+
+-------  Loss of Run 58688: 1.41235 - Smooth Loss: 1.17604--------
+
+
+-------  Loss of Run 58752: 1.40593 - Smooth Loss: 1.41203--------
+
+
+-------  Loss of Run 58816: 1.42048 - Smooth Loss: 1.40665--------
+
+
+-------  Loss of Run 58880: 1.25279 - Smooth Loss: 1.41209--------
+
+
+-------  Loss of Run 58944: 1.40836 - Smooth Loss: 1.26057--------
+
+
+-------  Loss of Run 59008: 1.42777 - Smooth Loss: 1.40933--------
+
+
+-------  Loss of Run 59072: 1.28212 - Smooth Loss: 1.42048--------
+
+
+-------  Loss of Run 59136: 1.24113 - Smooth Loss: 1.28007--------
+
+
+-------  Loss of Run 59200: 1.34555 - Smooth Loss: 1.24635--------
+
+
+-------  Loss of Run 59264: 1.20143 - Smooth Loss: 1.33834--------
+
+
+-------  Loss of Run 59328: 1.31516 - Smooth Loss: 1.20712--------
+
+
+-------  Loss of Run 59392: 1.36017 - Smooth Loss: 1.31741--------
+
+
+-------  Loss of Run 59456: 1.17548 - Smooth Loss: 1.35094--------
+
+
+-------  Loss of Run 59520: 1.20387 - Smooth Loss: 1.1769--------
+
+
+-------  Loss of Run 59584: 1.32392 - Smooth Loss: 1.20987--------
+
+
+-------  Loss of Run 59648: 1.14633 - Smooth Loss: 1.31504--------
+
+
+-------  Loss of Run 59712: 1.3443 - Smooth Loss: 1.15623--------
+
+
+-------  Loss of Run 59776: 1.37063 - Smooth Loss: 1.34561--------
+
+
+-------  Loss of Run 59840: 1.26495 - Smooth Loss: 1.36535--------
+
+
+-------  Loss of Run 59904: 1.17841 - Smooth Loss: 1.26063--------
+
+
+-------  Loss of Run 59968: 1.21582 - Smooth Loss: 1.18028--------
+
+
+-------  Loss of Run 60032: 1.09491 - Smooth Loss: 1.20977--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: und heil’ger mann ! da waert ihr’s nun ! ist es das erstemal in eurem leben , daß ihr falsch zeugnis abgelegt ? habt ihr mich , und und himmel und , , , , , , und , , , und und und und , , und und und und , , , , , , , , , , und und , 
+ 
+Doing Generalizationtest with new Sequence
+und hast wieder spioniert ?
+
+-------  Loss of Run 60096: 1.25476 - Smooth Loss: 1.1029--------
+
+
+-------  Loss of Run 60160: 1.22796 - Smooth Loss: 1.25342--------
+
+
+-------  Loss of Run 60224: 1.18264 - Smooth Loss: 1.22569--------
+
+
+-------  Loss of Run 60288: 1.16294 - Smooth Loss: 1.18166--------
+
+
+-------  Loss of Run 60352: 1.35521 - Smooth Loss: 1.17255--------
+
+
+-------  Loss of Run 60416: 1.19515 - Smooth Loss: 1.34721--------
+
+
+-------  Loss of Run 60480: 1.21165 - Smooth Loss: 1.19598--------
+
+
+-------  Loss of Run 60544: 1.29255 - Smooth Loss: 1.2157--------
+
+
+-------  Loss of Run 60608: 1.24253 - Smooth Loss: 1.29005--------
+
+
+-------  Loss of Run 60672: 1.28124 - Smooth Loss: 1.24447--------
+
+
+-------  Loss of Run 60736: 1.25578 - Smooth Loss: 1.27996--------
+
+
+-------  Loss of Run 60800: 1.38729 - Smooth Loss: 1.26236--------
+
+
+-------  Loss of Run 60864: 1.27034 - Smooth Loss: 1.38144--------
+
+
+-------  Loss of Run 60928: 1.20553 - Smooth Loss: 1.2671--------
+
+
+-------  Loss of Run 60992: 1.26572 - Smooth Loss: 1.20854--------
+
+
+-------  Loss of Run 61056: 1.42185 - Smooth Loss: 1.27353--------
+
+
+-------  Loss of Run 61120: 1.16878 - Smooth Loss: 1.40919--------
+
+
+-------  Loss of Run 61184: 1.31368 - Smooth Loss: 1.17603--------
+
+
+-------  Loss of Run 61248: 1.28264 - Smooth Loss: 1.31213--------
+
+
+-------  Loss of Run 61312: 1.15917 - Smooth Loss: 1.27646--------
+
+
+-------  Loss of Run 61376: 1.3339 - Smooth Loss: 1.1679--------
+
+
+-------  Loss of Run 61440: 1.34718 - Smooth Loss: 1.33457--------
+
+
+-------  Loss of Run 61504: 1.08713 - Smooth Loss: 1.33417--------
+
+
+-------  Loss of Run 61568: 1.17538 - Smooth Loss: 1.09154--------
+
+
+-------  Loss of Run 61632: 1.17428 - Smooth Loss: 1.17533--------
+
+
+-------  Loss of Run 61696: 1.18772 - Smooth Loss: 1.17495--------
+
+
+-------  Loss of Run 61760: 1.19192 - Smooth Loss: 1.18793--------
+
+
+-------  Loss of Run 61824: 1.19666 - Smooth Loss: 1.19216--------
+
+
+-------  Loss of Run 61888: 1.16849 - Smooth Loss: 1.19525--------
+
+
+-------  Loss of Run 61952: 1.24442 - Smooth Loss: 1.17228--------
+
+
+-------  Loss of Run 62016: 1.19357 - Smooth Loss: 1.24188--------
+
+
+-------  Loss of Run 62080: 1.21513 - Smooth Loss: 1.19465--------
+
+
+-------  Loss of Run 62144: 1.08356 - Smooth Loss: 1.20855--------
+
+
+-------  Loss of Run 62208: 1.11481 - Smooth Loss: 1.08513--------
+
+
+-------  Loss of Run 62272: 1.20622 - Smooth Loss: 1.11938--------
+
+
+-------  Loss of Run 62336: 1.08315 - Smooth Loss: 1.20007--------
+
+
+-------  Loss of Run 62400: 1.29638 - Smooth Loss: 1.09381--------
+
+
+-------  Loss of Run 62464: 1.27521 - Smooth Loss: 1.29532--------
+
+
+-------  Loss of Run 62528: 1.17484 - Smooth Loss: 1.27019--------
+
+
+-------  Loss of Run 62592: 1.34822 - Smooth Loss: 1.18351--------
+
+
+-------  Loss of Run 62656: 1.21929 - Smooth Loss: 1.34177--------
+
+
+-------  Loss of Run 62720: 1.14801 - Smooth Loss: 1.21572--------
+
+
+-------  Loss of Run 62784: 1.12447 - Smooth Loss: 1.14684--------
+
+
+-------  Loss of Run 62848: 1.20378 - Smooth Loss: 1.12844--------
+
+
+-------  Loss of Run 62912: 1.24406 - Smooth Loss: 1.2058--------
+
+
+-------  Loss of Run 62976: 1.27818 - Smooth Loss: 1.24576--------
+
+
+-------  Loss of Run 63040: 1.21786 - Smooth Loss: 1.27517--------
+
+
+-------  Loss of Run 63104: 1.1751 - Smooth Loss: 1.21573--------
+
+
+-------  Loss of Run 63168: 1.20195 - Smooth Loss: 1.17645--------
+
+
+-------  Loss of Run 63232: 1.15505 - Smooth Loss: 1.19961--------
+
+
+-------  Loss of Run 63296: 1.35976 - Smooth Loss: 1.16529--------
+
+
+-------  Loss of Run 63360: 1.1408 - Smooth Loss: 1.34881--------
+
+
+-------  Loss of Run 63424: 1.10284 - Smooth Loss: 1.1389--------
+
+
+-------  Loss of Run 63488: 1.19004 - Smooth Loss: 1.1072--------
+
+
+-------  Loss of Run 63552: 1.34494 - Smooth Loss: 1.19778--------
+
+
+-------  Loss of Run 63616: 1.1744 - Smooth Loss: 1.33642--------
+
+
+-------  Loss of Run 63680: 1.18867 - Smooth Loss: 1.17511--------
+
+
+-------  Loss of Run 63744: 1.20663 - Smooth Loss: 1.18957--------
+
+
+-------  Loss of Run 63808: 1.3106 - Smooth Loss: 1.21183--------
+
+
+-------  Loss of Run 63872: 1.14124 - Smooth Loss: 1.30213--------
+
+
+-------  Loss of Run 63936: 1.06558 - Smooth Loss: 1.13746--------
+
+
+-------  Loss of Run 64000: 1.13412 - Smooth Loss: 1.069--------
+
+
+-------  Loss of Run 64064: 1.27842 - Smooth Loss: 1.14133--------
+
+
+-------  Loss of Run 64128: 1.08486 - Smooth Loss: 1.26874--------
+
+
+-------  Loss of Run 64192: 1.01528 - Smooth Loss: 1.08138--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich konnt du platten bursche freuen ! es ist mir eine rechte kunst , den armen ratten gift zu streuen ! <andere> sie stehn wohl sehr in deiner gunst ? <andere> der schmerbauch mit der kahlen platte ! das unglueck macht ihn zahm und mild er sieht in der geschwollnen ratte sein ganz natuerlich ebenbild . faust und mephistopheles treten , , , , 
+ 
+Doing Generalizationtest with new Sequence
+und teufel spuert das voelkchen nie , und wenn er sie beim kragen haette .
+
+-------  Loss of Run 64256: 1.22322 - Smooth Loss: 1.02568--------
+
+
+-------  Loss of Run 64320: 1.1895 - Smooth Loss: 1.22154--------
+
+
+-------  Loss of Run 64384: 1.26788 - Smooth Loss: 1.19342--------
+
+
+-------  Loss of Run 64448: 1.30597 - Smooth Loss: 1.26978--------
+
+
+-------  Loss of Run 64512: 1.09599 - Smooth Loss: 1.29547--------
+
+
+-------  Loss of Run 64576: 1.06281 - Smooth Loss: 1.09433--------
+
+
+-------  Loss of Run 64640: 1.06867 - Smooth Loss: 1.06311--------
+
+
+-------  Loss of Run 64704: 1.18025 - Smooth Loss: 1.07425--------
+
+
+-------  Loss of Run 64768: 1.08953 - Smooth Loss: 1.17572--------
+
+
+-------  Loss of Run 64832: 1.08555 - Smooth Loss: 1.08933--------
+
+
+-------  Loss of Run 64896: 1.18357 - Smooth Loss: 1.09045--------
+
+
+-------  Loss of Run 64960: 1.30215 - Smooth Loss: 1.1895--------
+
+
+-------  Loss of Run 65024: 1.31082 - Smooth Loss: 1.30258--------
+
+
+-------  Loss of Run 65088: 1.05685 - Smooth Loss: 1.29812--------
+
+
+-------  Loss of Run 65152: 1.02265 - Smooth Loss: 1.05514--------
+
+
+-------  Loss of Run 65216: 1.10799 - Smooth Loss: 1.02691--------
+
+
+-------  Loss of Run 65280: 1.06441 - Smooth Loss: 1.10581--------
+
+
+-------  Loss of Run 65344: 1.1429 - Smooth Loss: 1.06834--------
+
+
+-------  Loss of Run 65408: 1.01369 - Smooth Loss: 1.13644--------
+
+
+-------  Loss of Run 65472: 1.19204 - Smooth Loss: 1.0226--------
+
+
+-------  Loss of Run 65536: 1.1098 - Smooth Loss: 1.18793--------
+
+
+-------  Loss of Run 65600: 1.30648 - Smooth Loss: 1.11964--------
+
+
+-------  Loss of Run 65664: 1.07148 - Smooth Loss: 1.29473--------
+
+
+-------  Loss of Run 65728: 1.18895 - Smooth Loss: 1.07735--------
+
+
+-------  Loss of Run 65792: 1.19471 - Smooth Loss: 1.18923--------
+
+
+-------  Loss of Run 65856: 1.19671 - Smooth Loss: 1.19481--------
+
+
+-------  Loss of Run 65920: 1.47129 - Smooth Loss: 1.21044--------
+
+
+-------  Loss of Run 65984: 1.1011 - Smooth Loss: 1.45278--------
+
+
+-------  Loss of Run 66048: 1.14599 - Smooth Loss: 1.10335--------
+
+
+-------  Loss of Run 66112: 1.11061 - Smooth Loss: 1.14422--------
+
+
+-------  Loss of Run 66176: 1.13657 - Smooth Loss: 1.1119--------
+
+
+-------  Loss of Run 66240: 1.16644 - Smooth Loss: 1.13806--------
+
+
+-------  Loss of Run 66304: 1.21262 - Smooth Loss: 1.16875--------
+
+
+-------  Loss of Run 66368: 1.1673 - Smooth Loss: 1.21036--------
+
+
+-------  Loss of Run 66432: 1.0507 - Smooth Loss: 1.16147--------
+
+
+-------  Loss of Run 66496: 1.12915 - Smooth Loss: 1.05463--------
+
+
+-------  Loss of Run 66560: 1.19003 - Smooth Loss: 1.13219--------
+
+
+-------  Loss of Run 66624: 1.27042 - Smooth Loss: 1.19405--------
+
+
+-------  Loss of Run 66688: 1.11243 - Smooth Loss: 1.26252--------
+
+
+-------  Loss of Run 66752: 1.10217 - Smooth Loss: 1.11191--------
+
+
+-------  Loss of Run 66816: 1.10739 - Smooth Loss: 1.10243--------
+
+
+-------  Loss of Run 66880: 1.24557 - Smooth Loss: 1.1143--------
+
+
+-------  Loss of Run 66944: 1.07049 - Smooth Loss: 1.23681--------
+
+
+-------  Loss of Run 67008: 1.20574 - Smooth Loss: 1.07726--------
+
+
+-------  Loss of Run 67072: 1.07547 - Smooth Loss: 1.19923--------
+
+
+-------  Loss of Run 67136: 1.20071 - Smooth Loss: 1.08173--------
+
+
+-------  Loss of Run 67200: 1.06162 - Smooth Loss: 1.19375--------
+
+
+-------  Loss of Run 67264: 1.15763 - Smooth Loss: 1.06642--------
+
+
+-------  Loss of Run 67328: 1.00378 - Smooth Loss: 1.14994--------
+
+
+[!] Abbruchsignal empfangen. Beende aktuellen Batch und speichere...
+Prediction: ich ? <faust> ins freie . <andere> ist das grab drauß , lauert der tod , so , , , und und und und und , , , , und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und 
+Say something!
+(Du sprichst als <faust>, /neu startet das Gespraech neu)
+<mephisto> ein glas von der saubern herren pfuscherei ist, was!
+
+<mephisto> erklaert. gebt uns des herrn, eh ihr unsre freude dran gedacht! wenn einem großen dieser schande, sie wird tag zieht zweie lieben weins und vor gesaenge. singt wo es war einmal fuer des huelfe, was sich alles gegen frosch.
+
+<mephisto> gewiß, ein ganz ei! was man muß es ist tot! ganz aus. man kann! beim tanze. er regenwuermer findet! ein schiefes proben moegen, was man gewiß verloren wirken und hat! man getrost in der will!
+
+<mephisto> auch gewiß, eine unfruchtbar.
+
+<mephisto> madam, ueberall zu an gott ist mir getan! er will mich oft naechtlicherweile gefiel, vor mir herzutrotten hatt die betruebende, ganz gesunden stich und neue solche kam einen großen knecht und pflug! verflucht sei es dem heiligen tastenden koennte sollte. was will sie keinem strauß?
+
+
+[!] Abbruchsignal empfangen. Beende aktuellen Batch und speichere...
+
+Loading Model from /workspaces/DevC/models/faust_dialog/model
+64,4
+
+Building model for Dimensions 64 x 128 x 4 x 4
+Done
+
+Model loaded
+
+Converting Text to Sequence
+
+Sequence of size 36067 created
+Printing Subsequence samples
+ihr naht euch wieder , schwankende gestalten , die frueh sich einst dem trueben blick gezeigt . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . 
+sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+mein lied ertoent der unbekannten menge , ihr beifall selbst macht meinem herzen bang , und was sich sonst an meinem lied erfreuet , wenn es noch lebt , irrt in der welt zerstreuet . 
+vorspiel auf dem theater direktor . 
+vorspiel auf dem theater direktor . theatherdichter . 
+vorspiel auf dem theater direktor . theatherdichter . lustige person : <andere> ihr beiden , die ihr mir so oft , in not und truebsal , beigestanden , sagt , was ihr wohl in deutschen landen von unsrer unternehmung hofft ? ich wuenschte sehr der menge zu behagen , besonders weil sie lebt und leben laeßt . 
+theatherdichter . 
+
+Starting training. Input sequence  processed in shufflemode
+Grenzen ('<') im Text: 900
+
+-------  Loss of Run 64: 1.12024 - Smooth Loss: 95.056--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich ich auf der erde lebt , so lange sei dir’s nicht verboten ! so nicht in geld so gut er waer . <mephisto> o dank ich euch denn mit den toten hab ich mich niemals gern befangen . am meisten lieb ich mir die vollen , frischen wangen . fuer einem leichnam bin ich es es es es , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+und bleibst ein luegner , dieser ging .
+
+-------  Loss of Run 128: 1.08204 - Smooth Loss: 1.11833--------
+
+
+-------  Loss of Run 192: 1.03 - Smooth Loss: 1.07944--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: was holdes ! nur dir einen triebs bewußt , o lerne nie den andern kennen ! zwei seelen die , ach ! du meiner brust , die sich eine sich von der andern trennen die eine haelt , in derber liebeslust , sich um die die zu klammernden organen , , , , , , , , es es es es , , , 
+ 
+Doing Generalizationtest with new Sequence
+bescheidne wahrheit sprech ich dir . wenn sich der mensch , die kleine narrenwelt gewoehnlich fuer ein ganzes haelt , ich bin ein teil des teils , der anfangs alles war ein teil der finsternis , die sich das ist ein ganzes leben , die welt zu genießen . ein zeichen des alle naeh und mild er in der plan . und alle fueße
+
+-------  Loss of Run 256: 1.22675 - Smooth Loss: 1.03984--------
+
+
+-------  Loss of Run 320: 1.18917 - Smooth Loss: 1.22487--------
+
+
+-------  Loss of Run 384: 1.33492 - Smooth Loss: 1.19645--------
+
+
+-------  Loss of Run 448: 1.26622 - Smooth Loss: 1.33149--------
+
+
+-------  Loss of Run 512: 1.2333 - Smooth Loss: 1.26457--------
+
+
+-------  Loss of Run 576: 1.13874 - Smooth Loss: 1.22857--------
+
+
+-------  Loss of Run 640: 1.09331 - Smooth Loss: 1.13647--------
+
+
+-------  Loss of Run 704: 1.04347 - Smooth Loss: 1.09082--------
+
+
+-------  Loss of Run 768: 1.08528 - Smooth Loss: 1.04556--------
+
+
+-------  Loss of Run 832: 1.15442 - Smooth Loss: 1.08874--------
+
+
+-------  Loss of Run 896: 1.0741 - Smooth Loss: 1.15041--------
+
+
+-------  Loss of Run 960: 1.23872 - Smooth Loss: 1.08233--------
+
+
+-------  Loss of Run 1024: 1.12668 - Smooth Loss: 1.23312--------
+
+
+-------  Loss of Run 1088: 1.05774 - Smooth Loss: 1.12323--------
+
+
+-------  Loss of Run 1152: 1.11686 - Smooth Loss: 1.0607--------
+
+
+-------  Loss of Run 1216: 1.22075 - Smooth Loss: 1.12206--------
+
+
+-------  Loss of Run 1280: 0.998444 - Smooth Loss: 1.20963--------
+
+
+-------  Loss of Run 1344: 1.20224 - Smooth Loss: 1.00863--------
+
+
+-------  Loss of Run 1408: 1.09409 - Smooth Loss: 1.19684--------
+
+
+-------  Loss of Run 1472: 1.17645 - Smooth Loss: 1.09821--------
+
+
+-------  Loss of Run 1536: 1.18186 - Smooth Loss: 1.17672--------
+
+
+-------  Loss of Run 1600: 1.04137 - Smooth Loss: 1.17483--------
+
+
+-------  Loss of Run 1664: 1.07513 - Smooth Loss: 1.04305--------
+
+
+-------  Loss of Run 1728: 1.10093 - Smooth Loss: 1.07642--------
+
+
+-------  Loss of Run 1792: 1.2645 - Smooth Loss: 1.10911--------
+
+
+-------  Loss of Run 1856: 1.17111 - Smooth Loss: 1.25983--------
+
+
+-------  Loss of Run 1920: 1.16961 - Smooth Loss: 1.17104--------
+
+
+-------  Loss of Run 1984: 1.15392 - Smooth Loss: 1.16883--------
+
+
+-------  Loss of Run 2048: 1.3173 - Smooth Loss: 1.16209--------
+
+
+-------  Loss of Run 2112: 0.949318 - Smooth Loss: 1.2989--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: ich kochen die dort lebensart um mich mit euch zu maulen ! doch hoff ich , , , , und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und und 
+ 
+Doing Generalizationtest with new Sequence
+und hast gewiß ein herzlich liebt es mir ?
+
+-------  Loss of Run 2176: 1.09624 - Smooth Loss: 0.956663--------
+
+
+-------  Loss of Run 2240: 1.12301 - Smooth Loss: 1.09757--------
+
+
+-------  Loss of Run 2304: 1.10573 - Smooth Loss: 1.12214--------
+
+
+-------  Loss of Run 2368: 1.26524 - Smooth Loss: 1.1137--------
+
+
+-------  Loss of Run 2432: 1.2239 - Smooth Loss: 1.26318--------
+
+
+-------  Loss of Run 2496: 1.16776 - Smooth Loss: 1.2211--------
+
+
+-------  Loss of Run 2560: 1.10837 - Smooth Loss: 1.16479--------
+
+
+-------  Loss of Run 2624: 1.24293 - Smooth Loss: 1.1151--------
+
+
+-------  Loss of Run 2688: 1.16614 - Smooth Loss: 1.23909--------
+
+
+-------  Loss of Run 2752: 1.08294 - Smooth Loss: 1.16198--------
+
+
+-------  Loss of Run 2816: 1.1708 - Smooth Loss: 1.08733--------
+
+
+-------  Loss of Run 2880: 1.28395 - Smooth Loss: 1.17645--------
+
+
+-------  Loss of Run 2944: 1.24152 - Smooth Loss: 1.28183--------
+
+
+-------  Loss of Run 3008: 1.10482 - Smooth Loss: 1.23469--------
+
+
+-------  Loss of Run 3072: 1.11074 - Smooth Loss: 1.10512--------
+
+
+-------  Loss of Run 3136: 1.12266 - Smooth Loss: 1.11134--------
+
+
+-------  Loss of Run 3200: 1.19791 - Smooth Loss: 1.12642--------
+
+
+-------  Loss of Run 3264: 1.29941 - Smooth Loss: 1.20299--------
+
+
+-------  Loss of Run 3328: 1.05606 - Smooth Loss: 1.28724--------
+
+
+-------  Loss of Run 3392: 1.12389 - Smooth Loss: 1.05945--------
+
+
+-------  Loss of Run 3456: 1.28378 - Smooth Loss: 1.13188--------
+
+
+-------  Loss of Run 3520: 1.02308 - Smooth Loss: 1.27075--------
+
+
+-------  Loss of Run 3584: 1.1061 - Smooth Loss: 1.02723--------
+
+
+-------  Loss of Run 3648: 1.30228 - Smooth Loss: 1.11591--------
+
+
+-------  Loss of Run 3712: 1.19474 - Smooth Loss: 1.2969--------
+
+
+-------  Loss of Run 3776: 1.16311 - Smooth Loss: 1.19315--------
+
+
+-------  Loss of Run 3840: 1.20094 - Smooth Loss: 1.165--------
+
+
+-------  Loss of Run 3904: 1.25455 - Smooth Loss: 1.20362--------
+
+
+-------  Loss of Run 3968: 1.07008 - Smooth Loss: 1.24533--------
+
+
+-------  Loss of Run 4032: 1.23393 - Smooth Loss: 1.07828--------
+
+
+-------  Loss of Run 4096: 1.04972 - Smooth Loss: 1.22472--------
+
+
+-------  Loss of Run 4160: 1.16537 - Smooth Loss: 1.0555--------
+
+
+-------  Loss of Run 4224: 1.01641 - Smooth Loss: 1.15792--------
+
+
+-------  Loss of Run 4288: 0.90649 - Smooth Loss: 1.01091--------
+
+
+-------  Loss of Run 4352: 1.10154 - Smooth Loss: 0.916242--------
+
+
+-------  Loss of Run 4416: 1.13808 - Smooth Loss: 1.10337--------
+
+
+-------  Loss of Run 4480: 1.17422 - Smooth Loss: 1.13989--------
+
+
+-------  Loss of Run 4544: 1.05087 - Smooth Loss: 1.16805--------
+
+
+-------  Loss of Run 4608: 1.24757 - Smooth Loss: 1.0607--------
+
+
+-------  Loss of Run 4672: 1.10843 - Smooth Loss: 1.24061--------
+
+
+-------  Loss of Run 4736: 1.00569 - Smooth Loss: 1.10329--------
+
+
+-------  Loss of Run 4800: 0.969459 - Smooth Loss: 1.00387--------
+
+
+[!] Abbruchsignal empfangen. Beende aktuellen Batch und speichere...
+Prediction: du ! ich ! ich komme , dich zu befreien . <andere> bist du ein mensch , bist fuehle junges not . du du , , , , , , , und und und und und und und und und und und und und und und und und und und und und und und , , , , , , und und und und 
+Say something!
+(Du sprichst als <faust>, /neu startet das Gespraech neu)
+<mephisto> es ist’s nicht ein traum! der brauch.
+
+<mephisto> nun! sie stehn, daß wir von einem maedchen, weit unterhaelt als wie die meerkatze sie bei dem hinterdrein den inbegriff der mutter, daß ich eurer pein! kling? erleuchtet nicht der kerl gerne. von diesem tag ja nichts frei. es schnell bleibt doch! ”? das eben auch so brei gehen, bist gleich nach sinn
+
+
+[!] Abbruchsignal empfangen. Beende aktuellen Batch und speichere...
+
+[!] Abbruchsignal empfangen. Beende aktuellen Batch und speichere...

@@ -13,54 +13,39 @@ Adam::Adam(size_t r, size_t c):
         this -> d_w.zero_init();
         this -> t = 1;
     };
+Adam::Adam() {};
 
-void Adam::store(Matrix & d_w) {
+void Adam::step(Matrix& d_w) {
     this -> d_w += d_w;
 };
 
-void Adam::step() {
-    this -> d_w *= 1/BATCHSIZE;
-    //this -> d_w.clip_gradients();
-    this -> step_local();
-    this -> d_w.zero_init();
-}
-
-void Adam::step(Matrix& d_w) {
-    d_w.clip_gradients();
-
-    for(size_t i = 0; i < this -> m.rows; i++ ) {
-        for(size_t j = 0; j < this -> m.cols; j++ ) {
-            this -> m(i,j) = BETA1*this -> m(i,j) + (1-BETA1) * d_w(i,j);
-            this -> v(i,j) = BETA2*this -> v(i,j) + (1-BETA2) * d_w(i,j)*d_w(i,j);
-        }
-    }
-};
-
-void Adam::step_local() {
-    for(size_t i = 0; i < this -> m.rows; i++ ) {
-        for(size_t j = 0; j < this -> m.cols; j++ ) {
-            this -> m(i,j) = BETA1*this -> m(i,j) + (1-BETA1) * this -> d_w(i,j);
-            this -> v(i,j) = BETA2*this -> v(i,j) + (1-BETA2) * this -> d_w(i,j)*this -> d_w(i,j);
-        }
-    }
-}
-
 void Adam::learn(Matrix& w) {
-    
+    this -> d_w *= 1 / float(BATCHSIZE);
+    this -> d_w.clip_gradients();
+
     float bc1 = 1.0f / (1.0f - pow(BETA1, this -> t));
     float bc2 = 1.0f / (1.0f - pow(BETA2, this -> t));
+    float decay = this -> m.rows > 1 ? WEIGHT_DECAY : 0.f;
     
     for(size_t i = 0; i < this -> m.rows; i++ ) {
         for(size_t j = 0; j < this -> m.cols; j++ ) {
+            float grad = this -> d_w(i,j);
+            if(std::isnan(grad) ) {
+                std::stringstream ss;
+                ss << "Nan in Adam detected, rows: " << this -> d_w.rows << ", cols " << this -> d_w.cols <<
+                                             "m: "   << this -> m(i,j)    << ", v: "   << this -> v(i,j);
+                throw std::runtime_error(ss.str()); 
+            }
+            this -> m(i,j) = BETA1*this -> m(i,j) + (1-BETA1) * grad;
+            this -> v(i,j) = BETA2*this -> v(i,j) + (1-BETA2) * grad*grad;
+
             float m = this -> m(i, j) * bc1 ;
             float v = this -> v(i, j) * bc2;
-            float weight_decay = 0.0001f;
-            w(i,j) -= weight_decay * w(i,j);
-            //std::cout << "W: " << w(i,j) <<", delta: " << (m/(sqrt(v)+EPSILON) * ALPHA) <<"\n";
-            w(i,j) -= m/(sqrt(v)+EPSILON) * ALPHA;
+            w(i,j) -= Adam::lr * ( m/(sqrt(v)+EPSILON) + decay * w(i,j) );
         }
     }
     this -> t++;
-    if(t%ALPHA_DECREASE_CTR == 0 ) this -> alpha *= .95;
+    this -> alpha = this -> alpha > this -> min_alpha ? this -> alpha * .995f : this -> alpha;
+    this -> d_w.zero_init();
 }
 #endif

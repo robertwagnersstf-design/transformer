@@ -20,10 +20,12 @@ add_executable(transformer src/main.cpp
                            src/transformer/transformer_block.cpp
                            src/transformer/transformer.cpp
                            src/transformer/lm_head.cpp
-                           src/transformer/adam.cpp         )
+                           src/transformer/adam.cpp         
+                           src/transformer/dropout.cpp )
 
 target_include_directories(transformer PUBLIC linear_algebra token, transformer)
 
 if(OpenMP_CXX_FOUND)
     target_link_libraries(transformer PUBLIC OpenMP::OpenMP_CXX)
 endif()
+target_compile_options(transformer PRIVATE -march=native)

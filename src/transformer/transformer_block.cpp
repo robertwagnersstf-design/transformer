@@ -12,12 +12,37 @@ TransformerBlock::TransformerBlock(size_t d_seq, size_t d_model, size_t d_heads)
     grad_mid    (d_seq, d_model                                     ),
     grad_final  (d_seq, d_model                                     ),
     block_output(d_seq, d_model                                     ),
+    drop_out    (d_seq, d_model                                     ),
     expansion   (d_model, d_model*EXPANSION_MULTIPLIER, d_seq       ),
-    final       (d_model*EXPANSION_MULTIPLIER,d_model , d_seq, false)  {
+    final       (d_model*EXPANSION_MULTIPLIER,d_model , d_seq, false),
+    drop_inp    (d_seq, d_model                                     ),
+    drop_ff     (d_seq, d_model*EXPANSION_MULTIPLIER                ),
+    drop_att    (d_seq, d_model                                     ) {
 
 };
 
 Matrix& TransformerBlock::forward(Matrix& input) {
+    // 1. Zweig: Attention
+    this->ln_attention.forward(input); // x -> LN(x)
+    this->mha.forward_mha(this->ln_attention.normalized_input);
+    this -> drop_att.forward(this->mha.cache.output_w0);
+    // Residual 1: Originaler Input + MHA Output
+    // Das Ergebnis speichern wir in einem Zwischen-Cache
+    Matrix::gema(input, this->mha.cache.output_w0, this->ffn_input); 
+
+    // 2. Zweig: FFN
+    this->ln_ffn.forward(this->ffn_input); // LN auf das Ergebnis von oben
+    this->expansion.forward(this->ln_ffn.normalized_input);
+    this -> drop_ff.forward(this -> expansion.act);
+    this->final.forward(this->expansion.act);
+
+    // Residual 2: ffn_input + FFN Output
+
+    Matrix::gema(this->ffn_input, this->final.act, this-> block_output); 
+    return this->block_output;
+};
+
+Matrix& TransformerBlock::forward_predict(Matrix& input) {
     // 1. Zweig: Attention
     this->ln_attention.forward(input); // x -> LN(x)
     this->mha.forward_mha(this->ln_attention.normalized_input);
@@ -43,6 +68,7 @@ Matrix& TransformerBlock::backward(Matrix& gradient) {
     // --- Teil 2: FFN Zweig ---
     // Der Gradient kommt vom nächsten Block
     this->final.backward(gradient);
+    this->drop_ff.backward(this -> final.d_error);
     this->expansion.backward(this->final.d_error);
     this->ln_ffn.backward(this->expansion.d_error);
     
@@ -51,7 +77,10 @@ Matrix& TransformerBlock::backward(Matrix& gradient) {
     Matrix::gema(gradient, this->ln_ffn.d_normalized_input, this->grad_mid);
 
     // --- Teil 1: Attention Zweig ---
-    this->mha.backward_mha(this->grad_mid);
+    Matrix grad_att = this->grad_mid.copy();
+    this->drop_att.backward(grad_att);
+    this->mha.backward_mha(grad_att);
+    
     this->ln_attention.backward(this->mha.cache.d_input);
 
     // Der finale Gradient für den Block davor:

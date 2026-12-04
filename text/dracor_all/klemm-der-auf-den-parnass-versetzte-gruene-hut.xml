@@ -1,0 +1,3358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="../css/tei.css"?>
+<?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ger000330" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der auf den Parnaß versetzte grüne Hut</title>
+        <title type="sub">Ein Lustspiel in drey Aufzügen</title>
+        <author>
+          <persName>
+            <forename>Christian</forename>
+            <forename>Gottlob</forename>
+            <surname>Klemm</surname>
+          </persName>
+          <idno type="wikidata">Q21156171</idno>
+          <idno type="pnd">100303935</idno>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher xml:id="dracor">DraCor</publisher>
+        <idno type="URL">https://dracor.org</idno>
+        <availability>
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="digitalSource">
+          <name>TextGrid Repository</name>
+          <idno type="URL">http://www.textgridrep.org/textgrid:r11m.0</idno>
+          <availability>
+            <licence target="http://creativecommons.org/licenses/by/3.0/de/legalcode">CC-BY-3.0</licence>
+          </availability>
+          <bibl type="originalSource">
+            <title>Chr[ristian] G[ottlob] Klemm: Der auf den Parnass versetzte grüne Hut. Wien:
+              Verlag von Carl Konegen, 1883 [Wiener Neudrucke Nr. 4].</title>
+          </bibl>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="apollo-leander" sex="MALE">
+            <persName>Apollo (Leander)</persName>
+          </person>
+          <person xml:id="thalia-isabelle" sex="FEMALE">
+            <persName>Thalia (Isabelle)</persName>
+          </person>
+          <person xml:id="critik-clarisse" sex="FEMALE">
+            <persName>Critik (Clarisse)</persName>
+          </person>
+          <person xml:id="merkur-clitander" sex="MALE">
+            <persName>Merkur (Clitander)</persName>
+          </person>
+          <person xml:id="momus-cleon" sex="MALE">
+            <persName>Momus (Cleon)</persName>
+          </person>
+          <person xml:id="prehauser-hannswurst" sex="MALE">
+            <persName>Prehauser (Hannswurst)</persName>
+          </person>
+          <person xml:id="odoardo-lysimon" sex="MALE">
+            <persName>Odoardo (Lysimon)</persName>
+          </person>
+        </listPerson>
+      </particDesc>
+      <textClass>
+        <keywords>
+          <term type="genreTitle">Comedy</term>
+        </keywords>
+        <classCode scheme="http://www.wikidata.org/entity/">Q40831</classCode>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change when="2017-01-06">(dlina) file conversion from source</change>
+        <change when="2017-08-04">(ff) structural cleanup</change>
+        <change when="2018-10-23">(ff) formalities, IDs</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listEvent>
+      <event type="print" when="1767">
+        <desc/>
+      </event>
+      <event type="premiere" when="1767">
+        <desc/>
+      </event>
+      <event type="written" when="1767">
+        <desc/>
+      </event>
+    </listEvent>
+    <listRelation>
+      <relation name="wikidata" active="https://dracor.org/entity/ger000330" passive="http://www.wikidata.org/entity/Q55006545"/>
+    </listRelation>
+  </standOff>
+  <text>
+    <front>
+      <div type="front">
+        <head>Christian Gottlob Klemm</head>
+        <head>Der auf den Parnaß versetzte grüne Hut</head>
+      </div>
+      <div type="Dramatis_Personae">
+        <castList>
+          <head><pb n="2"/> Personen.</head>
+          <castItem>Apollo, hernach als Leander.</castItem>
+          <castItem>Thalia, hernach als Isabelle.</castItem>
+          <castItem>Merkur, hernach als Clitander.</castItem>
+          <castItem>Critik, hernach als Clarisse.</castItem>
+          <castItem>Momus, hernach als Cleon.</castItem>
+          <castItem>Prehauser, hernach als Hannswurst.</castItem>
+          <castItem>Odoardo, hernach als Lysimon.</castItem>
+          <pb n="2"/>
+        </castList>
+      </div>
+    </front>
+    <body>
+      <div type="act">
+        <head>Erster Aufzug.</head>
+        <div type="scene">
+          <head>Erster Auftritt.</head>
+          <stage>Der Berg Parnassus; die Musen steigen herab und tanzen, drauf kömmt Apollo mit
+            Thalien herab.</stage>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>So erlustiget euch denn in den Lorbeerwäldern, meine Geliebten. Meine liebe Thalia,
+              nun kann ich dich ruhig anhören.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Du allein kannst mir Gerechtigkeit verschaffen, Gott der Künste. Man will mein Reich
+              zerstöhren, man will Munterkeit und Scherz verjagen, man hat aus Mangel eigner Talente
+              zum Drama die schwärzeste Verschwörung wider mich gemacht.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Ich weiß, wen deine Klage betrift. Mit tausend Freuden will ich dir Recht schaffen. O
+              wer hätte sich vorgestellet, daß dieses anfangs so liebenswürdige Mädchen, die
+              Critick, das das beste Herz von der Welt hatte, das nie ein niedriger elender Neid
+              zerfleischte, das ohne alle Bosheit war, in eine so schreckliche Furie ausarten
+              sollte?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Ich habe sie auch anfangs wie meine Schwester geliebt; sie leitete meine Pflegsöhne,
+              sie gab ihnen vortrefliche Vorschriften; allein itzt – Ach sie wird endlich noch
+              Cabalen wider dich selbst machen, sie wird dich vom Parnaß herabstürzen, sie wird sich
+              mit ihrem verhaßten Liebhaber, dem Momus, darauf setzen wollen; sie hat schon eine
+              ganze Bande Pflegesöhne wider uns aufgehetzet, die den Momus zu deinem Schimpfe als
+              ihren Beschützer angenommen haben, mit dem sie nächtliche Zusammenkünfte <pb n="3"/>
+              halten, und das Gift da in finstern Löchern zubereiten, das sie alsdenn über
+              diejenigen ausschütten, welche ihren Nacken nicht unter ihr Joch beugen, welche mir
+              getreu sind, und die Welt noch mit Comödien vergnügen wollen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Ja, du hast Recht. Die Sache ist ernsthaft, und noch heute muß sie entweder ihren
+              verhaßten Liebhaber verlassen, oder ich verbanne sie auf ewig von dem Parnasse, und
+              bitte meine Schwester Minerva, ihre Verrichtungen auf demselben zu übernehmen, und mir
+              die wahrhaft würdigen Geister zuzuführen; nicht die, welche ihr ganzes Leben mit
+              Beurtheilung anderer zubrachten, sondern diese, welche eigne Werke des Witzes
+              erschufen; denn Critikaster bringt die Natur alle Tage tausend hervor, aber das ganze
+              Jahr kaum ein einziges Genie.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Ja, und noch mehr. Ist denn das Gerücht gegründet, daß sie schon mit dem Momus eine
+              Tochter erzeugt hat, welche die boshafte Spötterey heißt, die sie unter die
+              Sterblichen ausgeschicket hat, um sie wider uns, und besonders wider mich zu
+              empören?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Leider ist es nur mehr als zu gewiß. Doch da kömmt sie; laß uns ihr ein Beyspiel der
+              Bescheidenheit und der Sanftmuth geben, vielleicht sieht sie ihr Unrecht ein.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweyter Auftritt.</head>
+          <stage>Die Vorigen, und Critik.</stage>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Guten Tag. Ey, das sind ja immer Conferenzen! o ihr macht mich nicht blind. Allein
+              laßt euch nur die Lust vergehn. Wir werden schon ein Wort mit einander reden.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Welche Hitze, Critik! Wer hat dich beleidiget? welche menschenfeindliche, deiner
+              unwürdige Mine.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Ja, weil ich es mit der Jungfer Thalia nicht immer halte, weil ich ihren Scherz nicht
+              länger vertragen kann, sondern bloß auf das Gründliche, auf das Ernsthafte denke –</p>
+            <pb n="4"/>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Du warst ja sonst meine vertraute Freundin? Warum hast du dich denn so gar
+              erschrecklich geändert?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Höre Sie, Jungfer Thalia! sie thut sich doch erschrecklich viel drauf zu gute, wenn
+              sie einmal einen Einfall hat, über den etwa jemand lächelt. Schau Sie, ich kann auch
+              scherzen. Jungfer, Jungfer! je nu, der Corybantes ist ein ganz feiner artiger Mensch
+              geworden; nicht wahr, Jungfer Thalia?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Schäme dich; niederträchtige Beleidigungen sollen Scherz seyn?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Nein, nein, Apollo, das war ein sehr witziger Einfall; Momus ist ein guter
+              Lehrmeister.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Schaut doch einmal! Welche Keckheit!</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Weißt du, daß ich der Gott der Künste bin? verehre mich also, und höre –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>J nu, die Herrlichkeit wird auch nicht ewig dauern. Der Gott der Künste freylich,
+              auch der Vater – Ey daß doch Orpheus der Calliope, und Linus der platonischen Urania
+              so ähnlich sieht.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Deine Beleidigungen machen mich nicht hitzig, und je unverschämter du bist, je
+              gelaßner will ich seyn. Aber damit du nicht glaubst, daß mir deine Unternehmungen
+              unbewußt sind, so höre mich! Unglückseliges Mädchen, so willst du dich denn Göttern
+              und Menschen verhaßt machen, du, die du so liebenswürdig, so reizend, so gutherzig, so
+              eine angenehme Schwätzerin anfangs warest, da der ganze Parnaß einmüthig beschloß,
+              dich unter uns aufzunehmen, um die Genies einzuführen, die du des Lorbers, des
+              Aufenthalts auf dem Parnasse für würdig erkenntest? Wie vorkommen, wie redlich, wie
+              freudig erfülltest du nicht diese Pflicht, ohne Bosheit, ohne Partheylichkeit. Allein
+              seit dem du meinem und der Musen Feinde, dem Momus, den Zutritt zu dir verstattest
+              hast, seit dem hat sich dein Herz von <pb n="5"/> einem Stolze aufgeschwollen, du bist
+              partheyisch worden, dich peinigt eine elende Eifersucht, die dich erniedrigt, die dir
+              den entsetzlichen Gedanken einflößte, den Parnaß zu erobern, und aus meinen und der
+              Musen Trümmern ein Reich zu errichten, das mit dem ersten Augenblicke der Errichtung
+              auch schon wieder eingestürzet seyn würde, weil deine Anhänger Freunde des Momus, und
+              also ehrsüchtige und boshafte Menschen sind, die ihrem Hochmuthe Freundschaft,
+              Erkenntlichkeit, alle Pflichten, alle Bande der menschlichen Gesellschaft aufopfern.
+              Ach welche Menschen sind itzt deine Freunde! Der wahre Witz hat sie geflohen; ihr
+              Stolz macht sie dessen unfähig. Sie sind dunkel in ihren Reden, gekünstelt in ihrem
+              Styl, affektirt in ihren Wendungen, und erdrücken uns mit einem leeren Wortgepränge;
+              sie schmieden große, und nach ihrem Dünkel neue Worte. Dahin schränken sie den größten
+              Theil ihres Wissens ein. Unglückliche Leute, die sich wegen eines Talents, das sie
+              nicht haben, und das sie doch gern haben möchten, dadurch schadlos halten, daß sie
+              über die schönsten Werke Gift ausschütten, um diese Arten von Künsten
+              herabzusetzen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Wirst du bald ausgepredigt haben?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Gleich; aber bedenke nur, meine liebste Critik, wie sagtest du Anfangs, da ich dich
+              aufnahm? Der wahre Witz ist einfältig, sanft lächelnd; galant, ohne Schmeichelei, und
+              wenn er spottet, ohne Pasquill, ohne Verläumdung. Er erregt unser Lachen aus dem
+              Grunde unsrer Seele; er ist für alle verständlich, er redet mit Klarheit, und selbst
+              der Unwissende kann ihn verstehn, leicht, lebhaft, zärtlich. Er schöpft seinen Glanz
+              aus dem Schoose der Natur, und er hält sich erst da für gänzlich liebenswürdig, wenn
+              er zugleich das Herz rühren kann. Ach Critick! die Schüler, die du anfangs erzogst,
+              waren nicht boshaft, deßwegen überließ es man ihnen gern, alle Geburten des Witzes zu
+              beurtheilen, ob sie gleich selbst keine, oder doch sehr selten hervorbrachten. Aber
+              was thun sie itzt? Ein neues dramatisches Stück erscheint, welches hoch über die
+              pedantische Wissenschaft der Regeln erhaben ist; es findet Beyfall, man ist entzückt
+              darüber. Deine Schüler, denen der Beyfall in der Seele weh thut, denen der Neid da
+              Herz zernagt, fangen an es zu <pb n="6"/> verschreyen, sie finden Fehler darinne; sie
+              setzen es herab, wo sie nur können. Bedenke doch, meine liebe Critik, wie tief du
+              herabgesunken bist, da deine Schüler anstatt der Federn Schlangen führen, und da sie
+              doch nur das Echo der Zuschauer seyn sollten, welche eigentlich entscheiden.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nicht wahr, itzo denkest du, du hast etwas recht kluges gesagt? Trotz allen will ich
+              itzo doch damit anfangen, daß ich den grünen Hut gänzlich verbanne. Ich will der
+              Thalia durch den Sinn fahren, wir wollen doch sehn –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Um dir gar keine Ursache zu einiger Beschwerde zu geben, so will ich auch diese Sache
+              untersuchen. Ha, da kömmt, glaube ich, Merkur.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritter Auftritt.</head>
+          <stage>Die Vorigen, und Merkur.</stage>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Guten Morgen, Apollo.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Willkommen, Merkur! wo kömmst du itzt her?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Ach, du weißt ja meine Verrichtungen. Ich weiß mich vor Geschäften nicht zu lassen;
+              ich habe itzo mit den Schelmen so viel zu thun. Die Sterblichen werden so fein, so
+              abgedreht, ich werde noch selbst zuletzt zu ihnen in die Schule gehn müssen. Bruder
+              Apollo, du, und alle Götter werdet in Zukunft faule Zeit haben. Wo man euch andern
+              sonst Tempel errichtet hat; weg sind sie, alles bauet mir Altäre.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Ich habe mir aber geschmeichelt, daß ich noch an einigen Orten verehret würde.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Du hast Recht; Du bist beliebt, aber einer von deinen Lieblingen hat – Da frage die
+              Critik nur; es giebt einige, die sich Schüler von ihr nennen, die passen auf dein
+              Reich, auf eine neue Comödie, wie der angehängte Hund auf sein Futter, sie wollen
+              ihren leeren Magen füttern, sie wollen Stoff haben; <pb n="7"/> ihre Schüler werden
+              mir auch ehester Tage Tempel aufbauen; es giebt Leute, die aufs Monopolium der
+              Wissenschaften gehn, und da müssen sie sich an mich addreßiren.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Das ist doch erschrecklich. Wenn sind denn die Wissenschaften ein Monopolium
+              gewesen?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Bravo, Merkur! nicht wahr, du bist itzt auch mein guter Freund? o ich will –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Vielleicht nicht so sehr, als du glaubst.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nach deiner Art zu denken mußt du es ja seyn. Du hast Geld, und also mußt du ja eine
+              jede Kreatur verachten, die dir nicht ihr baares Geld vor deine gelben Augen legen
+              kann. Du weißt doch, daß Apollo allezeit dein und deiner Verehrer Feind gewesen
+              ist.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Er wird es aber nicht mehr seyn. Kurz, ich bin mein Amt satt, ich werde mich mit dem
+              Apollo vereinigen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nu ja, damit er verschwiegen seyn soll. Wir wissen es aber sehr wohl noch, wie du dem
+              Apoll, deinem Berufe gemäß, die Rinder, Bogen und Pfeile gemaust hast.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Du bist doch eine giftige Schlange. Aber triumphire noch nicht; es kömmt itzt drauf
+              an, was Apollo für eine Entscheidung wegen des grünen Huts fällen wird; denn es ist so
+              weit gekommen, daß eine Verschwörung wider ihn gemacht worden ist; er soll
+              schlechterdings aus dem Tempel der Thalia verjagt werden, Momus und die boshafte
+              Spötterey haben es sich fest vorgenommen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>THALIA.</speaker>
+            <p>Dieser alte treue Diener, der so vielen rechtschaffenen Leuten so lange Zeit
+              Vergnügen gemacht hat?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Ja, sie wollen schlechterdings, er soll seinen Rock und seinen Hut wegwerfen, in
+              andern Kleidern auf dem Theater erscheinen, <pb n="8"/> und sich nur selten sehn
+              lassen. Es ist ja natürlich. Wie wenige können ein witziges Lächeln erregen, wie
+              wenige können ohne Stachel scherzen?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Sind denn diese Kleider so gar anstößig? Was sagen denn die andern dazu?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>MERKUR.</speaker>
+            <p>Sie wollen es auf deine Entscheidung ankommen lassen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Ja, das soll auch geschehn. Thalia, Merkur, Critik, kommt mit zu den Sterblichen, wir
+              wollen ihn sehn, wir wollen selbst eine Comödie mit ihm spielen; und wenn deine
+              Schüler, Critik, Recht haben, so verspreche ich dir, du sollst ein günstiges Urtheil
+              hören.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Ja, wenn Momus nicht mitgeht, so gehe ich auch nicht mit, da wäre ich eine rechte
+              Närrin.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>APOLLO.</speaker>
+            <p>Gut, damit du vollkommen befriediget bist, so soll auch der mitgehn. Kommt, laßt uns
+              unterreden, wie wir es anfangen wollen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Ich werde schon nachkommen.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierter Auftritt.</head>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK</speaker>
+            <stage>allein.</stage>
+            <p>Itzt wäre ich allein. Apollo hatte nicht überall Unrecht. Ich weiß auch nicht, wie
+              Momus den Weg zu meinem Herzen hat finden können. Ich hätte nie geglaubt, daß er mir
+              nur die geringste Neigung einflössen würde. Aber Thalia, das nasenweise Ding – Nein,
+              sie soll nicht den Sieg erhalten, es ist mir geglückt, wenigstens den Rock und den Hut
+              ihres Anhängers verdächtig zu machen; nein, er muß verbannt seyn. Meine Tochter, die
+              boshafte Spötterey, wird schon arbeiten, ich verlasse mich auf ihren eifrigsten
+              Anbeter; er ist verwegen, hochmüthig, falsch; er soll meine Tochter, die boshafte
+              Spötterey, heyrathen, dann ist Apollo verscheucht, die Musen verscheucht, ich erobere
+              den Parnaß. Victoria.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head><pb n="9"/> Fünfter Auftritt.</head>
+          <stage>Critik, und Momus.</stage>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Ha, ha, ha, laß mich recht auslachen, ich muß mir den Bauch halten, sonst zersprenge
+              ich mich.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nu warum denn? was ist denn?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Ha, ha, ha, gieb mir die Hand, Weib.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Geh, du drückst mich ja – ich fühle meine Hand nicht.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Narr, und wenn ich dir sie entzwey drücke, so wirst du doch lachen, wenn ich dir
+              erzählen werde –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nu, so rede nur, denke nur –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Ha, ha, ha, Narr, du bist ein einfältig Thier gegen mich; was ich für einen Streich
+              gemacht habe –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nu was denn?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Ein Pasquill habe ich auf den grünen Hut gemacht; Da ist Apollo ein armer und
+              dagegen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Nu, so laß doch hören.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <lg>
+              <l>O geh du dummer grüner Hut,</l>
+              <l>Du bist doch nur ein armes Blut,</l>
+              <l>Du meynst, du bist ein Engel,</l>
+              <l>Allein du bist ein Schlänkel.</l>
+              <l>Ha, ha, ha, hast du jemals einen schönern Vers gelesen? Nu rede.</l>
+            </lg>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Ja, ja, es ist – (O er ist gleichwohl eine unerträgliche Figur, wenn ich nur Thalien
+              nicht so gar gram –)</p>
+            <pb n="10"/>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Nu, so rede, thue das Maul auf, nicht wahr, sie sind scharmant.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Je nu –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Was? ich glaube, du findest etwas dran auszusetzen? Geh, du bist ein dummes Weib.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>O Momus, so begegnest du mir, die ich dir meine Vernunft, meine Freunde, meine Ehre
+              aufgeopfert habe?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Lari fari. Unser Mädel, die boshafte Spötterey, hat sie gelobt.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Sie?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Ja, und auch ihr Bräutigam, und zwar deßwegen wären sie schön, weil sie über den
+              grünen Hut gemacht wären.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Höre! ich habe von ernsthaften Sachen mit dir zu reden, heute soll das Schicksal des
+              grünen Huts entschieden werden. Du weißt selbst, unsre ganze Ehre hängt davon ab.
+              Apollo, Thalia, Merkur und ich gehn zu den Sterblichen, ich habe es ihnen rund
+              abgeschlagen mitzugehn, wenn du nicht dabei wärest; sie haben mir es verwilliget; also
+              sey –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>O das ist brav; ja ich gehe mit. Da sollen sie erstaunen über meine Geschicklichkeit,
+              die will ich zusammen foppen, sie sollen Blut geben.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CRITIK.</speaker>
+            <p>Komm, und laß uns das Uebrige abreden.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>MOMUS.</speaker>
+            <p>Nu, so geh, so gehn wir.</p>
+          </sp>
+        </div>
+      </div>
+      <div type="act">
+        <head>Zweyter Aufzug.</head>
+        <stage>Das Theater stellet einen Garten vor, mit einem Lusthause.</stage>
+        <div type="scene">
+          <head>Erster Auftritt.</head>
+          <stage>Clitander, Prehauser.</stage>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, ja, er ist es; das ist ja recht glücklich, daß ich ihn gleich antreffe. Ihr
+              gehorsamster Diener, mein Herr!</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER</speaker>
+            <stage>welcher ein Blatt in der Hand hat, und liest.</stage>
+            <p>Gehorsamster Diener.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Es ist heute ein recht schöner Tag; es ist vortreflich im Grünen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>In der That.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Darf man nicht wissen, was sie so aufmerksam hier lesen?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>J, es ist so ein Blättel. Ich lasse mir die Dinger immer mit der Zeitung kommen. Aber
+              ein einziger divertirt mich vor allen drunter. Das ist ein wunderlicher Mann, bald
+              lobt er was, bald tadelt ers wieder, und so widerspricht er sich in einem Blättel zum
+              andern. Sehn sie nur selber, lesen sie nur die Seite, er kritisirt wie –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ach, ich bin kein Liebhaber von Kritiken. Ich hätte ihnen einen andern Vorschlag zu
+              thun wenn sie so gütig seyn, und ihn genehmigen wollten.</p>
+            <pb n="12"/>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Nu, so lassen sie ihn hören!</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Der Herr von Leander hält sich einige Wochen auf diesem Landhause auf, und er möchte
+              sich gern einmal das Vergnügen machen, eine Comödie vorzustellen –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Der Herr von Leander? Ist er hier? Ich habe seinen Herrn Vater sehr gut gekennt.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Eben deßwegen nimmt er sich die Freyheit, sie heute dazu einzuladen, er hat noch eine
+              kleine Gesellschaft bey sich.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>J nu, ich bin bereit. Rechtschaffenen Leuten pflege ich nie etwas abzuschlagen, was
+              ihr Vergnügen befördern kann. Was wollen sie mir denn für eine Rolle geben?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Sie würden sich uns sehr verbinden, wenn sie den Hannswurst –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Den Hannswurst? Ach gehn sie, sie spaßen; den grünen Hut? da lesen sie einmal den
+              davon, da werden sie Wunder hören. Sie werden ja von keinem so verdorbenen Geschmacke
+              seyn.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Verdorbener Geschmack, wenn man das lachende Komische liebt? der Mensch wird es gewiß
+              nicht besitzen, weil er es verachtet. Nein, nein, just in ihrem grünen Hute, in ihrem
+              Kleide bittet er sie zu spielen; es ist alles angeschaft dazu, sie dürfen nur herein
+              kommen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Nu gut, wenn sie es so haben wollen; aber da mögen sie darnach auch zusehn, wenn er
+              sie ausmacht –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Das wird uns sehr wenig rühren; wir ärgern uns nie über Beleidigungen, wir verachten
+              sie.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Was für Personen haben sie denn also dazu?</p>
+            <pb n="13"/>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Drey Liebhaber, eine Liebhaberin und ein Kammermädchen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Das sind sie alle?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Nu, da geht ihnen ja noch ein Alter ab?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, sie haben Recht; und ich habe sie ersuchen wollen, ob sie nicht ihren Freund
+              Odoardo bewegen könnten –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Er ist just da in die Allee hineingegangen; er macht eben so gern, wie ich,
+              rechtschaffenen Leuten ein unschuldiges Vergnügen; ich werde ihn darum bitten.
+                <stage>Ab.</stage></p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, das thun sie; wir erwarten sie also mit Ungeduld.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweyter Auftritt.</head>
+          <stage>Leander, Isabelle, Clitander, Clarisse, Cleon.</stage>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich mag aber das Kammermädchen nicht machen. Wenn andere da die Jungfer –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>O so gieb dich doch zufrieden – Nu, lieber Bruder?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Sie werden gleich erscheinen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Also auch mein theurer Odoardo?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, mein Kind, der brave Odoardo, der deinen Ruhm, deine Ehre so glänzend gemacht hat
+              –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Vortreflich.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Odoardo? Der eifrige Anhänger des Huts?</p>
+            <pb n="14"/>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON</speaker>
+            <stage>zu Clarisse.</stage>
+            <p>He, soll ich dem Apollo die Verse nicht vorlesen?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>O schweige itzt.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Sie werden den Augenblick da seyn.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nu, willst du denn die Columbine –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, nun will ich, um den Odoardo rasend zu machen, und den grünen Hut so in die Enge
+              zu treiben, daß er an mich denken soll.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritter Auftritt.</head>
+          <stage>Die Vorigen, Prehauser, Odoardo.</stage>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Willkommen zu tausendmal, meine Herren, lassen sie sich umarmen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Wie sehr danke ich ihnen für die Gütigkeit, daß sie unser Vergnügen heute befördern
+              wollen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Ey, wer sollte so rechtschaffenen Leuten etwas abschlagen können?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>ODOARDO.</speaker>
+            <p>Ich bin allemal glücklich, so oft ich jemanden einige vergnügte Stunden machen
+              kann.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nu, so lassen sie uns den Inhalt der Comödie auseinander setzen. Sie, mein liebster
+              Freund Odoardo stellen also einen alten Kaufmann vor, er mag Lysimon heißen, der
+              Isabellen zur Tochter hat; Clarisse ist das Kammermädchen, wir drey hier, Clitander,
+              Cleon und Leander sind die Liebhaber Isabellens; Hannswurst ist mein Diener. Der Alte
+              hat keine Lust, seine Tochter einem von den dreyen zu geben, weil sie sich nicht recht
+              nach seiner Neigung bequemen, die sie aber nicht kennen; er hat die Schwachheit der
+              Alten, er ist eigensinnig, aber doch schlau <pb n="15"/> genug, sich nicht zu
+              verrathen, er will sie also selbst rathen lassen. Derjenige, der so glücklich ist, die
+              herrschende Leidenschaft des Alten zu entdecken, erhält seine Tochter. Leander wendet
+              sich an seinen alten Diener, und dieser kann sich desto leichter unter verschiedenen
+              Gestalten zeigen, um seine Neigung zu erforschen, weil der Alte schon das Gesicht
+              beynahe verlohren hat, weil er ihn nicht kennet –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>ODOARDO.</speaker>
+            <p>Ich sehe ihre Meynung vollkommen ein; überlassen sie uns nur das Uebrige.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER</speaker>
+            <stage>zu Prehauser.</stage>
+            <p>Gut. So können sie sich unterdessen anziehn, mein Herr, wenn es ihnen gefällig ist.
+              Hier habe ich die Scenen aufgesetzt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>ODOARDO.</speaker>
+            <p>Vortreflich. Ich habe also die erste Scene mit Clarissen; ich brauche die Kleider
+              nicht zu ändern.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nein, sie sind ordentlich dazu gekleidet.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Ich protestire aber noch einmal wider den grünen Hut –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Geben sie sich doch zufrieden.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Aber du, Clarisse! ich weiß ja noch nicht recht –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Geh nur, Clitander wird es dir schon sagen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>ODOARDO.</speaker>
+            <p>So wollen wir also anfangen?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierter Auftritt.</head>
+          <stage>Clarisse und Lysimon.</stage>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, werden sie sich denn einmal entschliessen, ihrer Tochter einen Mann zu geben? ich
+              dächte, es wäre einmal Zeit. Wenn <pb n="16"/> sie wüßten, wie schwer es mancher wird,
+              daß sie mit Ehren das zwanzigste Jahr erreicht.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Es wird ja nicht allen so schwer worden seyn wie dir –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nein, nein, sie ziehn uns so lange schon auf; und das sage ich ihnen, wenn sie ihre
+              Tochter nicht itzt noch im Fasching verheyrathen, so will ich ihr selbst den Rath
+              geben, sie soll sich knall und fall mit dem copuliren lassen, der ihr am besten
+              ansteht. Wenn nur ihre Mutter noch lebte, so wollten wir sie nicht einmal fragen; denn
+              die Mütter sollten eigentlich nur können mit ihren Töchtern disponiren. Die Väter, ja
+              – mit einem Gut schalten und walten zu wollen, das so selten ihnen gehört.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Du behältst doch immer dein giftiges Maul.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ey, ich rede die Wahrheit.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, darnach wird die Jungfer vielleicht auch heyrathen wollen?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, es wird so herauskommen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>So?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Hm, wird es mir vielleicht übler anstehn, eine Frau zu machen, als einer andern?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Und der holde Hr. Bräutigam?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ach foppen sie nur, sie sollen nicht lang mehr foppen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Höre ich nicht meine Tochter? Geh, und laß uns allein. Sobald ich deine weise
+              Conferenz dazu brauchen werde, so werde ich nicht ermangeln –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Das ist so ein alter verschmitzter Kopf, aber –</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head><pb n="17"/> Fünfter Auftritt.</head>
+          <stage>Lysimon und Isabelle.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Grüß dich Gott, mein Kind! denk nur, was mir die Clarisse von dir weis macht, als ob
+              du so gern heyrathen möchtest.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Die Wahrheit zu gestehn, Papa, sie wissen, ich bin freymüthig und munter, ich sähe es
+              also von Herzen gern, wenn sie mir einen Mann geben wollten.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Kind, zu dem Unglücke kömmst du immer noch früh genug. Wenn du bedächtest, wie
+              heutiges Tages die Männer sind, du würdest dich ganz anders entschließen. Sieh nur,
+              wenn ein Frauenzimmer die Einsamkeit liebt, so ist ihr ein einziger Mann zu viel, und
+              liebt sie Gesellschaft, so ist ihr ein einziger Mann wieder zu wenig. Es ist heutiges
+              Tages so. Bleibt der Mann gern zu Hause so, möchte er oft rasend werden, wenn sein
+              Weib nicht ausgeht; und ist sie aus, so ist er halb tod vor Furcht, daß sie wieder
+              nach Hause kommen möchte.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Nein, nein, Papa, es wird doch nicht so gar gefährlich seyn. Es wagen es so viele,
+              warum soll ich es nicht auch wagen?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Schlimm gnug; du verstehst es noch nicht so gut.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Bedenken sie, Papa, daß man in jedem Stande seine Beschwerlichkeiten hat, warum denn
+              –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Aber der Mann wird dich plagen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>So werde ich ihm mit Lustigkeit begegnen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Er wird dich gering schätzen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Mein Betragen wird so gegen ihn seyn, daß es ihm gewiß niemals in den Sinn kommen
+              soll, mich gering zu schätzen.</p>
+            <pb n="18"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Er wird dir dein Geld verthun.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>So werde ich ihm keines geben.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>So wird er Schulden machen, er wird dir die Gläubiger über den Hals schicken.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>So werde ich keinen zahlen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Er wird verreisen, er wird durchgehn, er wird dich mit deinen Kindern sitzen
+              lassen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>So werde ich bethen, daß er niemals wieder zurückkömmt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>So willst du also in dein Unglück rennen?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Lieber Papa, bedenken sie, ich habe drey Liebhaber; man sagt mir überall, daß die
+              Mannsbilder alle Tage rarer werden, welche Weiber nehmen wollen, weil der Pracht
+              täglich steigt, weil ihn ein Mann, der bey Ehren bleiben will, kaum mehr aushalten
+              kann, weil so viele ihre Männer durch ihren Staat so weit bringen, daß sie Cassen und
+              alles angreifen und zu Schelmen werden müssen. Wie oft theilen sich nicht drey und
+              noch mehr Frauenzimmer in einen einzigen von unsern windigen Stutzeramanten, die bloß
+              abgeschmacktes Zeug vorbringen? und ich habe drey ernstliche Amanten, und alle drey
+              haben die aufrichtige Absicht zu heyrathen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Es ist alles recht; aber glaubst du denn, daß sie dir so demüthige Reverenzen machen
+              würden, wenn sie nicht wüßten, daß ich ein bissel Geld hätte?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Wenn sich aber ein Mann anheischig macht, seine ganze Lebenszeit hindurch mit einem
+              Frauenzimmer zu leben, für ihre Bequemlichkeiten, deren sie so viel braucht, zu
+              sorgen, ihre Schwachheiten, denen wir so oft unterworfen sind, zu ertragen, zu
+              erleichtern; soll man denn hernach einem Manne nicht ein <pb n="19"/> wenig Interesse
+              vergeben, wenn er auf ein Vermögen sieht, das ihn in den Stand setzet, seine Frau
+              desto anständiger zu versorgen?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ey du Advokatin, du. Warte, ich werde dir ein Buch geben; es heißt die Lust und
+              Unlust der Ehe, und hat drey Bände. Das Kapitel von der Lust enthält die erste Seite
+              vom ersten Blatt im ersten Theil, und das Kapitel von der Unlust enthält alles das
+              Uebrige.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich glaube es gern, Papa! aber ich werde deswegen doch heyrathen, wenn sie mir es
+              erlauben wollen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Aber, Kind, willst du mich denn in meinen alten Tagen verlassen? mein Gesicht ist
+              geschwächt, kaum erblicke ich mehr das Tagslicht; mein Gehör wird auch schwächer, ich
+              nähere mich jeden Tag mit starken Schritten dem Grabe; kannst du es denn übers Herz
+              bringen, mich zu verlassen, meine Tochter?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Nein, lieber Papa, das war nie meine Absicht sie zu verlassen; Gott friste ihnen ihr
+              Leben noch lange, ich werde beständig kindlichen Gehorsam für sie haben, und –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Laß dich umarmen, mein Kind, du bist meine würdige Tochter, nun itzt bin ich schon
+              wieder zufrieden.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich habe nur geglaubt, wenn ich einem Manne mit ihrer Einwilligung meine Hand gäbe,
+              so müßte er sich entschließen, hier zu leben, und seine Sorgfalt mit der meinigen
+              vereinen, damit wir ihnen das Leben desto angenehmer machen könnten.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Dein Herz wird aber gar zu sehr getheilet werden –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Fürchten sie doch das nicht, Papa.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Und hernach, dir die Wahrheit zu sagen, alle deine drey Amanten stehn mir nicht recht
+              an.</p>
+            <pb n="20"/>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Der Leander?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Weil er ein Edelmann ist, und zu wenig Geld dazu hat.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Der Clitander?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Der hat wieder zu viel Geld.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Der Cleon?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Den magst du wieder nicht recht.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Was soll ich denn also thun?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich muß dir nur offenherzig beichten; schau, ich möchte gern einen Eidam, der so
+              meine Neigung träfe; aber ich sähe gern, wenn er Geschicklichkeit gnug besäße, sie zu
+              errathen. Nun weißt du selbst, daß es noch keinem von allen dreyen gelungen ist,
+              folglich –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich glaube Leandern und Clitandern reden zu hören.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Geh itzt mit herein, und gieb mir mein Frühstück, wir wollen hernach mit ihnen
+              reden.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechster Auftritt.</head>
+          <stage>Leander, Clitander.</stage>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Nu, wie stehts mit ihrer Liebe, Hr. von Leander?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Vielleicht werden sie glücklicher seyn, als ich, sie sind reich, und ein
+              Kaufmann.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Und sie sind ein Edelmann.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Sie wissen, wie wenig ich stolz darauf bin, von Adel zu <pb n="21"/> seyn. Der kleine
+              Adel ohne großes Vermögen ist heutiges Tages von sehr geringer Bedeutung.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ey, glauben sie das nicht, sie wissen ja selbst, wie die Gnadensucht alle Tage höher
+              steigt. Es wird noch so weit kommen, daß kein artiges Stubenmädel mehr mit einem
+              gestrengen Herrn zufrieden seyn wird.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ach, ich sehe mein Unglück nur mehr als zu offenbar. Sie werden Isabellen erhalten,
+              sie werden glücklich seyn, und ich –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Aufrichtig zu reden; ich kann Isabellen gut leiden, sie ist ein munteres lebhaftes
+              Mädchen; sie hat ein vortrefliches Herz, und damit ich den Kaufmann nicht verläugne,
+              so hat der Alte brav Geld. Aber wollen sie glauben, daß wir vielleicht alle beyde
+              nichts davon erhaschen?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Es ist wahr, der Alte ist unergründlich; ich habe nie seine Neigung erforschen
+              können.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ich auch nicht. Und es scheinet mir, daß ich ihm noch weniger gefalle als sie, ich
+              bin zu flüchtig vielleicht; doch, wenn es nicht seyn kann, ich kenne noch ein paar
+              junge Röslein, ich werde dort vielleicht nicht so viel Widerstand finden. Wissen sie
+              was, beym Licht besehn, wenn sie sie erhalten können, da haben sie meine Hand, ich
+              will ihnen keine Hinderniße von meiner Seite entgegen setzen, ich kann schon noch ein
+              paar Jahre warten; meine Frau wird mir vielleicht ihre Tugend noch früh gnug ins
+              Gesicht pflanzen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ist das ihr Ernst?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, schlagen sie ein. Aber sollte der Alte etwa ein Auge auf den Cleon geworfen
+              haben, da fange ich alsdenn wieder an zu operiren, der muß sie nicht kriegen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Glauben sie denn, daß Isabelle –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ey, sie kennen die Caprizen noch nicht recht vom Frauenzimmer. <pb n="22"/> Es ist
+              gnug, daß er ein Geck ist, da hat er schon die Hälfte voraus, mehr als sie zu
+              gefallen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nein, nein, Isabelle ist nicht –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Der Teufel! für einen Edelmann sind sie doch auch sehr wenig erfahren. Ich bin schon
+              etlichemal so glücklich gewesen, mir die Gunst von etlichen Frauenzimmern zu erwerben;
+              fragen sie einmal, wodurch? durch Verstand, durch ein gerührtes Herz, durch zärtliche
+              Ausdrücke vielleicht? ja das ist verschlagene Münze. Durch Pracht, Moden, Geschenke,
+              Windbeuteley und unbesonnenes Geschwätz. Schauen sie, das sind die Netze, in die sie
+              wie die Fliegen hineinfallen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich glaube, da kömmt Isabelle.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebender Auftritt.</head>
+          <stage>Die Vorigen, und Isabelle.</stage>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Jhre Dienerin, meine Herren!</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Unterthäniger Diener, Mamsell! Erlauben sie mir, daß ich ihnen die Hand küsse, ich
+              bringe ihnen auch ein paar neue Liedeln mit, die itzo ganz Wien singt.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Wie befinden sie sich denn, liebste Isabelle?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Immer so munter, als ich kann; ich scherze, ich lache und singe.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Wie glücklich sind sie, daß sie so eine muntere Gemüthsart haben.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Was soll ich mich grämen? Geht mir nicht alles nach Willen, gut, so geht doch
+              manchmal etwas, und damit bin ich wieder zufrieden.</p>
+            <pb n="23"/>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ein Temperament nach meinem Sinne. Gehn sie her, tanzen wir eine Menuet.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Warum denn nicht?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>O meine Isabelle, sie müssen noch keinen Funken der Liebe fühlen, wenn sie so
+              aufgeräumt seyn können.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Sie irren sich vielleicht; allein muß einen denn die Liebe so traurig wie einen Geist
+              machen? Wissen sie was, Clitander, thun sie mir den Gefallen, und gehn sie ein wenig
+              zum Papa, ich habe da drey Worte mit Leandern zu reden.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Wenn sie so befehlen. Aber nicht zu verliebt, hören sie?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Da wird sich weisen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ein Wort, ein Mann doch Clitander?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ja, mein Freund.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Achter Auftritt.</head>
+          <stage>Leander und Isabelle.</stage>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Itzt sagen sie mir, warum man eben traurig seyn muß, wenn man verliebt ist?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ach! wenn man wahrhaftig liebt, so fürchtet man immer das Geliebte zu verlieren, und
+              das – O liebe Isabelle, ich liebe sie auf das innigste, mein theurester Wunsch ist, an
+              ihrer Seite zu leben; und weil ich noch so große Hindernisse sehe, so bin ich im
+              höchsten Grade unruhig, daß ich sie verlieren möchte; ach, wenn sie ihre Hand einem
+              andern reichen, so bin ich den Rest meines ganzen Lebens unglücklich.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich kenne ihre Zärtlichkeit, ich werde sie vielleicht, so traurig, <pb n="24"/> so
+              ernsthaft sie auch immer sind, Clitandern vorziehn; nur disponiren sie meinen Vater,
+              denn ohne seine Einwilligung habe ich ihm gelobt, nicht zu heyrathen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Und also, wenn ihr Papa –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Dann werde ich mit Freuden die Ihrige seyn.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>O liebste Isabelle, sie wollen meine Gattin werden? ich sehe dieses Opfer mit den
+              Augen meines Freundes Handsam an. Wie viel heißt dieß nicht fodern, wenn man von einer
+              Schöne erlangt, daß sie uns ihr Schicksal übergeben soll? Sie ist in ihres Vaters Haus
+              ruhig, die Lebensart da von Jugend auf gewohnt, und ich will, daß sie meine Unruhe mit
+              mir theilen, und sich an meine Lebensart gewöhnen soll? Sie hat sich an den Umgang mit
+              ihren Bekannten gewöhnt, und ich führe sie in eine ganz fremde Gegend? Man hat ihr
+              theils aus Gewohnheit, theils aus Empfindung, wo nicht Schmeicheleien, doch wenigstens
+              das gesagt, daß man sie liebenswürdig finde; und künftig darf sie, ohne zu erröthen,
+              sich das von niemand, als von ihrem Manne sagen lassen? Sie ist gewohnt, in ihrer
+              Aeltern Hause zu gebieten, und niemand außer ihren Aeltern zu gehorchen; und ich soll
+              stolz ihr Herr werden, sie soll sich meinem Willen in allem unterwerfen? Sie ist
+              gesund, und indem sie mir ihr Herz giebt, setzt sie sich einem Stande aus, in dem sie
+              die allerheftigsten Schmerzen dulden wird. Sie sey so einsehend, als sie immer wolle,
+              so vermuthet sie mehr Süßigkeiten in der Ehe, als ihr der Mann versprechen kann;
+              wenigstens wird sie nie so völlig glückliche Augenblicke zählen, als die Erwartung
+              ihres unschuldigen Herzens, oder die Gespräche der Thoren ihr versprechen. Sehn sie,
+              was für Verwegenheit dazu gehört, eine Freundin, bloß weil sie uns gefällt, zu diesem
+              manigfaltigen Elende aufzufodern?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>O mein liebster Leander, sagen sie ja diese Betrachtungen keinem ledigen
+              Frauenzimmer, sonst heyrathet gewiß keine einzige mehr.</p>
+            <pb n="25"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich glaube, da kömmt Cleon.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>O der muß doch immer zur Unzeit kommen.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Neunter Auftritt.</head>
+          <stage>Die Vorigen, Cleon.</stage>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ein Diener, ein Diener, Hr. von Leander! Mademoiselle, sie wissen ohnedem, wie sehr
+              ich ihr Diener bin. A propos, nu, wie gefällt ihnen das französische Buch, das ich
+              ihnen gegeben habe?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Sehn sie nur, Leander, sie sind doch gar nicht galant. Hr. Cleon bringt mir Bücher,
+              Clitander Arien; was bringen sie mir denn?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ein gerührtes und treues Herz, das sind alle meine Schätze, die ich ihnen anbieten
+              kann.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Gehn sie, sie sind doch ein Träumer. Ja mit dem Herzen werden sie weit kommen!
+              heutiges Tages will das Frauenzimmer nur witzig unterhalten seyn; und ich biete einem
+              witzigen Kopfe Trotz, der besser als ich –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja, ja, das sieht man ihnen an.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nicht wahr, Isabelle, das französische Büchel ist mehr werth, als alle Folianten, die
+              die Deutschen jemals geschrieben haben? ich kann halt keine Viertelstunde bey einem
+              deutschen Buche aushalten. Es ist lauter Geschwätz; einzige paar Verse noch aus dem
+              Hofmannswaldau haben mir einmal gefallen, sonst nichts – nichts auf der Welt mehr.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Hofmannswaldau? Kennen sie keinen als den? Ich dächte doch Gellert? –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Er ist wässerig.</p>
+            <pb n="26"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Haller?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Er ist ein Schwätzer und trocken.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Uz, Gleim, Hagedorn?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nichts sind sie, sage ich ihnen; wenn sie was nutz wären, so müßte ich sie ja kennen.
+              Und mein Urtheil ist richtig, ich habe mich in meinem Urtheile noch nie betrogen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Das ist nun freylich eine richtige Folge. Welche gefallen ihnen denn unter den
+              Franzosen am besten?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Der Corneille passirt, der Racine auch so noch mit. Voltäre wäre sonst brav, wenn er
+              nur keine Tragödien geschrieben hätte. Außer dem Misantrope lese ich den Moliere noch
+              so am liebsten mit.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>In der That, die berühmtesten Männer dieser Zeiten haben doch ganz andere Urtheile
+              von diesen Schriftstellern gefället.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Gehn sie mit ihren berühmten Männern, es heißen so viele berühmt, die ich in den Sack
+              hinein und wieder heraus schreiben will. Ich finde in den Französischen nicht Witz
+              gnug, wo sollen ihn nun erst die Deutschen herkriegen?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich muß sie verlassen, um meinen Vater –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Wir haben ein Wort noch miteinander zu reden, Isabelle. Die Nebenbuhler müßen
+              wegfallen, das sind Heuschrecken. Ha, ha, ha! Was halten sie von dem Einfalle,
+              Leander?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich glaube, da kömmt mein Vater her.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head><pb n="27"/> Zehnter Auftritt.</head>
+          <stage>Lysimon, Clitander, die Vorigen.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wo bist du denn, meine Tochter?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Papa, Servus. Nu, wie stehts heute mit ihnen?</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Servus, Cleon.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Serviteur, Clitander.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Mein lieber Herr Lysimon, erlauben sie mir, daß ich ihnen meine Ehrerbietung bezeigen
+              darf.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Sie thun mir und meiner Tochter zu viel Ehre an, mein Herren, kommen sie mit herein,
+              ich muß mich einmal recht weitläuftig mit ihnen unterhalten; ich sehe nun wohl, es
+              wird einer von ihnen mein Schwiegersohn werden. Geben sie mir die Hand, Cleon.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nu, Herr Lysimon, gescheid. Wer ihnen halt die Zeit am besten vertreiben kann, und
+              das will ich –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Erlauben sie mir nur einen Augenblick, ich werde ihnen gleich nachfolgen.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Nu, so geben sie mir ihre Hand, Mademoiselle, damit ich die Ehre habe, sie –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ich protestire.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Protestiren sie, wenn er mich hineingeführt hat.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head><pb n="28"/> Eilfter Auftritt.</head>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER</speaker>
+            <stage>allein.</stage>
+            <p>Ich muß mich ein wenig erholen. Sollte denn Cleon? – Ich sehe des Alten seine ganze
+              Absicht vollkommen; wenn ihm sein Schwiegersohn nicht alle Unterhaltung in der Welt
+              machen kann, die er in seiner Phantasie hat, so wird er seine Tochter sobald noch
+              nicht verheyrathen. Ich erwarte mit der größten Ungeduld meinen Bedienten; er hat
+              Erfahrung, er kann alle Gestalten annehmen. Sollte ihn denn der nicht ausforschen
+              kennen? Ach, warum bleibt er denn so gar lang aus? Wenn ihm nicht gelingt, so muß ich
+              die süsseste Hoffnung meines Lebens aufgeben. Da kömmt Clarisse.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zwölfter Auftritt.</head>
+          <stage>Leander und Clarisse.</stage>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Was träumen sie denn, Hr. v. Leander?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ach ich denke meiner heftigen Liebe, meiner Leidenschaft für Isabellen –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, mit Träumereyen werden sie viel bey einem lustigen Mädel ausrichten. Da gehört
+              etwas ganz anders dazu.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Liebe Clarisse, kann ich mich auf ihren Beystand verlassen? Befehle sie mit mir,
+              alles in der Welt, was in meinem Vermögen steht –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, was wollen sie denn, daß ich thun soll?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Mir den alten Lysimon geneigt zu machen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Die Belohnung?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Was sie nur in der Welt will.</p>
+            <pb n="29"/>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Können sie mir darnach einen Mann schaffen, der mir gefällt?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Sage sie mir nur ungefähr ihren Gusto.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nicht zu jung, denn da schweifen sie aus; nicht zu alt, das versteht sich so; vor
+              allen aber lustig, er muß mich aufgeräumt machen können, wenn mirs einfällt, krank
+              oder übeln Humors zu seyn.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich habe einen braven Bedienten, den ich versorgen werde, wenn sie etwa –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, ich will ihn drum ansehn. Das kostet ja nichts.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Und will sie mir –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Wenn er mir gefällt, so werde ich ihnen nicht weiter zuwider seyn.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Gesetzt aber, er gefiele ihr nicht?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Das wird sich weisen; ich glaube, man ruft; kommen sie nur hinein, da wollen wir mehr
+              von der Sache reden. <stage>Ab.</stage></p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Recht gut.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dreyzehnter Auftritt.</head>
+          <stage>Leander und Hannswurst.</stage>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich glaube, da kömmt er – Nu, mein lieber Hannswurst, sey mir tausendmal
+              willkommen!</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Es freuet mich, daß ich sie gesund wieder sehe. Da haben sie einen Trost. Die alte
+              Tante ist glücklich abgesegelt, nun sind sie um ein gutes reicher. Ich gratulire ihnen
+              von Herzen dazu.</p>
+            <pb n="30"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Himmel! so ist sie tod. Laß mich zu mir selbst kommen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, nicht wahr, itzt ists eben so gut, daß sie ihnen bey ihrem Lebzeiten nichts
+              gegeben hat? vielleicht können sie es itzo besser brauchen. Neun und neunzig Jahre ist
+              sie alt geworden. Wenn alle Tanten in der Welt ihr eben so hoch brächten, so möchte
+              ich einmal sehen, wie es mit allen den Neveux aussehn würde.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Aber, mein lieber Hannswurst, was hilfts mich, daß ich nunmehro reicher bin, wenn
+              Isabelle nicht meine Gemahlin wird.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, wenn das das größte Unglück ist, es giebt ja Frauenzimmer gnug.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Aber keine, die ich so sehr liebe.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Woran stößt sichs denn noch?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Am Alten er will seine Tochter keinem geben, der nicht seine Neigung erforschen, der
+              ihm die Zeit nicht vollkommen gut vertreiben kann.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das können sie nicht? und sind ein Edelmann, und sind auf Reisen gewesen.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ach, er ist so schlau –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ach, was wird er denn so schlau seyn? Wissen sie was! ich will einen Versuch machen;
+              er kennt mich nicht; Hohes Alter und Kindheit, das ist einerley; da liebt man das
+              Wunderbare, das Seltsame. Ein wenig groteske Charaktere. Sind sie es zufrieden?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Herzlich gern. Aber du mußt dich erst mit dem Mädchen festsetzen; ich habe dich ihr
+              zum Manne versprochen, wenn du ihr gefällst; sie ist ein reizendes Ding. Suche ja, daß
+              du ihr nicht mißfällst.</p>
+            <pb n="31"/>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was das Heyrathen betrift, das liegt mir weiter nicht am Herzen. Es kömmt drauf an;
+              ist sie recht gescheid?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Mehr als zu sehr.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das läßt sich hören. Ich glaube, es kömmt jemand, lassen sie uns auf die Seite gehn,
+              damit wir das Ding besser überdenken können.</p>
+          </sp>
+        </div>
+      </div>
+      <div type="act">
+        <head>Dritter Aufzug.</head>
+        <div type="scene">
+          <head>Erster Auftritt.</head>
+          <stage>Hannswurst, und Clarisse hernach.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich bin ordentlich schläfrig. Aber ich muß nun schon dauern, bis die Comödie
+              ausgespielt ist. Was thut man nicht rechtschaffenen Leuten zu gefallen. Es kömmt noch
+              niemand. Es wird wohl eins seyn, ob ich schlafend warte, oder wachend, ja – <stage>Er
+                schläft ein.</stage></p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, wo ist er denn? Was ist denn das für eine Figur? Nu, das ist ja eine Tracht wie
+              vor der Sündfluth? Ich bin doch neugierig, den Menschen zu hören – hm, wenn das der
+              Diener vom Leander ist, so ist das sehr verlegne Waare; he, guter Freund! Und der soll
+              munter seyn? – Das ist nicht möglich, daß der ein gescheides Wort reden kann. He,
+              guter Freund!</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST</speaker>
+            <stage>schlafend.</stage>
+            <p>Freund, ja – Modewort, ist nichts.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>He, guter Freund.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST</speaker>
+            <stage>schlafend.</stage>
+            <p>Ich bin kein Freund.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Der Mensch schläft ja – He, guter Freund! <stage>Sie schüttelt ihn.</stage></p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST</speaker>
+            <stage>aufwachend.</stage>
+            <p>Das ist keine Freundschaft, wenn man einen halb tod beutelt. <pb n="33"/> Hi, das ist
+              ein Frauenzimmer; das ist etwas anders. Gehorsamer Diener.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Was mir der Leander weisgemacht hat! ich will ihn aber – He, was macht er da?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich erwarte meinen Herrn.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Wer ist sein Herr?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Leander.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, es ist wirklich richtig. Er ist recht gustuos angezogen, in der That, eine schöne
+              Figur!</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nicht wahr? diese Figur hat schon manchem ehrlichen Manne das Zwergfell erschüttert;
+              sie hat einen Anstand der Dummheit, in der das Lächerliche der Menschen just auf so
+              eine Art in die Augen fällt, daß sie selbst dabey nicht beleidiget werden.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>So? ey, wie kann denn das möglich seyn?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, nu, lassen wir das Kleid; die Jungfer ist doch das berühmte Kammermädel, das so
+              viel Witz hat, als ein Blättelschreiber?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich glaube, er will witzig werden, er will foppen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Behüte mich der Himmel, ich foppe kein Kammermädel, sie sind so gefoppt gnug.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Und die Lakeyen noch mehr.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja doch, im männlichen Verstande.</p>
+            <pb n="34"/>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Er ist doch nicht so dumm, als ich – Aber sage er mir nur, warum er sich so närrisch
+              trägt?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Mein Kind, ich kann ihr das Ding itzt nicht weitläuftig auseinander setzen; in dieser
+              Figur kann ich allen Verdruß vermeiden, dem ich, wenn ich die ordentliche Livree
+              trüge, alle Augenblicke ausgesetzt seyn würde. Ein kalter Lakey, wenn er herzig, wenn
+              er späßig seyn will, hat gleich den Prügel auf dem Buckel; aber diese Figur mit meiner
+              scheinbaren Dummheit, die ich oft annehme, rettet mich von den Schlägen, und setzet
+              mich in den Stand, den Thoren recht treuherzig sagen zu können, daß sie Thoren sind,
+              ohne daß sie darüber böse werden; sie lachen recht herzlich dazu.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Das war so unrecht nicht. Man muß sehn, wie man sich dran gewöhnt.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Sie ist ein artig Mädel, in der That, so ein schelmisches Auge, so eine foppende
+              Mine. Hat sie schon einen Amanten?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Vielleicht mehr als einen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das glaube ich schon; Amanten zum Caressiren giebts die enge.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Auch zum Heyrathen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>J nu, es überfällt mich auch manchmal so ein wunderlicher Appetit. Was hat sie denn
+              so für einen Gusto im Heyrathen?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Mein künftiger Mann muß lustig seyn.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das heißt, er muß sie ein wenig foppen können? Das Dienstel wollte ich allenfalls
+              schon über mich nehmen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Es wird sich zeigen, wer einander das Leben saurer machen kann, ich oder er.</p>
+            <pb n="35"/>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>O was das betrift, da hat das Frauenzimmer allezeit den Vorzug.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich hätte es ihm wirklich nicht angesehn. Doch da kömmt Isabelle.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Und auch mein Herr.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweyter Auftritt.</head>
+          <stage>Leander, Isabelle, die Vorigen.</stage>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>So erlauben sie also dem Hannswurst, daß er –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ja, aber nur muß mein Vater keine unanständige Rolle –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nein, meine Isabelle. Und du, Clarisse, wirst doch dein Wort halten?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich glaube, ja.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nu, so geh Hannswurst, und halte dich fertig.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Den Augenblick. <stage>Ab.</stage></p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <l>. Ich glaube ich höre schon meinen Vater mit dem Clitander.</l>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritter Auftritt.</head>
+          <stage>Lysimon, Clitander, die Vorigen.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>He, wo steckt denn Isabelle?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Da ist sie ja. Wissen sie was Neues, Hr. Lysimon! da hat vor einer kleinen Weile ein
+              Wagen das Unglück gehabt, ein Rad zu zerbrechen, es sitzen lauter Fremde drauf.</p>
+            <pb n="36"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja, ich habe auch schon mit den Leuten geredt. Sie wollen gerne ein wenig hier
+              ausruhen und warten, bis der Wagen wieder gemacht ist.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Die armen Leute. Nu, so laßt sie in das andere Zimmer gehn, und tragt ihnen etwas zu
+              essen an.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Wie viel sind ihrer denn?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich höre jemanden, es ist eine fremde Stimme; es wird schon jemand von der
+              Gesellschaft –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, er soll nur herkommen.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierter Auftritt.</head>
+          <stage>Hannswurst als ein Alter, und die Vorigen.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Erlauben sie mir doch zu fragen, welcher der Herr von Hause ist?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich bin es, mein Herr, und heiße Lysimon.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>So, sind sie es. Der Mann hat mir so ein bekanntes Gesicht. Können sie vielleicht
+              nicht gut sehn?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nein, mein Herr, ich habe das Unglück schon zehn Jahre, und itzo wird mein Gesicht
+              von Tage zu Tage schwächer.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Je nu, weil sie nicht verheyrathet sind, so thuts so viel nicht, da sie nicht sehen
+              können; man sollte sich bey der Zeit gar nicht mehr wünschen ein gutes Auge zu haben.
+              Wirklich, es ist ein Glück; ich gratulire ihnen dazu.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Sie sind zu meinem Unglücke sehr scherzhaft.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>He, wer ist denn der junge Mensch da? <stage>Zeigt auf Leandern.</stage></p>
+            <pb n="37"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Es ist der Hr. von Leander, ein Freund meines Hauses.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wo ein blinder Vater, und junge Mädchen sind? Das ist nicht übel. Und das junge
+              Frauenzimmer da?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist meine Tochter.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Sie scheint ein munteres Ding zu seyn; ich wollte wetten, daß sie einmal ihren Mann
+              ohne Hosen herumlaufen läßt.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>In der That, mein Herr, diese Schmeicheley –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ach glauben sie nicht, daß ich schmeichle. Und die kleine da mit den schelmischen
+              Blicken? sie schießt lauter krumme Strahlen aus ihren Augen wie die Kipfel. A propos,
+              Hr. Lysimon, die krummen Kipfel, sie verstehn mich, hätte man unter den Menschen gar
+              nicht einführen sollen, so wären wir vielleicht auch besser gefahren.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich bedanke mich fürs Kompliment.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Servus, Servus, meine Kleine. <stage>Zu Isab.</stage> A propos, Mademoiselle, nein,
+              in der That, sie haben ein rechtes Modegesichtel, lassen sie sich einmal anschauen,
+              sagen sie mir doch, haben sie nicht manchmal so weibliche Paroxismos zum
+              Heyrathen!</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Mein Herr, in der That – die Freyheit, die sie –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ey, ey, ey, man weiß schon, was es zu bedeuten hat, wenn ein Mädchen von zwanzig
+              Jahren von der Freyheit redt.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Nu, was denn?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>J nu, sie meynt die Freyheit, die sie ihrem Manne auf seine ganze Lebenszeit
+              wegschnappen will. Doch, Hr. Lysimon, ein Wort mit ihnen allein. Meine schönen jungen
+              Leute, sie wissen <pb n="38"/> wohl, wenn alte Leute etwas miteinander zu reden haben,
+              so giebts Schindeln auf dem Dache.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist ein dreister Mann! Nu so lassen sie uns nur –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Kommen sie, wir können gleichwohl hören, was sie miteinander reden.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Fünfter Auftritt.</head>
+          <stage>Lysimon, und Hannswurst.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, itzt sind wir allein.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Lassen sie sich einmal recht genau ansehen; hi, sie haben so etwas von einem gewissen
+              Herrn Orgon, den ich einmal in Paris gesehen habe.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>(Ja, er hat recht, ich gab mir damals den Namen) So? was wars denn mit dem Herrn
+              Orgon?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>J nu, wie nun junge Leute sind, das war ein rechter Hienz, der Orgon, er karessirte
+              ein Mädel damals, der er immer Präsente machte; er glaubte, sie wäre ihm getreu, ja
+              übermorgen, ha, ha, ha, lachen sie doch, ist man in der Jugend nicht recht thöricht?
+              ha, ha, ha.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ho, ho, ho, woher wissen sie das? Ich weiß wohl, daß sie einem gewissen Alcest damals
+              das Maul machte, welcher Wunder glaubte, wie lieb sie ihn hätte. Das war ein rechter
+              Erzphantast. Ho, ho, ho, ho.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>(Hi, das war ich damals in meines Herrn Kleidern.)</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ho, ho, ho. Aber lassen sie uns von was andern reden. Ho, ho, ho.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>A propos, sagen sie mir doch, haben sie keine Lust, ihre Tochter zu verheyrathen?</p>
+            <pb n="39"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Vielleicht.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wissen sie was, sagen sie mir ungefähr ihren Gusto.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Meinen Gusto?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu ja, ihren Gusto. Soll ihr Schwiegersohn reich, adelich, gelehrt, jung, oder alt,
+              oder so von mittern Schuß seyn?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das weiß ich nicht so genau. Mit wem habe ich denn die Ehre zu reden?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Mit einem alten Deutschen, der ins Bad reisen will, um sich ein wenig von einigen
+              Beschwerlichkeiten zu erholen, deren man in den jungen Jahren so viele, und so emsig
+              sammelt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Sind sie vielleicht ein Kaufmann?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Just.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich gebe meine Tochter keinem Kaufmann.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Hören sie, ich habe aber einen Sohn.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Desto besser für sie.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Desto schlimmer. Die Söhne machen heut zu Tage lauter Confusion.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was ist denn ihr Sohn?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ein Gelehrter.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das läßt sich hören. Hat er Lebensart?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wie ein Engel.</p>
+            <pb n="40"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Haben sie ihn bey sich?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, so lassen sie ihn hergehn.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>(Ha, der sitzt auf. Itzt merke ich schon, was er für eine Art von Gelehrten wird
+              haben wollen.)</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Er hat doch Vermögen?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Er wird mehr von mir erben, als ich habe. Wollen sie also, daß er –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ja doch.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu gut.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechster Auftritt.</head>
+          <stage>Lysimon, und Cleon.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wer ist da?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ich bin es, Hr. Lysimon.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist just recht, daß sie kommen; sie werden itzo einen Gelehrten zu sehen
+              kriegen.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>So? kennt er die auswärtige Litteratur?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich weiß es nicht. Ach hören sie nur die schöne Musik die kömmt gewiß von
+              Leandern.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ja, ja, aber was hilft das; der Narr, der –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>So lassen sie mich nur zuhören.</p>
+            <pb n="41"/>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nu ich höre auch.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ach, das war ja recht schön. Der Leander ist doch braver Mann.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Wenn sie nicht der Clitander hat machen lassen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist mir einerley.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Hören sie einmal, da habe ich ein Sonnet gemacht; ich sage ihnen, ich erschrecke
+              ordentlicher Weise vor meinem Verstande.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich glaube, da kömmt er schon.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebender Auftritt.</head>
+          <stage>Die Vorigen, Hannswurst als ein Gelehrter.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wo ist der Hr. Lysimon?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Hier bin ich. Mit wem –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das müssen sie gleich aus meiner Aussprache hören, daß ich ein Gelehrter bin.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Den will ich erwischen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Der Sohn von dem Herrn, der itzo –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja, er hat die Ehre, daß ich sein Sohn bin.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Was sind sie denn für ein Gelehrter?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Worinn sie es haben wollen, ich habe alles gelernt; und ob ich mich sonst gleich
+              nicht gern lobe, so sage ich ihnen doch, daß ich mit allen den armen Teufeln Mitleiden
+              habe, denn keiner versteht was, als ich.</p>
+            <pb n="42"/>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ey, das bitte ich mir aus.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was können die armen Narren davor, daß kein so feuriges Genie in ihrem Kopfe
+              schwärmt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, so sagen sie mir nur, worinn eigentlich ihre Stärke besteht.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>In allen. Aber ich sehe schon, ich muß mich verständlich machen; sie sind ein
+              Kaufmann, sie können nichts dafür, daß sie ein Ignorant sind. Erstlich bin ich ein
+              Kunstrichter.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ha, der mag mir auch der rechte Critikus seyn.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was, was? Es mag erscheinen, was will, so packe ich es an, denn es kann unmöglich gut
+              seyn, weil ich es nicht gemacht habe.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Und wie greifen sie es denn an?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich sage dem Autor ohne Anstand, daß er ein schlechter Schriftsteller ist, weil er
+              mich nicht zu Rathe gezogen hat.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Und wenn er sie zu Rathe zieht?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Da stelle ich ihm so viel daran aus, daß er es nicht mehr brauchen kann.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Gesetzt aber: es gefällt gleichwohl den Leuten, wenn es ihnen auch nicht gezeigt
+              worden ist?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Da mache ich sie aus.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist aber nicht höflich.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Dafür bin ich ein Critikaster. Sie sollen ohne meine Erlaubniß nichts schön
+              finden.</p>
+            <pb n="43"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Machen sie sich aber bey den Leuten nicht verhaßt, wenn sie etwas verachten, daß
+              ihnen gefallen hat?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ey was! wie gesagt, warum sind sie so dumm, und finden etwas schön, das ich nicht
+              dafür ausgebe? Ein anders ist, wenn etwas gefällt, das ich gesehn habe, da bin ich
+              schon hernach so klug, daß ich mir es selbst zueigne.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Aber, mein Herr, dumme Leute loben nach Empfindung.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Und wir andern Gelehrten, wir Klugen nach Absichten.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nu, er gefällt mir gleichwohl so übel nicht; er ist dreist, und schwatzhaft.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Denken sie, ich habe es doch schon so weit gebracht, daß der grüne Hut nicht mehr so
+              gefällt.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Wer ist der grüne Hut?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das ist eine Person auf dem Theater, die deßwegen eine sonderbare einfältige Kleidung
+              gewählet hat, weil sie in der Tracht Wahrheiten sagen kann, die man einem Lakey in der
+              Livree niemals verzeihen würde.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ist denn das nicht lustig?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nein, es ist wider den guten Geschmack.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was ist denn der gute Geschmack?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was ich davor ausgebe. Nichts lustiges, aber lange moralische Abhandlungen, wobey man
+              ruhig ausschreiben kann, ohne daß man sich weiter weh zu thun braucht, und wodurch man
+              recht mit Bequemlichkeit die Leute einschläfert –</p>
+            <pb n="44"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich verstehe sie nicht.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das glaube ich; sie haben halt mit lauter Procenten zu thun gehabt.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Also sind sie vermutlich schon lang ein Schriftsteller? Ich kenne sie nicht.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was? sie kennen mich nicht? das sollte mir ein anderer sagen. Lesen sie einmal die
+              Zeitungen, gehn sie in die Kaffehäuser, fragen sie einmal die Comödianten, denen ich
+              das Leben so sauer mache. Der Teufel! sie kennen mich nicht?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was sind sie denn weiter?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ein Poet, ein schöner Geist, ein –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ein Poet? ein Deutscher?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, was denn sonst?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ich habe noch in keinem einzigen deutschen Poeten eine gescheide Zeile gefunden, nur
+              in auswärtigen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was? in meinen Versen nicht?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Nein.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wären sie nicht so tief unter mir, so wollte ich sie –</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Was?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Sie sind ein Idiot.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Und sie ein Ignorant.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST</speaker>
+            <stage>zieht den Degen heraus.</stage>
+            <p>Kommen sie, wenn sie Herz haben. <stage>Läuft fort.</stage></p>
+            <pb n="45"/>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ja, auf den Degen – warte, <stage>Läuft ihm nach.</stage></p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Achter Auftritt.</head>
+          <stage>Leander, Isabelle und Lysimon, hernach Clarisse.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ach, die zwey Gelehrte; schaft mir die Gelehrten aus dem Hause, oder ich bin des
+              Todes.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Wer ist es denn?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Der Cleon, und da ein junger Windbeutel von der Reisecompagnie. O schaft mir die
+              Gelehrten weg! das müssen ja recht böse Leute seyn.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nein, nein, liebster Hr. Lysimon, das sind keine Gelehrte, die sich so pöbelmäßig, so
+              boshaft aufführen. Die wahren Gelehrten sind allezeit Menschenfreunde. Unter wahrhaft
+              großen Genies finden sie keinen, dessen moralischer Charakter nur im geringsten
+              zweydeutig wäre, der ein böses Herz hätte, oder nur eines einzigen niederträchtigen
+              Gedankens fähig wäre.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ja, aber sie hätten nur da seyn sollen, sie haben sich rechtschaffen gezankt.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Eben das zeigt, daß sie zum niedrigsten Pöbel gehören. Wenn sie wahrhaft
+              Wissenschaften besäßen, so würden sie Freunde seyn, und beyde ihre Bemühungen zum
+              allgemeinen Nutzen vereinen, ohne pöbelhaft und partheyisch, neidisch und eifersüchtig
+              seyn.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE</speaker>
+            <stage>kömmt.</stage>
+            <p>Es ist noch jemand von der Reisecompagnie da; er sieht aus wie ein alter Offizier;
+              ich glaube, er wird ihnen auch noch aufwarten wollen.</p>
+            <pb n="46"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wenn er kömmt, so muß ich es ihm schon erlauben, nur keinen Gelehrten mehr. Nicht
+              wahr, mein lieber Leander, die Musik vorhin hatten sie –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Wie glücklich wäre ich, wenn ich etwas thun könnte, das ihnen angenehm –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Isabelle und Leander, sagt dem Cleon, daß er mir einen Gefallen thäte, wenn er mein
+              Haus auf ewig verliesse. Gott behüte einen vor dieser Art von Gelehrten. Hörst du,
+              Isabelle?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Mit tausend Freuden.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Soll ich bey ihnen bleiben?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ja, bleib nur.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Neunter Auftritt.</head>
+          <stage>Die Vorigen, Hannswurst als ein alter Offizier in einer sehr grotesken
+            Figur.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wo ist er, der alte Lysimon? laß dich embrassiren, Alter, daß dir die Seele ausgeht;
+              du hast ein Mädel, so schön wie mein bestes englisches Roß. Ich habe sie gesehn; gieb
+              mir sie zum Weib. He, alter Graukopf! einen Helden in deine Familie, und ein paar
+              Duzend junge Helden dazu. Laß sie herkommen. Sieh, wie meine Nase noch Festungen
+              stürmet; schau, ich will einmal auf den Boden tretten, puff, wie wenn die Erde
+              zusammenfällt. Geh mir aus dem Weg, Mädel, meine Augen sind Feuerballen, du gehst im
+              Rauch auf.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>O was ist das wieder für ein fürchterlicher Mann! wer sind sie denn, mein Herr?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Mein Name sollte nicht schon tausendmal in dein Trommelfell erschollen seyn? Der
+              Capitain Bombenblitz bin ich, und dein Schwiegersohn noch heute, wenn du willst.</p>
+            <pb n="47"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Mein Hr. Capitain, in der That –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nicht wahr, das ist dein Gusto für einen Schwiegersohn, so ein alter
+              eisenbrecherischer Held, der noch ganze Glieder niedersäbeln kann, der drey Kanonen
+              auf den Buckel nimmt. Kein Witzling, der nur ein süsses Zuckergesicht macht, der weder
+              saufen, noch raufen kann, der die Nase ins Buch steckt, und glaubt, da will er den
+              Krieg daraus lernen. Schau, Alter, ich habe zehn Schlachten mit gewinnen helfen, und
+              hol mich der Teufel, wenn ich in meinem Leben ein gedrucktes Blatt gelesen habe, wenn
+              ich meinen Namen schreiben kann; so eine Faust muß nicht durch die Dintenkleckerey
+              weichlich und schwach gemacht werden. Da, Alter, schmeck einmal an meinen Säbel, da
+              wirst du noch von tausend Janitscharenköpfen das Blut daran riechen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>O mein Herr, ich fürchte mich vor ihnen –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu ich will nicht mehr mit meiner Stimme so gewaltsam donnern; ich will dir aus
+              Mitleid nicht das Trommelfell sprengen, weil du mein Schwiegervater wirst. Denke, was
+              für Ehre, einen Helden, einen Helden – Da hast du noch einen vom alten Schrot und
+              Korne. Da muß kein Haar gekraust seyn; dicke Borsten, Stiefel und Lanzen zieren einen
+              alten Soldaten. Knoblauch und die Pfeife. Guter alter Wein. Bring mir allen Wein von
+              dem ganzen Erdboden her, ich saufe dir ihn in zween Tagen zusammen, oder ich will
+              nicht der Capitain Bombenblitz seyn.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, ich habe aber viel solche alte Eisenfresser gesehn, die sich darnach doch
+              gefürchtet –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Danke dem Jupiter, daß du ein schwaches Weibsbild bist – Ich mich fürchten? So ein
+              alter eiserner Capitain sollte sich fürchten? Laß die ganze Hölle herkommen, ich werfe
+              sie mit allen Teufeln in den Abgrund zurück, und wenn ihrer zehn Millionen wären.</p>
+            <pb n="48"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich bitte um Vergebung; ich liebe solche alte Helden eben nicht – (O Clarisse, schaf
+              mir den Menschen weg, ich bitte dich um alles in der Welt.)</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Du mußt mir deine Tochter geben, oder ich führe sie in der Luft fort, ich setze sie
+              auf meinen Säbel, pumps.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>O mein Herr – (Ach, er wird brutalisiren.)</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was? He, Alter, besinne dich nicht einen Augenblick.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>(Hr. Lysimon, solche alte Eisenfresser fürchten die Geister auf eine schreckliche
+              Art; ich will gleich sehn, ob er sich nicht fürchten soll.)</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Mache nur, daß du mir ihn vom Halse bringst.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, Alter, her mit dem Mädel. (Ich muß doch sehn, wie weit seine Furcht geht;
+              vielleicht könnte Leander dadurch seine Absicht erreichen, wenn er ihn fürchten macht
+              –)</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich glaube, der Himmel sey mir gnädig, es hat etwas geklopft.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was klopft? der Teufel? laß ihn hereinkommen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ach mein lieber Hr. Hauptmann, es geht seit acht Tagen in unserm Hause so jämmerlich
+              um, es wirft, es schlägt. Ach, da klopfts wieder, itzt beym Fenster; o, ich bin des
+              Todes.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was, was, was? (Das verfluchte Mädel erwischt mich selbst bey meiner Furcht.)</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ach, da kömmts schon. Ach Hr. Hauptmann, helfen sie doch –</p>
+            <pb n="49"/>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST</speaker>
+            <stage>drückt die Augen zu.</stage>
+            <p>Wo denn, wo denn?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE</speaker>
+            <stage>läuft auf ihn zu.</stage>
+            <p>Ach, da ist es.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Au weh, au weh! o gnädiger Teufel –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE</speaker>
+            <stage>packt ihn an, und verändert ihre Stimme.</stage>
+            <p>Ha, du alter Eisenfresser, finde ich dich einmal? Zur Höllen mit dir, wohin du zwar
+              keine Menschen, aber Katzen und Hunde gnug geschickt hast.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ach lieber gnädiger Teufel, ihre Herrlichkeit, ihre Excellenz!</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Du mußt sterben.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ach, ich küsse dir deinen Pferdfuß, deine Hörner, ach –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Keine Rettung.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ach, Gnade, Gnade!</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Willst du mich noch einmal so eitel nennen?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nein, in meinem Leben nicht mehr.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Willst du gestehn, daß du ein feiger Kerl bist?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja doch.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ein Bärenhäuter, ein Poltron, ein Großsprecher.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Alles, was ihr Excellenz schaffen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, so steh auf. Ha, ha, ha!</p>
+            <pb n="50"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, Hr. Capitain, ihr Säbel?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ey sie feiger Mensch, es ist ja niemand da gewesen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was, niemand?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Freylich, ha, ha, ha; ich habe den Teufel gemacht.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Serviteur, Hr. Capitain.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was? niemand da gewesen? was? du nur? o, ich haue alle Teu –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Was? was?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Alle Janitscharen, habe ich sagen wollen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, itzt marschier er.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Also keinen Helden, Alter?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Gehn sie, gehn sie.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>O wie habe ich mich von der verteufelten Furcht wieder erwischen lassen; und habe ich
+              ihn fürchten machen wollen. Adieu! der alte Capitain Bombenblitz zündet dir dein Haus
+              an, wenn du nicht –</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Der Teufel kömmt, der Teufel kömmt.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Wo? wo? <stage>Läuft furchtsam ab.</stage></p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zehnter Auftritt.</head>
+          <stage>Lysimon und Clarisse.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das sind ja recht seltsame Leute; haben denn die just in dieser Gegend umgeworfen
+              werden müßen? Die Musik von <pb n="51"/> Leandern hat mich vorhin recht ergötzt. Geh,
+              sage ihm, er soll doch herkommen, und soll mich nicht mehr allein lassen, der
+              Clitander auch, aber der Cleon soll mir nicht mehr vor die Augen kommen.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Eilfter Auftritt.</head>
+          <stage>Lysimon, Leander, Clitander, Isabelle.</stage>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Mein lieber Leander, ein wenig Musik noch.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>So lieben sie die Musik so sehr, liebster Hr. Lysimon? ich bin musikalisch.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ja, ich liebe sie schon bisweilen, aber auch nicht allezeit. Wenn sie mir itzt eine
+              Arie, oder sonst etwas auf alle die närrischen Grillen, die ich von den Fremden
+              gehöret habe, wollen machen lassen, so wird es mir angenehm seyn. Oder sind die Musici
+              vielleicht schon fort?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Nein, liebster Hr. Lysimon, sie sind hier im Garten; den Augenblick. <stage>Winkt.
+                Man spielt.</stage></p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist wirklich recht schön.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zwölfter Auftritt.</head>
+          <stage>Die Vorigen, und Clarisse.</stage>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Nu, Hr. Lysimon, weil sie doch die ganze umgeworfene Gesellschaft gesprochen haben,
+              so hören sie nun doch auch den letzten an, der recht sehnlich verlanget mit ihnen zu
+              sprechen, aber so höflich dabey ist, wie ein junger Student, der das erstemal zu einem
+              Frauenzimmer kömmt.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ey, Narren, und kein Ende. Das sind doch lustige Charaktere.</p>
+            <pb n="52"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, weil ich sie alle gesprochen habe, so will ich den auch noch anhören.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Er kömmt schon anmarschirt.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dreizehnter Auftritt.</head>
+          <stage>Die Vorigen, und Hannswurst ganz schlecht gekleidet, und sehr demüthig.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Darf ich mir die Kühnheit nehmen, mein hochzuehrender Hr. Lysimon, meine
+              hochzuehrende Anwesende respective; meinen unterthänigen Respect, so zu sagen, zu
+              bezeugen?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Es ist mir eine Ehre. Sagen sie mir, da sie so höflich sind, wie kommen sie denn zu
+              der andern Gesellschaft?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Erlauben sie mir, so zu sagen, daß ich ihnen respective sage, daß ich zwar anfangs
+              respective auf einen Sperreinnehmer, so zu sagen, los studiret habe, und auch, so zu
+              sagen, ohne Ruhm zu melden, es schon weit in diesem Studio gebracht hatte; nachgehends
+              aber ist mir respective etwas anders eingefallen, und ich habe mich hernach nur
+              respective auf solche Wissenschaften gelegt, welche respective eigentlich, so zu
+              sagen, zur Regierung eines Landes erfodert werden.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wie so denn?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>So, wie sie mich ansehen, ich bin noch ein Jüngling respective, so habe ich schon
+              475. Projecte gemacht, die, wenn sie nur ausgeführt würden, so zu sagen, in kurzem ein
+              Land so weit bringen würden, daß die Universalmonarchie respective nachdem gewiß
+              existiren könnte.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>475. Projecte? Sagen sie mir wenigstens nur ein einziges.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ganz wohl respective. Sie sind ein Kaufmann, so zu sagen, <pb n="53"/> und Kaufleute
+              sind respective in einem Staate nothwendig, aber nicht viele, sonst leidet der Bürger,
+              so zu sagen, darunter. Da müßte man nun einem von den größten Kaufleuten das
+              Monopolium von einer Hauptwaare, zum Exempel, respective vom Tuch, einem andern von
+              Seidenwaaren respective, und so immer fort – und dieses Monopolium müßte er vom
+              Regenten erkaufen respective, da käme auf einmal ein großes Geld in die Casse. Sie,
+              zum Exempel, Hr. Lysimon, könnten das Hering- und Stockfisch-Monopolium, so zu sagen,
+              nehmen; sie schickten einen Abgeordneten nach Holland, und da könnten sie in einen
+              respective Tractat mit ihm treten, daß er sie ihnen um den und den Preiß nachdem
+              lieferte. Sie wären also der Ober-Hering- und Stockfisch-Monopolist respective.</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Das ist ja ein rechter wunderlicher Kerl. Aber sagen sie mir doch, warum machen sie
+              denn so eine unbeträchtiche Figur bey der ganzen Universalmonarchie, die sie in ihrem
+              Kopfe regieren?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich will ihnen dienen respective; die wahren Wissenschaften drängen sich nicht zu, so
+              zu sagen; und darnach habe ich immer Leute angetroffen respective, die es entweder
+              haben besser wissen wollen, als ich, oder die mich ausgelacht haben respective,
+              nachdem sind auch Leute von meiner Geschicklichkeit immer arm, so zu sagen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist brav. Der Mensch gefällt mir. Davon bin ich lang überzeugt gewesen, daß die
+              Universalmonarchie keine Chimäre ist; ich habe dem Dinge so lange Jahre schon
+              nachgesonnen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>He, Hr. v. Leander, haben wir nunmehro das Narrenfleckel? itzt frisch drauf los,
+              meine Rolle ist gespielt. <stage>Ab.</stage></p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Liebster Hr. Lysimon, hätte ich gewußt, daß sie so ein Liebhaber von politischen
+              Sachen wären; es ist mein Studium meine ganze Lebenszeit hindurch gewesen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wo ist denn unser Projectant? ist das wahr?</p>
+            <pb n="54"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja, und ich habe selbst schon drey Staatssysteme zu Hause liegen, die ich mit meiner
+              Hand ausgearbeitet habe.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Gehn sie, holen sie sie, das ist brav. Wo is denn der Mensch? nu, der hat doch
+              glücklich meine Neigung errathen. Ja, einen politischen Schwiegersohn habe ich mir
+              gewünschet; da haben sie die ganze Sache. Kennen sie denn aber auch die Stärke und
+              Schwäche aller europäischen Höfe recht auf den Nagel?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ich studire sie alle Tage noch mehr.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist brav. Erkundigen sie sich vor allen Dingen, wie es um Persien steht; ich
+              höre, das Land hat itzo keinen Schach. Wenn nur der Kulikan –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja wirklich, um den ist es Schade.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was will denn der verhaßte Cleon wieder?</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierzehnter Auftritt.</head>
+          <stage>Cleon, und die Vorigen.</stage>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>In der That, die Höflichkeit ist groß; nu gut, weil sie denn nicht wissen, was
+              Lebensart ist, so will ich mich ihnen empfehlen, und ihnen sagen, daß sie mich nicht
+              verdienen, und daß es Isabelle ihr ganzes Leben hindurch bereuen wird. Die witzigen
+              Köpfe, wie ich, sind selten, mein Herr, und Leute, die alles verstehn, noch seltner;
+              ich hätte mir versprochen, daß sie mir mehr Hochachtung erzeigen würden, weil ich ein
+              witziger Kopf bin.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Es sollte freylich seyn, mein Herr; aber gehört ihre vorige Rauferey auch zum Witze?
+              Doch seyn sie ein Zeuge meiner Freude! Geh her, meine Tochter, gieb dem Leander deine
+              Hand; er hat bey seinen Projecten den Vortheil, daß er ein Edelmann ist, er kann es in
+              Politicis hoch bringen.</p>
+            <pb n="55"/>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Ich gehorche ihnen mit Freuden, Papa.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>O meine Isabelle, welches Glück!</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ich gratulire ihnen, mein lieber Leander; sie sehn nunmehro, daß ich mein Wort
+              gehalten habe.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Lassen sie sich umarmen, mein theurester Freund.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Was? ein Politicus? Ich lache alle Staatsministers aus.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wer sich schmeichelt alles zu wissen, weiß just am wenigsten. Nu, meine Kinder, seyd
+              glücklich, ich umarme euch von Grund meiner Seele.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Funfzehnter Auftritt.</head>
+          <stage>Hannswurst, und die Vorigen.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Das ist ja brav. Nu, mein liebster Herr, itzt sind sie glücklich; ich freue mich, und
+              gratulire ihnen von Herzen dazu.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was Henker, was ist denn das für eine Figur? o warum kann ich doch nicht recht gut
+              sehn. <stage>Er geht auf ihn los, ihre Lazi.</stage> J, was ist das für eine
+              Tracht?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Sie sehn ja, daß der Kerl ein Narr ist.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was redt denn da für ein gescheider Mann?</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>J, wer Teufel, wer bist du denn?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ein Diener, ihnen aufzuwarten.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Von wem bist du denn ein Diener?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Von der ganzen Stadt, und diesem Herrn.</p>
+            <pb n="56"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Von Hrn. Leandern?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja, liebster Vater, er ist mein Diener, der allen meinen Freunden, und mir schon
+              unendlich viel Vergnügen gemacht hat.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Aber, was ist denn das für eine Livree?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Warum? Kennen sie diese Kleidung nicht? Er ist ein Salzburger, und er hat mich
+              ersucht, ich möchte sie ihm für gewöhnlich tragen lassen. Ich war mit ihm zufrieden.
+              Warum sollte ich ihm in einer solchen Kleinigkeit nicht gefällig seyn? Was thut das
+              Kleid dabey. Kömmt ihnen denn das so wunderbar vor? Gesetzt: sie haben einen Türken;
+              lassen sie ihn denn nicht in seinen Kleidern herumgehn, zumal, wenn es ihnen zum
+              Vergnügen gereicht? werden sie ihn nöthigen, andere zu nehmen; und –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Das ist was anders, ein Türk ist selten.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>O liebster Vater, dieser Mann ist noch seltner, er ist der einzige in seiner Art.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich kann mich noch nicht recht damit vergleichen. Geht her, mein Freund, laßt euch
+              doch einmal recht genau anschauen; was ist denn das für eine Farbe zu dem wunderlichen
+              Hute?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Sie ist grün; sie hat schon genug leiden müßen.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Grün? Aber ist es denn möglich, das man in einer solchen Tracht einen einzigen guten
+              Gedanken haben kann?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Liebster Vater, ich könnte ihnen von heute Beweise geben; allein das werde ich ihnen
+              aufklären. Glauben sie mir auf mein Wort.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Sehn sie es denn nicht ein, wie sie betrogen werden, Hr. Lysimon?</p>
+            <pb n="57"/>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ha! das ist ja der witzige Mann! Erlauben sie mir, wie viel Schläge hat ihnen ihr
+              Witz schon eingetragen?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ich glaube, ihr wollt spaßig seyn, in eurem altväterischen Bauernrock.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Haben sie den harten Winter auch empfunden?</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Warum?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich meyne nur so.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Was meynt ihr? Wißt ihr, mit wem ihr redet.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Mit einem Herrn in einem sehr harten und so das Gehirn austrocknendem Winter.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Brav; nehmen sie es mit auf den Weg. Wo ist aber denn nun der Respective?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Er ist schon abgereist.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ey was soll er abgereist seyn? Nu, mein lieber Leander, ihre Projecte –</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Papa, wollen sie meinem alten ehrlichen Bedienten erlauben, daß er Clarissen –</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich hätte auch Lust respective ein Politicus – ich kann Projecte nach der Mode
+              machen; – da mit Clarissen –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Nu, willst du einen Politicum, Clarisse? geh, nimm ihn, thu mirs zu gefallen.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ja, das ist aber hart, jemanden zu Gefallen einen Mann zu nehmen, und noch dazu einen
+              Politicum.</p>
+            <pb n="58"/>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Das sind die besten Männer, mein Kind.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Wie glücklich bin ich! Hannswurst, wie danke ich dir; du du bist ein treuer
+              Diener.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Warum denn so gar verbindlich?</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Wie ich ihnen sage; das wird sich schon aufklären, mein liebster Vater; und ich bitte
+              sie im Voraus wegen des Alten, des Gelehrten und des Offiziers um Vergebung.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Was? habt ihr mich etwa –</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Geben sie sich zufrieden, liebster Papa, wir wollen ihnen hernach alles –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Clitander, sagen sie mir doch –</p>
+          </sp>
+          <sp who="#merkur-clitander">
+            <speaker>CLITANDER.</speaker>
+            <p>Ich freue mich, daß Leander und Isabelle glücklich sind; ich eile nunmehr zu meinen
+              Rosenknöspgen. (Clarisse, gieb mir deine Hand.)</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Mein Leander.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ihre Hand, meine liebste Isabelle.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechzehnter Auftritt.</head>
+          <stage>Lysimon und Hannswurst.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Nu, Hr. Lysimon, so erlauben sie mir –</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Meinetwegen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Aber was? ich glaube, sie sind weg? was ist das, mein alter Freund?</p>
+            <pb n="59"/>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Wirklich, sie haben Recht. Es ist mir selbst unbegreiflich. Sie kennen doch den
+              Leander genau?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja doch, aber seinen Vater habe ich noch besser gekannt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Sie werden vielleicht gleich wieder da seyn. Sie waren ja so zufrieden.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ja, das waren sie.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>In der That, ich kann ihnen meine Verwunderung nicht bergen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich weiß wirklich nicht, wie ich dran bin.</p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebenzehnter Auftritt.</head>
+          <stage>Leander, Isabelle, Clitander, Clarisse, Cleon, und die Vorigen. Der Parnaß
+            erscheint wieder.</stage>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Was seh ich? Was ist das? welche plötzliche Veränderung!</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Der Parnaß!</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>HANNSWURST.</speaker>
+            <p>Ich bin erstaunt.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Welche Bezauberung!</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Lassen sie sich umarmen, meine Freunde! Erkennen sie in Isabellen Thalien, in
+              Leandern den Apollo, in Clitandern den Merkur, in Clarissen die Critik, und in Cleon
+              den Momus.</p>
+          </sp>
+          <sp who="#odoardo-lysimon">
+            <speaker>LYSIMON.</speaker>
+            <p>Ich bin vor Erstaunen außer mir.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Meine theuresten Freunde, ich umarme sie mit der zärtlichsten Empfindung. Wir haben
+              Augenzeugen von ihren Verdiensten seyn wollen. Ich bin glücklich.</p>
+            <pb n="60"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Ja, liebsten Freunde, sie sind vermögend, durch ihr Spiel den ermüdeten Geist zu
+              ernsthaften Pflichten zuzubereiten. O mein lieber Odoardo – wie viele Ursachen haben
+              nicht Isabelle und Leander sie zu lieben, meine theuresten Freunde;<note place="foot">Siehe Harlekin, oder Vertheidigung des Groteskcomischen.</note> ja sie sind fähig
+              den Schlummer der schläfrigsten Menschen zu vertheilen, ihre Säfte zu verdünnen, und
+              sie wenigstens alle Tage eine Minute dahin zu bringen, sich ihres Berufs in der Welt
+              erinnern zu können. – Diese Carrikatur, ihre Tracht ist ihnen angemessen, mein
+              Prehauser, mit der sie die Sitten der Menschen schildern; fahren sie fort, kleine
+              Narren in Riesengestalten, und fürstliche Thoren in chinesischer Miniatur auf die
+              Bühne zu bringen, um auch diejenigen zu vergnügen, deren Nerven zu den feinen
+              Empfindungen nicht gemacht sind. Ihre Karikaturmahlerey sey die höchste Vorstellung
+              des Lächerlichen. Die Stimme des Volks, oder der Natur entscheidet allein in komischen
+              Werken. Kehren sie sich nicht an diejenigen Kunstrichter, welche alles, was nicht nach
+              matten Regeln in einer ewigen Monotonie daher kriecht, und welches nicht in ihrem
+              schwerfälligen Tone ist, für niedrig, kriechend, unanständig, possenhaft, voller
+              Zotten, voller Anspielungen, ausgestopfter leerer Einfälle ausschreyen. Die Freude ist
+              ein Bedürfniß der Seele, und der Trieb dazu ist eben so gegründet, als der zur
+              Nahrung. Die weisesten Männer erwarten bey einer kleinen komischen Erzählung mit
+              Ungeduld den Schluß zum Lachen; so ist es jederzeit gewesen, und so wird es immer
+              seyn. Ein Weiser lacht, wie andere lachen, und antwortet dem spitzfindigen Tadler
+              nicht, welcher sich nach der Ursache seines Aachens erkundigt. Sie fodern nur eine
+              oder zwo Stunden aus dem Tage des Weisen, und lassen ihm also noch zwey und zwanzig zu
+              seinen übrigen Beschäftigungen. Und derjenige ist wahrlich weise, der nur eine, oder
+              ein paar Stunden nicht verliert, sondern sie zu seiner nöthigen Ermunterung anwendet.
+              Der Ausspruch strenger Sittenlehrer müße sie nie schrecken; ihre Arbeit besteht
+              darinn, das allgemeine Vergnügen der Menschen zu befördern.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>So kommen sie denn, meine Freunde, und nehmen sie ihre <pb n="61"/> Stellen auf dem
+              Parnaße ein, die Apollo ihnen nach Würden ertheilet hat.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Und du, Critik?</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Vergieb es mir, Leander, ich habe dich beleidigt; ich bin nunmehro bekehrt, und
+              entferne mich auf ewig von dem tadelsüchtigen und groben Momus.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Ihr Narren, ihr, ihr sucht meine Tochter auf; ich will euch ein Bad zurichten, daß
+              ihr ewig an mich denken sollt.</p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE.</speaker>
+            <p>Ich verachte deine Drohungen und dein boshaftes Herz. Lassen sie sich umarmen, meine
+              Freunde, ich habe sie gehasset, weil sich mein Herz einer Schwachheit zu dem Momus
+              überließ, die ich nunmehro verabscheue; ich komme von meinen Irrthümern wieder
+              zurück.</p>
+          </sp>
+          <sp who="#momus-cleon">
+            <speaker>CLEON.</speaker>
+            <p>Wartet, ihr sollt schon sehn; ich such meinen Schwiegersohn auf, ihr sollt –
+                <stage>Läuft ab.</stage></p>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Achtzehnter und letzter Auftritt.</head>
+          <stage>Die Vorigen.</stage>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Laßt ihn gehn. Meine liebe Critik, gieb dich zufrieden, und übe deine Pflichten
+              wieder so aus, wie du sie anfangs erfüllet hast. Kein blosser Kützel zu tadeln müsse
+              mehr in dir aufsteigen. Lehre deine Schüler, daß sie allezeit das Gute, das Schöne in
+              einem Werke aufsuchen, und mit Bescheidenheit das tadeln, was zu tadeln ist; keine
+              bittere Spötterey, kein falscher Schmuck, Bescheidenheit, Redlichkeit und wahrer Witz.
+                <stage>Sie umarmen sich.</stage></p>
+          </sp>
+          <sp who="#critik-clarisse">
+            <speaker>CLARISSE</speaker>
+            <stage>nimmt den Prehauser bey der Hand, und will ihn dem Parnasse zuführen.</stage>
+            <p>Kommen sie, mein Theurester.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Nein, Göttin, so kann ich unmöglich. <stage>Er legt seinen Hut auf die
+              Seite.</stage></p>
+            <pb n="62"/>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Was thun sie, mein Freund?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Mit dem grünen Hut?</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Warum?</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>O sie würden ja auf dem Parnaß nicht sicher seyn; die Kunstrichter und Momus würden
+              ihn, wie die Riesen den Himmel bestürmen.</p>
+          </sp>
+          <sp who="#thalia-isabelle">
+            <speaker>ISABELLE.</speaker>
+            <p>Nein, mein Freund. In diesem Hut, in dieser Kleidung haben sie rechtschaffenen Leuten
+              so viel Vergnügen schon gemacht; Ihre Karikaturmahlerey würde ihre Stärke in tausend
+              Gemählden verlieren, die scheinbare Dummheit, mit der sie das Lächerliche oft so
+              glücklich aufdecken, würde das Vergnügen nicht mehr erwecken; Lassen sie mich ihren
+              Hut aufsetzen, und verlachen sie ihre thörichten Feinde.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Ich gehorche.</p>
+          </sp>
+          <sp who="#apollo-leander">
+            <speaker>LEANDER.</speaker>
+            <p>Dieser Tag müße der feyerlichste der Tage seyn. Lasset uns ihn würdig begehn, und
+              kehret alsdenn zu den Sterblichen zurück, meine Freunde, um ihr Vergnügen zu
+              befördern, und Thaliens Reich zu erhalten. Ein Reich, das eine der größten Wohlthaten
+              der menschlichen Natur ist. Mein Prehauser, das Entzücken durchdringt meine ganze
+              Seele. Schon seit vier und vierzig Jahren vergnügen sie einen allerhöchsten Hof, einen
+              höchsten Adel, und ein erleuchtetes Publikum. Dieß müsse ihnen der kräftigste Trost
+              und Beruhigung seyn Geben sie mir ihre Hand, meine Freunde, und fahren sie fort, unser
+              Reich zu erweitern, und rechtschaffene Leute zu vergnügen.</p>
+          </sp>
+          <sp who="#prehauser-hannswurst">
+            <speaker>PREHAUSER.</speaker>
+            <p>Ja, das will ich auch thun, so lange mein grauer Kopf noch Gedanken sammeln kann, so
+              lange dieser alte Körper noch aufrecht steht, so lang werde ich alle meine Kräfte
+              anwenden, dem größten Hofe Europens, und der besten Nation meine komischen
+              Vorstellungen zu widmen.</p>
+            <pb n="63"/>
+          </sp>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

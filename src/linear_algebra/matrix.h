@@ -10,6 +10,7 @@
 #include <array>
 #include <cmath>
 #include <iomanip>
+#include <omp.h>
 
 #define statistics_block std::vector<std::array<float,2 >> 
 
@@ -20,18 +21,19 @@ public:
     bool transposed;
     
     Matrix(size_t r, size_t c, bool initialize = false);
+    Matrix();
 
     // Zugriff via m(row, col)
     float& operator()(size_t r, size_t c);
 
     const float& operator()(size_t r, size_t c) const;
 
-    const Matrix  operator   *(const Matrix& m );
-    const Matrix  operator   *(float k   );
+    const Matrix  operator  * (const Matrix& m );
+    const Matrix  operator  * (float k   );
     const Matrix& operator  *=(float k   );
-    const Matrix& operator +=(const Matrix& m  );
-    const Matrix& operator -=(const Matrix& m  );
-    const Matrix& operator ! ();
+    const Matrix& operator  +=(const Matrix& m  );
+    const Matrix& operator  -=(const Matrix& m  );
+    const Matrix& operator  ! ();
     const Matrix& transpose();
 
     void col_sums(Matrix& m);
@@ -67,6 +69,7 @@ public:
     std::vector<float> get_row(size_t row); 
 
     void set_row(size_t row, float value);
+    void reinit(size_t rows, size_t cols);
     void save(std::ostream& out);
     void load(std::istream& in);
     
@@ -75,38 +78,71 @@ public:
         if ( a.cols != b.rows       || 
             target.rows != a.rows || 
             target.cols != b.cols ) {
-            throw std::runtime_error("Dimension mismatch!");
+            throw std::runtime_error("Dimension mismatch in gemm");
         }
-
-        for(size_t i = 0; i < a.rows; i++ ) {
-            for(size_t k = 0; k < b.cols; k++ ) {
-                float val_c = 0;
-                for(size_t j = 0; j < a.cols; j++ ) {
-                    float val_a = a( i , j );
-                    float val_b = b(j , k );
-                    val_c += val_a * val_b;
-                }
-                target(i, k) = val_c;
-            }
-        }
+        gemm_kernel(a, b, target, false);
     }
 
     static void gemm_accum(const Matrix& a, const Matrix& b, Matrix& target ) {
         if ( a.cols != b.rows       || 
             target.rows != a.rows || 
             target.cols != b.cols ) {
-            throw std::runtime_error("Dimension mismatch!");
+            throw std::runtime_error("Dimension mismatch in gemm_accum");
         }
+        gemm_kernel(a, b, target, true);
+    }
 
-        for(size_t i = 0; i < a.rows; i++ ) {
-            for(size_t k = 0; k < b.cols; k++ ) {
-                float val_c = 0;
-                for(size_t j = 0; j < a.cols; j++ ) {
-                    float val_a = a( i , j );
-                    float val_b = b(j , k );
-                    val_c += val_a * val_b;
+    // Zeilen-/Spaltenschritt im Speicher, Transposition einmal aufgeloest
+    const float* base() const { return this -> data -> data() + this -> offset; }
+    float*       base()       { return this -> data -> data() + this -> offset; }
+    size_t row_step() const { return this -> transposed ? 1 : this -> stride; }
+    size_t col_step() const { return this -> transposed ? this -> stride : 1; }
+
+    static void gemm_kernel(const Matrix& a, const Matrix& b, Matrix& target, bool accum ) {
+        const float* A = a.base();
+        const float* B = b.base();
+        float*       T = target.base();
+        const size_t ar = a.row_step(), ac = a.col_step();
+        const size_t br = b.row_step(), bc = b.col_step();
+        const size_t tr = target.row_step(), tc = target.col_step();
+        const size_t M = a.rows, K = a.cols, N = b.cols;
+
+        if (bc == 1 && tc == 1) {
+            // Zeilen von b und target liegen zusammenhaengend: target(i,:) += a(i,j) * b(j,:)
+            #pragma omp parallel for
+            for(size_t i = 0; i < M; i++ ) {
+                float* __restrict__ t = T + i * tr;
+                if (!accum) for(size_t n = 0; n < N; n++ ) t[n] = 0.f;
+                for(size_t j = 0; j < K; j++ ) {
+                    const float aij = A[i * ar + j * ac];
+                    const float* __restrict__ brow = B + j * br;
+                    #pragma omp simd
+                    for(size_t n = 0; n < N; n++ ) t[n] += aij * brow[n];
                 }
-                target(i, k) += val_c;
+            }
+        } else if (br == 1 && ac == 1) {
+            // Spalten von b und Zeilen von a liegen zusammenhaengend: Skalarprodukte
+            #pragma omp parallel for
+            for(size_t i = 0; i < M; i++ ) {
+                const float* __restrict__ arow = A + i * ar;
+                for(size_t n = 0; n < N; n++ ) {
+                    const float* __restrict__ bcol = B + n * bc;
+                    float sum = 0.f;
+                    #pragma omp simd reduction(+:sum)
+                    for(size_t j = 0; j < K; j++ ) sum += arow[j] * bcol[j];
+                    float& t = T[i * tr + n * tc];
+                    t = accum ? t + sum : sum;
+                }
+            }
+        } else {
+            #pragma omp parallel for
+            for(size_t i = 0; i < M; i++ ) {
+                for(size_t n = 0; n < N; n++ ) {
+                    float sum = 0.f;
+                    for(size_t j = 0; j < K; j++ ) sum += A[i * ar + j * ac] * B[j * br + n * bc];
+                    float& t = T[i * tr + n * tc];
+                    t = accum ? t + sum : sum;
+                }
             }
         }
     }
@@ -114,9 +150,9 @@ public:
     static void ewmm(const Matrix& a, const Matrix& b, Matrix& target ) {
         if ( a.cols != b.cols || 
              a.rows  != b.rows  ) {
-            throw std::runtime_error("Dimension mismatch!");
+            throw std::runtime_error("Dimension mismatch in ewmm");
         }
-
+        #pragma omp parallel for
         for(size_t i = 0; i < a.rows; i++ ) {
             for(size_t j = 0; j < a.cols; j++ ) {
                 target(i, j) = a(i,j) * b(i,j);
@@ -126,16 +162,18 @@ public:
 
     static void gema(const Matrix& a, const Matrix& b, Matrix& target ) {
         if (a.cols != b.cols ) {
-            throw std::runtime_error("Dimension mismatch!");
+            throw std::runtime_error("Dimension mismatch in gema");
         }
         // schnelle variante für den standardfall
         if (b.rows == 1 ) {
+            #pragma omp parallel for
             for(size_t i = 0; i < a.rows; i++ ) {
                 for(size_t j = 0; j < b.cols; j++ ) {
                     target(i,j ) = a(i,j) + b(0,j);
                 }
             }
         } else if(a.rows == b.rows ){
+            #pragma omp parallel for
             for(size_t i = 0; i < a.rows; i++ ) {
                 for(size_t j = 0; j < b.cols; j++ ) {
                     target(i,j ) = a(i,j) + b(i,j);

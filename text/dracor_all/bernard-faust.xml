@@ -1,0 +1,4358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="../css/tei.css"?>
+<?xml-model href="https://dracor.org/schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ger000242" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Faust</title>
+        <title type="sub">Große romantische Oper in drei Akten</title>
+        <author>
+          <persName>
+            <forename>Josef</forename>
+            <forename>Carl</forename>
+            <surname>Bernard</surname>
+          </persName>
+          <idno type="wikidata">Q16003126</idno>
+          <idno type="pnd">116136812</idno>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher xml:id="dracor">DraCor</publisher>
+        <idno type="URL">https://dracor.org</idno>
+        <availability>
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="digitalSource">
+          <name>TextGrid Repository</name>
+          <idno type="URL">http://www.textgridrep.org/textgrid:kjgv.0</idno>
+          <availability>
+            <licence target="http://creativecommons.org/licenses/by/3.0/de/legalcode">CC-BY-3.0</licence>
+          </availability>
+          <bibl type="originalSource">
+            <author>J. C. Bernard</author>: <title>Faust. Große romantische Oper in 3 Akten</title>.
+              <pubPlace>Leipzig</pubPlace>: <publisher>Breitkopf &amp; Härtel</publisher>
+              [<date>1881</date>]. (S. <biblScope unit="page" from="1" to="62">1–62</biblScope>.)</bibl>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="faust" sex="MALE" ana="http://www.wikidata.org/entity/Q76918">
+            <persName>Faust</persName>
+          </person>
+          <person xml:id="mephistopheles" sex="MALE" ana="http://www.wikidata.org/entity/Q272805">
+            <persName>Mephistopheles</persName>
+            <persName type="variant">Mephisto</persName>
+          </person>
+          <person xml:id="wagner" sex="MALE">
+            <persName>Wagner</persName>
+          </person>
+          <person xml:id="kaylinger" sex="MALE">
+            <persName>Kaylinger</persName>
+          </person>
+          <person xml:id="moor" sex="MALE">
+            <persName>Moor</persName>
+          </person>
+          <person xml:id="roeschen" sex="FEMALE">
+            <persName>Röschen</persName>
+          </person>
+          <person xml:id="franz" sex="MALE">
+            <persName>Franz</persName>
+          </person>
+          <personGrp xml:id="chor" sex="UNKNOWN">
+            <name>Chor</name>
+            <name type="variant">Ganzer Chor</name>
+          </personGrp>
+          <person xml:id="kunigunde" sex="FEMALE">
+            <persName>Kunigunde</persName>
+          </person>
+          <person xml:id="gulf" sex="MALE">
+            <persName>Gulf</persName>
+          </person>
+          <person xml:id="hugo" sex="MALE">
+            <persName>Hugo</persName>
+          </person>
+          <person xml:id="knappe" sex="MALE">
+            <persName>Knappe</persName>
+          </person>
+          <person xml:id="kunigundens_dienerin" sex="FEMALE">
+            <persName>Kunigundens Dienerin</persName>
+          </person>
+          <personGrp xml:id="hugos_begleiter" sex="MALE">
+            <name>Begleiter von Hugo</name>
+            <name type="variant">Chor der Begleiter Hugo's</name>
+            <name type="variant">Hugo's Begleiter</name>
+          </personGrp>
+          <personGrp xml:id="chor_der_geister" sex="UNKNOWN">
+            <name>Chor der Geister</name>
+            <name type="variant">Geister</name>
+          </personGrp>
+          <person xml:id="eine_hexe" sex="FEMALE">
+            <persName>Eine Hexe</persName>
+          </person>
+          <person xml:id="sycorax" sex="FEMALE">
+            <persName>Sycorax</persName>
+          </person>
+          <personGrp xml:id="hexen" sex="FEMALE">
+            <name>Hexen</name>
+          </personGrp>
+          <personGrp xml:id="drei_hexen" sex="FEMALE">
+            <name>Drei Hexen</name>
+          </personGrp>
+          <personGrp xml:id="hochzeitsgaeste" sex="UNKNOWN">
+            <name>Hochzeitsgäste</name>
+          </personGrp>
+          <personGrp xml:id="chor_der_maenner" sex="MALE">
+            <name>Chor der Männer</name>
+          </personGrp>
+          <person xml:id="wohlhaldt" sex="MALE">
+            <persName>Wohlhaldt</persName>
+          </person>
+          <listRelation type="personal">
+            <relation name="spouses" mutual="#kunigunde #hugo"/>
+            <relation name="associated_with" active="#knappe" passive="#hugo"/>
+            <relation name="associated_with" active="#kunigundens_dienerin" passive="#kunigunde"/>
+            <relation name="friends" mutual="#faust #wohlhaldt"/>
+            <relation name="friends" mutual="#faust #wagner"/>
+            <relation name="friends" mutual="#faust #moor"/>
+            <relation name="friends" mutual="#faust #kaylinger"/>
+          </listRelation>
+        </listPerson>
+      </particDesc>
+      <textClass>
+        <keywords>
+          <term type="genreTitle">Libretto</term>
+        </keywords>
+        <classCode scheme="http://www.wikidata.org/entity/">Q131084</classCode>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change when="2017-01-06">(dlina) file conversion from source</change>
+        <change when="2017-08-04">(ff) structural cleanup</change>
+        <change when="2018-04-21">(ff) formalities; add gender info</change>
+        <change when="2019-05-05">(ff) trim markup of stage directions; personGrp</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listEvent>
+      <event type="premiere" when="1816-09-01">
+        <desc/>
+      </event>
+    </listEvent>
+    <listRelation>
+      <relation name="wikidata" active="https://dracor.org/entity/ger000242" passive="http://www.wikidata.org/entity/Q1126880"/>
+    </listRelation>
+  </standOff>
+  <text>
+    <pb n="1"/>
+    <front>
+      <titlePage>
+        <docTitle>
+          <titlePart type="main">Faust.</titlePart>
+          <titlePart type="sub">Große romantische Oper in 3 Akten</titlePart>
+        </docTitle>
+        <docAuthor>von J. C. Bernard.</docAuthor>
+        <note>Musik von Louis Spohr. Op. 60.</note>
+        <docImprint>
+          <pubPlace>Leipzig,</pubPlace>
+          <publisher>Druck und Verlag von Breitkopf &amp; Härtel.</publisher>
+        </docImprint>
+      </titlePage>
+      <pb n="2"/>
+      <castList>
+        <head>Personen</head>
+        <castItem><role>Faust.</role>
+          <roleDesc>(Bariton.)</roleDesc></castItem>
+        <castItem><role>Mephistopheles.</role>
+          <roleDesc>(Baß.)</roleDesc></castItem>
+        <castItem><role>Graf Hugo.</role>
+          <roleDesc>(Tenor.)</roleDesc></castItem>
+        <castItem><role>Kunigunde,</role>
+          <roleDesc>seine Verlobte. (Sopran.)</roleDesc></castItem>
+        <castItem><role>Gulf,</role>
+          <roleDesc>ein Ritter. (Bariton.)</roleDesc></castItem>
+        <castItem><role>Röschen,</role>
+          <roleDesc>eines Goldschmieds Tochter. (Sopran.)</roleDesc></castItem>
+        <castItem><role>Franz,</role>
+          <roleDesc>Goldschmied und Altgeselle. (Tenor.)</roleDesc></castItem>
+        <castGroup>
+          <castItem><role>Wohlhaldt.</role>
+            <roleDesc>(Tenor.)</roleDesc></castItem>
+          <castItem><role>Wagner.</role>
+            <roleDesc>(Tenor.)</roleDesc></castItem>
+          <castItem><role>Moor.</role>
+            <roleDesc>(Baß.)</roleDesc></castItem>
+          <castItem><role>Kaylinger.</role>
+            <roleDesc>(Baß.)</roleDesc></castItem>
+          <roleDesc>Faust's Gefährten.</roleDesc>
+        </castGroup>
+        <castItem><role>Sycorax,</role>
+          <roleDesc>Hexe. (Alt.)</roleDesc></castItem>
+        <castItem><role>Ein Knappe Hugo's.</role></castItem>
+        <castItem><role>Eine Dienerin Kunigunden's.</role></castItem>
+        <castItem><role>Hochzeitgäste. Hugo's Freunde und Gefolge. Gerichtsdiener. Knechte und
+            Reisige Gulf's. Volk. Hexen. Geister. Furien.</role></castItem>
+      </castList>
+      <pb n="3"/>
+      <pb n="4"/>
+      <pb n="5"/>
+      <pb n="6"/>
+      <pb n="7"/>
+      <div type="ouverture">
+        <head>Ouverture.</head>
+        <stage>Allegro vivace (C dur). Largo e grave (E dur). Tempo Imo (c moll)</stage>
+      </div>
+    </front>
+    <body>
+      <div type="act">
+        <head>Erster Akt.</head>
+        <stage>Platz zu Straßburg. Im Hintergrund ein erleuchtetes Haus, aus welchem Musik
+          ertönt.</stage>
+        <div type="scene">
+          <head>Erste Scene.</head>
+          <stage>Bediente mit Fackeln oder Laternen gehen über die Bühne nach dem erleuchteten
+            Hause, ihre Herrschaften abzuholen. Reichgekleidete Herren und Damen treten in Gruppen
+            aus demselben und verlieren sich in den Straßen. <emph>Faust</emph> kommt ebenfalls aus
+            dem Hause, in welchem <emph>Mephistopheles</emph> ihn zurückzuhalten sucht. Er reißt
+            sich jedoch los und tritt in den Vordergrund.</stage>
+          <stage>Nr. 1. Introduction.</stage>
+          <stage>Menuetto (C dur). (Musik hinter dem Theater.)</stage>
+          <stage>Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>In Sinnenlust so sinnlos leben:</l>
+              <l>Welch' elend Gaukelspiel!</l>
+              <l>Hinweg mit Schmaus und Tanz,</l>
+              <l>Mit diesen schalen Festen,</l>
+              <l>Geweiht der Völlerei, hinweg!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Du hast in reicher Ueppigkeit</l>
+              <l>Den Abend königlich verschwelget</l>
+              <l>Und schmähst nun diese Feste,</l>
+              <l>Die lüstern du heute noch gesucht.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Hinweg!</l>
+              <l>Mit ekler Sättigung beladen sie</l>
+              <l>Und lassen wüst und leer das Herz;</l>
+              <l>Ersticken jedes höhere Gefühl</l>
+              <l>Und löschen in der Seele aus</l>
+            </lg>
+            <stage>Seufzend nach oben blickend.</stage>
+            <lg>
+              <l>Das heißerglühende Verlangen.</l>
+              <l>War das mein Ziel?</l>
+            </lg>
+          </sp>
+          <pb n="8"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>mit verbissenem Grimm.</stage>
+            <lg>
+              <l>Der Erdenwurm, kaum aus dem Schlamm hervorgekrochen,</l>
+              <l>Will droben baden im Aetherglanz des Himmels</l>
+              <l>Und schmausen an der Götter Tafel.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>aufgeregt.</stage>
+            <lg>
+              <l>Was <emph>diesen Wurm</emph> so hoch erhebt,</l>
+              <l>Das, Verworfener, zu fassen ist dir versagt.</l>
+              <l>D'rum mußt du ihn hassen, beneiden, herabzieh'n und verderben!</l>
+              <l>Doch, Menschheit, sei getrost,</l>
+              <l>Ich will dich rächen an der Hölle!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>höhnisch.</stage>
+            <lg>
+              <l>Mich faßt Verwunderung! Was werd' ich hören?</l>
+              <l>O sag' es schnell, was Hohes du ersonnen!</l>
+            </lg>
+            <stage>Duett.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>(Ha! du wähntest, armer Thor,</l>
+              <l>Mich mit nied'rer Lust zu fangen?</l>
+              <l>Zu betäuben dies Verlangen</l>
+              <l>Durch der Sinne lauten Chor?</l>
+              <l>Armer <emph>Thor</emph>!)</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>(Bettlerstolzer, eitler <emph>Thor</emph>,</l>
+              <l>Mich mit Menschenlist zu fangen!</l>
+              <l>Wohl versteh' ich dein Verlangen,</l>
+              <l>Doch die Hölle kommt dir vor.)</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Mephistopheles.</stage>
+            <lg>
+              <l>Ja, es soll mir Wonne schaffen,</l>
+              <l>Euch zu schlagen mit <emph>den Waffen</emph>,</l>
+              <l>Die mir bietet eure Macht!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l><emph>Wohlan</emph>, sie ist in deinen Händen!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Zum Guten will ich sie verwenden!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Gebeut! und Alles ist vollbracht!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ergriffen.</stage>
+            <lg>
+              <l>Den Mangel will ich reich begaben,</l>
+              <l>Mit Lust der Menschheit Elend laben,</l>
+              <l>Sie lösen aus der Leiden Acht!</l>
+            </lg>
+          </sp>
+          <pb n="9"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Ich muß was dir gefällt vollzieh'n,</l>
+              <l>So lang' du Herr, ich Diener bin.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>begeistert.</stage>
+            <lg>
+              <l>Und eine Mahlzeit will ich halten,</l>
+              <l>Wie sie die Welt noch nie gesehn,</l>
+              <l>Die Lust soll da als <emph>Wirthin</emph> schalten,</l>
+              <l>Das Elend hin zu Gaste gehn.</l>
+              <l>Es soll ihm einmal <emph>wohl</emph> geschehn!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>schlau.</stage>
+            <lg>
+              <l>(Versuche dich in <emph>guten Thaten</emph>,</l>
+              <l>Wenn du dem <emph>Bösen</emph> unterthan,</l>
+              <l>Das Beste wird dir <emph>schlecht</emph> gerathen,</l>
+              <l>Das <emph>Böseste</emph> hängt oft daran.</l>
+              <l>Du strafst dich selbst durch deinen Wahn!)</l>
+            </lg>
+          </sp>
+          <stage>Nr. 2. Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Wohlan! Hinweg aus diesem Sinnentaumel!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Nun, und wohin zunächst?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>feurig.</stage>
+            <lg>
+              <l>Zu ihr, zu Röschen,</l>
+              <l>Die sich mit reiner, unschuldsvoller Liebe</l>
+              <l>Vertrauensvoll in meine Arme warf.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Du wirst willkommen sein. Seit ihre Mutter</l>
+              <l>Dem Tod erlag, lebt sie ja nur in dir!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>An meiner Brust soll sie den Schmerz vergessen.</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Das könnte wohl auch ohne dich geschehen:</l>
+              <l>Es warb der junge Goldschmied Franz um sie!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Ihr Herz ist mein!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>halb für sich.</stage>
+            <lg>
+              <l>O arme Kunigunde!</l>
+              <l>Du wirst indeß umsonst nach Hülfe seufzen!</l>
+              <l>Bleibst der Begierde deines frechen Räubers</l>
+              <l>Dahingegeben!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>entschieden.</stage>
+            <lg>
+              <l>Nein, das soll sie nicht!</l>
+              <l>Doch erst zu Röschen! Rache dann an Gulf!</l>
+              <l>Ich halte über ihn ein streng Gericht</l>
+              <l>Und führ' befreit die schöne Kunigunde</l>
+              <l>Zurück in ihres treuen Hugo Arm!</l>
+            </lg>
+          </sp>
+          <pb n="10"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Die That ist schön, doch schöner noch der Dank,</l>
+              <l>Den dir das holde Wesen spenden wird.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>immer erregter.</stage>
+            <lg>
+              <l>Wo Noth und Elend ist, da führ' mich hin,</l>
+              <l>Ich will es lindern, will die Frevler strafen.</l>
+              <l>Ja, dies sei meine Rache an der Hölle!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>spöttisch lächelnd.</stage>
+            <l>Da wirst du viel vergebene Arbeit finden.</l>
+            <stage>Ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweite Scene.</head>
+          <stage>Nr. 3. Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Der Hölle selbst will ich Segen entringen,</l>
+              <l>Und ihre Macht gehorche meinem Spruch!</l>
+              <l>Sie soll der Tugend die Belohnung bringen;</l>
+              <l>Nur mich allein, mich treffe einst ihr Fluch!</l>
+              <l>Will mir die Liebe süße Freuden geben:</l>
+              <l>So ist das Ziel erreicht vom Erdenleben!</l>
+            </lg>
+            <stage>Arie.</stage>
+            <lg>
+              <l>Liebe ist die zarte Blüthe,</l>
+              <l>Die mit süßem Zauberduft,</l>
+              <l>Aufgekeimt in dem Gemüthe,</l>
+              <l>Uns zu sanften Freuden ruft.</l>
+              <l>Liebe blüht in Röschen's Armen,</l>
+              <l>An der holden Brust;</l>
+              <l>Dort will ich zum Glück erwarmen</l>
+              <l>Und – zur Himmelslust.</l>
+            </lg>
+            <lg>
+              <l>Doch, woran denk' ich verwegen?</l>
+              <l>Mich flieht der himmlische Segen;</l>
+              <l>Schlangen vom Abgrund, sie zischen herauf,</l>
+              <l>Und die Macht der höllischen Nacht, –</l>
+              <l>Tückisch hemmt sie den freudigen Lauf!</l>
+              <l>Doch selbst der Hölle gräßliches Höhnen</l>
+              <pb n="11"/>
+              <l>Können die Bande der Liebe versöhnen.</l>
+            </lg>
+            <stage>In Wonne in sich versunken.</stage>
+            <lg>
+              <l>Liebe ist die zarte Blüthe,</l>
+              <l>Die, mit süßem Zauberduft,</l>
+              <l>Selbst vom Himmel seine Güte</l>
+              <l>Segnend auf uns niederruft!</l>
+            </lg>
+            <stage>Ab.</stage>
+            <stage><emph>Verwandlung.</emph> Saal in Faust's Wohnung mit einer Mittel- und zwei
+              Seitenthüren. Im Vordergrunde der Bühne ein Tisch mit herabgebrannten
+              Lichtern.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritte Scene.</head>
+          <stage><emph>Wohlhaldt</emph>, <emph>Wagner</emph>, <emph>Kaylinger</emph> und
+              <emph>Moor</emph> sitzen zechend am Tisch.</stage>
+          <stage>Nr. 4. Trinklied mit Chor.</stage>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Der Wein erfreut des Menschen Herz,</l>
+              <l>Der alte Spruch hat Recht!</l>
+              <l>Der Wein erweckt zu Lust und Scherz,</l>
+              <l>Macht gleich dem Herrn den Knecht!</l>
+              <l>D'rum lieben wir nach altem Brauch</l>
+              <l>Den gottgegeb'nen Nektar auch,</l>
+              <l>Den Wein, den Wein, den Wein!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #wagner #kaylinger #moor">
+            <speaker>Alle.</speaker>
+            <l>D'rum lieben wir nach altem Brauch u. s. w.</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Er ist des Menschen bester Freund,</l>
+              <l>Er öffnet Herz und Mund,</l>
+              <l>Und wenn es einer übel meint,</l>
+              <l>So macht er's treulich kund.</l>
+              <l>D'rum lieben wir nach altem Brauch</l>
+              <l>Den gottgegeb'nen Nektar auch,</l>
+              <l>Den Wein, den Wein, den Wein!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #wagner #kaylinger #moor">
+            <speaker>Alle.</speaker>
+            <l>D'rum lieben wir nach altem Brauch u. s. w.</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <l>Wo Faust nur bleibt? es ist bald Mitternacht!</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Schweig' doch! und laß uns singen! –</l>
+              <l>Doch wer ihm den Respekt versagt</l>
+              <l>Und ihn zu meistern denkt,</l>
+              <l>Der wird von ihm auch baß geplagt</l>
+              <l>Bis er das Fähnlein senkt.</l>
+              <pb n="12"/>
+              <l>D'rum lieben wir nach altem Brauch</l>
+              <l>Den gottgegeb'nen Nektar auch,</l>
+              <l>Den Wein, den Wein, den Wein!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #wagner #kaylinger #moor">
+            <speaker>Alle.</speaker>
+            <l>D'rum lieben wir nach altem Brauch u. s. w.</l>
+            <stage>Recitativ.</stage>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <l>Der Wein soll leben!</l>
+          </sp>
+          <sp who="#wagner #kaylinger #moor">
+            <speaker>Wagner, Kaylinger, Moor.</speaker>
+            <l>Ja, der Wein soll leben!</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Und Faust und unsre Nachbarin,</l>
+              <l>Des Goldschmieds schönes Röschen!</l>
+            </lg>
+          </sp>
+          <sp who="#wagner #kaylinger #moor">
+            <speaker>Wagner, Kaylinger, Moor.</speaker>
+            <l>Des Goldschmieds schönes Röschen!</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <l>Die hält ihn, glaub' ich, endlich fest.</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>aufstehend, unwillig.</stage>
+            <l>Deshalb so lange hier zu liegen!</l>
+          </sp>
+          <sp who="#moor">
+            <speaker>Moor</speaker>
+            <stage>aufstehend.</stage>
+            <lg>
+              <l>Wahr ist's! Wohl gar versäumen wir</l>
+              <l>Die Kaiserkrönung d'rum zu Aachen.</l>
+            </lg>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <lg>
+              <l>Wenn das nur wäre! Aber glaubt es mir:</l>
+              <l>Wir müssen noch zu Grunde gehen,</l>
+              <l>Wenn wir nicht bald von hinnen ziehen!</l>
+              <l>Faust treibt's ja ärger als ein König.</l>
+              <l>Die Armen aus der ganzen Stadt</l>
+              <l>Sind reich durch ihn; sich selbst und uns</l>
+              <l>Macht er zuletzt zu Bettlern noch.</l>
+            </lg>
+          </sp>
+          <sp who="#moor">
+            <speaker>Moor.</speaker>
+            <l>Nicht sorge!</l>
+            <stage>Geheimnißvoll.</stage>
+            <l>Er versteht ja Gold zu machen.</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <l>Und dann die Liebe zu dem weinerlichen Röschen.</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>aufstehend.</stage>
+            <l>Nichts gegen sie! Sie ist ein Engel!</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <lg>
+              <l>Doch darum Alles zu vergessen,</l>
+              <l>Was Großes, Schönes er gewollt!</l>
+              <l>Uns hier so müßig liegen lassen, –</l>
+              <l>Nein, das ertrag' ich länger nicht!</l>
+            </lg>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>aufstehend.</stage>
+            <lg>
+              <l>O schäme dich, des Freundes Thun</l>
+              <l>Zu lästern hinter seinem Rücken!</l>
+            </lg>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <lg>
+              <l>Wenn zur Veränd'rung doch 'mal wieder</l>
+              <l>Der Mensch mit grämlichem Gesichte,</l>
+              <pb n="13"/>
+              <l>Der hämische Mephisto käme;</l>
+              <l>Der brächte etwas Leben doch</l>
+              <l>In dieses ew'ge Einerlei!</l>
+            </lg>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <l>Nicht schmähe ihn, er ist Faust's Freund!</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <lg>
+              <l>Der Teufel mag er sein!</l>
+              <l>Der sieht nicht aus wie eines Menschen Freund.</l>
+              <l>Doch nun genug! Ich will's versuchen,</l>
+              <l>Im Schlaf den Aerger zu ersticken.</l>
+            </lg>
+            <stage>Durch die linke Seitenthür ab.</stage>
+          </sp>
+          <sp who="#moor">
+            <speaker>Moor</speaker>
+            <stage>gähnend.</stage>
+            <l><emph>Der</emph> Freund erwartet längst auch mich.</l>
+            <stage>Folgt ihm.</stage>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>sich dehnend.</stage>
+            <lg>
+              <l>Mit dir allein noch hier zu bleiben,</l>
+              <l>Behagt mir nicht, d'rum – gute Nacht!</l>
+            </lg>
+            <stage>Ab.</stage>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>sich setzend.</stage>
+            <lg>
+              <l>Mit ihm <emph>wohl</emph> leben wollen sie,</l>
+              <l>Doch thut ihm Keiner was zu Liebe!</l>
+            </lg>
+            <stage>Ggähnend.</stage>
+            <l>Ich werde wachend ihn erwarten!</l>
+            <stage>Stützt sich auf den Ellbogen.</stage>
+            <lg>
+              <l>Es freut ihn, wenn er spät heimkehrt,</l>
+              <l>Mich munter noch zu finden!</l>
+            </lg>
+            <stage>Schläft ein.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierte Scene.</head>
+          <stage><emph>Wagner</emph> schlafend, <emph>Faust</emph> und <emph>Röschen</emph>.</stage>
+          <stage>Nr. 5. Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>O weine nicht, du holdes Mädchen,</l>
+              <l>Blick' wieder heiter in das Leben,</l>
+              <l>Denn ihm gehörst du an!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>aufwärts blickend.</stage>
+            <lg>
+              <l>Der Mutter, die im Grabe schläft,</l>
+              <l>Ihr fließen meine Thränen; –</l>
+              <l>Mein Lebensglück verschwand mit ihr.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>O nimm Ersatz von meiner Liebe.</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Weckt Liebe auch die Todten auf?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Sie pflanzet Blumen auf die Gräber</l>
+              <l>Und giebt dem Leben neue Freuden.</l>
+              <l>O folge mir! Entfernt von hier</l>
+              <pb n="14"/>
+              <l>Wird uns, von treuer Liebe Hand,</l>
+              <l>Das höchste Lebensglück erblühen.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>sich an ihn schmiegend.</stage>
+            <lg>
+              <l>Ach, dürft' ich deinen Worten glauben!</l>
+              <l>Bei dir wird milder schon mein Schmerz.</l>
+              <l>Doch wenn du mich verlassen könntest –</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>schnell.</stage>
+            <lg>
+              <l>Der Tod allein wird mich dir rauben!</l>
+              <stage>Duett.</stage>
+              <l>Folg' dem Freunde mit Vertrauen,</l>
+              <l>Auf, erheit're deinen Sinn!</l>
+              <l>Fort von hier auf stille Auen</l>
+              <l>Lass' uns froh, Geliebte, ziehn!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Ja, ich folge mit Vertrauen,</l>
+              <l>Furcht und Zweifel schwinden hin,</l>
+              <l>Fort von hier auf stille Auen</l>
+              <l>Werd' ich gern, Geliebter, ziehn!</l>
+            </lg>
+          </sp>
+          <sp who="#faust #roeschen">
+            <speaker>Beide.</speaker>
+            <lg>
+              <l>Froh bewegt es mir die Brust,</l>
+              <l>Dort mit dir vereint zu leben,</l>
+              <l>Herz dem Herzen treu ergeben,</l>
+              <l>Reich an Liebe, reich an Lust.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Keines Zwanges Fessel bindet</l>
+              <l>Dort uns ferner Aug' und Mund.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Was die Seele frei empfindet,</l>
+              <l>Thut sie frei und offen kund.</l>
+            </lg>
+          </sp>
+          <sp who="#faust #roeschen">
+            <speaker>Beide.</speaker>
+            <lg>
+              <l>Froh bewegt es mir die Brust, etc.</l>
+            </lg>
+            <stage>Wollen durch die Mittelthür abgehen.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Fünfte Scene.</head>
+          <stage>Nr. 6. Recitativ.</stage>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>rasch zwischen beide tretend.</stage>
+            <l>Schnell rettet euch!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>erschrocken.</stage>
+            <l>O Gott, was ist gescheh'n?</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>zu Faust.</stage>
+            <lg>
+              <l>Es dringt bewaffnet Volk heran,</l>
+              <l>Dir Röschen zu entreißen.</l>
+            </lg>
+          </sp>
+          <pb n="15"/>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Wo berg' ich mich? Wer rettet mich?</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Den Sturm erregte Franzen's Eifersucht,</l>
+              <l>Er klagt dich an, den Tod von Röschen's Mutter herbeigeführt zu haben,</l>
+              <l>Um ungehindert dann die Tochter zu verführen!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>vorstürzend.</stage>
+            <l>O Gott, was muß ich hören?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu ihr.</stage>
+            <l>Beruhige dich, Geliebte!</l>
+            <stage>Zu Mephistopheles</stage>
+            <l>Rede leiser!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>thut, als hätte er es nicht gehört.</stage>
+            <lg>
+              <l>Er sagt: durch Zauber habest du</l>
+              <l>Gewonnen ihre Liebe,</l>
+              <l>Und wollest nun mit ihr entfliehn.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>außer sich.</stage>
+            <l>O diesen Hohn ertrag' ich nicht!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ruhig und fest.</stage>
+            <l>Vertraue mir, ich schütze dich!</l>
+            <stage>Führt Röschen zum rechten Nebenzimmer.</stage>
+            <lg>
+              <l>Verweile hier, ich sorg' indeß</l>
+              <l>Für deine Sicherheit.</l>
+            </lg>
+            <stage>Röschen ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechste Scene.</head>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>herrisch zu Mephistopheles.</stage>
+            <l>Nun, Sklave, schaffe Hülfe!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>kalt.</stage>
+            <l>Sag' mir vorher, was hast du vor?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>entschlossen.</stage>
+            <l>Sie wird mein Weib! Kannst du noch fragen?</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Du hast gelobt in unserm Bunde,</l>
+              <l>Mit deinem Blute unterschrieben:</l>
+              <l>Der Ehe Banden zu entsagen.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>fest.</stage>
+            <l>Zerrissen sei der schnöde Bund!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>lächelnd.</stage>
+            <l>Du willst es? <emph>Wohl</emph>, ich geb' dich frei!</l>
+            <stage>Höhnisch.</stage>
+            <lg>
+              <l>Doch deine Macht hat aufgehört.</l>
+              <l>Schon hör' ich deine Richter nahen;</l>
+              <l>Sie werden dich als Zauberer</l>
+              <pb n="16"/>
+              <l>Zum Feuertod verdammen;</l>
+            </lg>
+            <stage>Kalt.</stage>
+            <l>Und Röschen stirbt mit dir.</l>
+            <stage>Geht zur Mittelthür.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>mit verzweifeltem Entschluß.</stage>
+            <lg>
+              <l>Bleib! Kannst du Röschen ungesehn</l>
+              <l>In ihre Wohnung schaffen?</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Ja!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>So eile!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Doch zuvor beschwör' aufs Neue</l>
+              <l>Den Pakt, den früher wir geschlossen.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Ich schwör' es bei der Hölle ew'gen Qualen.</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>unterwürfig.</stage>
+            <lg>
+              <l>Der Herr gebeut, der Knecht vollzieht.</l>
+              <l>Ich rette Röschen, du hast die Macht,</l>
+              <l>Dir selbst zu helfen!</l>
+            </lg>
+            <stage>Rechts ab.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>mit innerer Seelenangst.</stage>
+            <lg>
+              <l>Du Einzige, nach der ich rein begehrt,</l>
+              <l>Dich soll ich lassen? – Fort!</l>
+              <l>Die Hölle trennt auf ewig uns!</l>
+            </lg>
+            <stage>Wagner weckend.</stage>
+            <lg>
+              <l>Wach auf, du Schläfer!</l>
+              <l>Und weck' die Andern schnell: Wir müssen fort!</l>
+            </lg>
+            <stage>Wagner eilig ins Nebenzimmer links.</stage>
+            <stage>Ensemble.</stage>
+            <lg>
+              <l>Nur der ist frei, der nichts zu lieben hat;</l>
+              <l>Ich hab' entsagt, nun rasch zur That!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebente Scene.</head>
+          <stage><emph>Faust</emph>, <emph>Wohlhaldt</emph>, <emph>Wagner</emph>, <emph>Moor</emph>,
+              <emph>Kaylinger</emph>.</stage>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>rasch eintretend.</stage>
+            <lg>
+              <l>Sieh' uns hier bereit und fertig,</l>
+              <l>Deines Winks zur Fahrt gewärtig.</l>
+            </lg>
+          </sp>
+        </div>
+        <pb n="17"/>
+        <div type="scene">
+          <head>Achte Scene.</head>
+          <stage>Vorige. <emph>Franz</emph> und Chor des Volkes und der Gerichtsdiener treten
+            stürmisch durch die Mitte auf.</stage>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>zu den Gerichtsdienern und dem Volke.</stage>
+            <lg>
+              <l>Muthig herein!</l>
+              <l>Wir müssen sie befrei'n.</l>
+              <l>Er soll uns nicht entflieh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Wir wollen sie befrei'n,</l>
+              <l>Er soll uns nicht entflieh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>ihnen entgegen.</stage>
+            <l>Was soll das sein?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Halt! Halt! Unsinnige, wohin?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>auf Faust deutend.</stage>
+            <lg>
+              <l>Seht, das ist der Zaub'rer hier,</l>
+              <l>Nehmet wohl in Acht die Thür,</l>
+              <l>Laßt ihn nicht entrinnen!</l>
+            </lg>
+            <stage>Einige stellen sich breit vor die Thüre, die Stöcke schwingend.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <l>Frei geht er nicht von hinnen!</l>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde.</speaker>
+            <l>Ist das Volk von Sinnen?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu dem Volke.</stage>
+            <l>Sprecht, was wollt ihr hier beginnen?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>vortretend.</stage>
+            <lg>
+              <l>Durch Zauberei und böses Wesen</l>
+              <l>Habt Ihr Röschen uns entführt;</l>
+            </lg>
+            <stage>Seine Axt schwingend.</stage>
+            <lg>
+              <l>Wir kommen mit geweihten Waffen,</l>
+              <l>Aus Eurer Macht sie zu erlösen</l>
+              <l>Und den Lohn Euch zu verschaffen,</l>
+              <l>Wie er solcher That gebührt.</l>
+              <l>Gebt sie 'raus!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>drohend.</stage>
+            <l>Gebt sie 'raus!</l>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>greifen an die Schwerter.</stage>
+            <l>Auf, wir jagen sie hinaus!</l>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>drängt vor.</stage>
+            <l>Gebt sie 'raus! Gebt sie 'raus!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>sich verächtlich abwendend.</stage>
+            <l>Suchet sie bei euch zu Haus.</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>fest.</stage>
+            <lg>
+              <l>Nein, verborgen ist sie hier,</l>
+              <l>Oeffnet jene Zimmerthür!</l>
+            </lg>
+            <stage>Links deutend.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>ebenso.</stage>
+            <l>Oeffnet jene Zimmerthür!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>öffnet.</stage>
+            <l>Ist sie hier?</l>
+          </sp>
+          <pb n="18"/>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>nähert sich behutsam und sieht hinein, die Andern machen es ihm nach.</stage>
+            <lg>
+              <l>Röschen! Röschen, komm hervor! –</l>
+              <l>Keinen Laut vernimmt mein Ohr.</l>
+              <l>Hier ist nichts; doch eh' wir geh'n,</l>
+              <l>Laßt das and're Zimmer seh'n?</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>wild.</stage>
+            <l>Laßt das and're Zimmer seh'n!</l>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>unter sich.</stage>
+            <l>Ruhig läßt er sie gewähren!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>öffnet die andere Thüre.</stage>
+            <l>Ist sie hier?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>ruft.</stage>
+            <l>Röschen!</l>
+            <stage>Franz und Chor wie vorher.</stage>
+            <lg>
+              <l>Röschen, gieb ein Zeichen,</l>
+              <l>Hülfe wollen wir dir reichen!</l>
+            </lg>
+            <stage>Geht mit Einigen hinein, kommt gleich zurück.</stage>
+            <lg>
+              <l>Nichts zu sehen, nichts zu hören!</l>
+              <l>Das ist Blendwerk, Zauberei!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>erbost.</stage>
+            <l>Das ist Blendwerk, Zauberei!</l>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>drohend.</stage>
+            <l>Suchen wollen wir euch lehren!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>dreist, nach der Thüre weisend.</stage>
+            <l>Habt ihr sonst noch ein Begehren?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>keck.</stage>
+            <l>Alsogleich sollt Ihr es hören!</l>
+            <stage>Zu den Häschern.</stage>
+            <lg>
+              <l>Auf, ihr Herren! Frisch herbei!</l>
+              <l>Greift den Zaub'rer, führt ihn fort!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>empört.</stage>
+            <l>Welch' verweg'nes Wort!</l>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>eindringend.</stage>
+            <l>Fort von hinnen! Fort!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ruhig.</stage>
+            <lg>
+              <l>Freunde, noch ein Wort!</l>
+              <l>Eh' wir geh'n von hier –</l>
+            </lg>
+            <stage>Zu seinen Gefährten, sich mit ihnen an eine Seite stellend.</stage>
+            <lg>
+              <l>Her zu mir!</l>
+              <l>Lichter, verlöscht!</l>
+              <l>Mantel, breite dich aus!</l>
+              <l>Haltet euch fest!</l>
+              <l>Oben fahren wir 'naus!</l>
+            </lg>
+            <stage>Die Lichter verlöschen. Der Mantel Faust's breitet sich aus und man sieht Faust
+              und seine Freunde im Dunkel unter dem Mantel durch die Luft entschwinden.</stage>
+          </sp>
+          <pb n="19"/>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>O Schrecken! O Graus!</l>
+              <l>Oben durch's Haus</l>
+              <l>Fahren sie 'naus! <stage>(Alle ab,)</stage></l>
+            </lg>
+            <stage><emph>Verwandlung.</emph> Kurzes Gemach in Gulf's Schlosse, mit einer Seiten- und
+              einer Mittelthüre, Fenster vorn.)</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Neunte Scene.</head>
+          <stage>Nr. 7. Scene.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>aus der Seitenthüre, tritt aus Fenster.</stage>
+            <lg>
+              <l>Die stille Nacht entweicht, mit ihr der Träume Gaukelbilder.</l>
+              <l>Im Wechsel immerdar, gleich Finsterniß und Licht,</l>
+              <l>Mit Qualen bald und bald mit Lust</l>
+              <l>Umlagern sie allnächtlich mir</l>
+              <l>Die angstbewegte Seele.</l>
+            </lg>
+            <stage>Vortretend.</stage>
+            <lg>
+              <l>Ha, welch ein Traum hat diese Nacht vom Schlummer mich aufgeschreckt!</l>
+              <l>Den Geliebten sah' ich, meinen theuren Hugo!</l>
+              <l>Er stand vor mir, ausgebreitet die Arme,</l>
+              <l>Liebend mich zu fassen;</l>
+            </lg>
+            <stage>Mit leisem Beben.</stage>
+            <lg>
+              <l>doch ach! sein Antlitz war blaß und kalt,</l>
+              <l>Im starren Auge erloschen der Liebe Sehnsucht!</l>
+              <l>Und, wehe mir! aus seinem treuen Herzen</l>
+              <l>Quoll ein blutig dunkler Strom!</l>
+              <l>Doch nein! Es war nur eines Traumes leer' Gebild,</l>
+              <l>Der heißen Phantasie trugvolles Spiel,</l>
+              <l>Das mich aufgeschreckt im unruhvollen Schlafe!</l>
+            </lg>
+            <stage>Froh.</stage>
+            <lg>
+              <l>Noch lebt er ja, mein Hugo,</l>
+              <l>Mich zu rächen an dem Verworfenen,</l>
+              <l>Der hier mich hält gefangen,</l>
+              <pb n="20"/>
+              <l>Bald mit Drohen, und bald mit Schmeicheln</l>
+              <l>Mich zur Liebe will bewegen.</l>
+              <l>O, der Qual!</l>
+              <l>Aber größer nur und stärker wird mein Haß</l>
+              <l>Und nur fester meine Treue,</l>
+              <l>Die ich, Hugo, dir geschworen!</l>
+            </lg>
+            <stage>Arie.</stage>
+            <lg>
+              <l>Ja, ich fühl' es, treue Liebe</l>
+              <l>Giebt dem Herzen Muth und Kraft!</l>
+              <l>An ihr scheitert das Getriebe,</l>
+              <l>Welches List und Bosheit schafft;</l>
+              <l>Selbst Gewalt muß vor ihr weichen</l>
+              <l>Und der Tod in Schanden steh'n!</l>
+              <l>Keine Macht kann sie erreichen,</l>
+              <l>Sie entstammt aus Himmelshöh'n.</l>
+              <l>Ja, ich fühl' es, treue Liebe</l>
+              <l>Giebt dem Herzen Muth und Kraft.</l>
+            </lg>
+            <lg>
+              <l>Wohlan! wohlan, Tyrann!</l>
+              <l>Versuche deine Waffen!</l>
+              <l>Eh' wird dein Grimm erschlaffen,</l>
+              <l>Eh' Treue wanken kann.</l>
+              <l>Ja dir, nur dir allein</l>
+              <l>Bin, Hugo, ich ergeben;</l>
+              <l>Dir einzig will ich leben,</l>
+              <l>Und dein im Tode sein.</l>
+            </lg>
+            <stage>Will gehen, Gulf ihr entgegen.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zehnte Scene.</head>
+          <stage><emph>Kunigunde</emph>. <emph>Gulf</emph>.</stage>
+          <stage>Nr. 8. Recitativ.</stage>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <lg>
+              <l>So heiter, schöne Gräfin?</l>
+              <l>So darf ich endlich Euch</l>
+              <l>Mit meiner Werbung nahen?</l>
+            </lg>
+          </sp>
+          <pb n="21"/>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>bittend.</stage>
+            <lg>
+              <l>O hört mein heißes Fleh'n,</l>
+              <l>Und gebt die Freiheit mir zurück!</l>
+            </lg>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <l>Es sei! Für Freiheit gebt mir Liebe.</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>mit Verachtung.</stage>
+            <l>Euch Liebe?</l>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf</speaker>
+            <stage>drohend.</stage>
+            <l>Kunigunde, nicht vergeßt – –</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>erregt einfallend.</stage>
+            <lg>
+              <l>Daß frech Ihr mich geraubt, daß Ihr das Kloster,</l>
+              <l>Wo ich erzogen ward, in Brand gesteckt,</l>
+              <l>Und daß ich nicht die Erste bin,</l>
+              <l>Die grausam Ihr gequält! –</l>
+            </lg>
+            <stage>Verächtlich.</stage>
+            <l>Und Ihr verlanget Liebe?</l>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <lg>
+              <l>Nicht reizet meinen Zorn,</l>
+              <l>Es könnte Euch gereuen!</l>
+            </lg>
+            <stage>Fest.</stage>
+            <lg>
+              <l>Nur kurze Frist noch geb' ich Euch.</l>
+              <l>Und widerstrebt Ihr dann</l>
+              <l>Noch meinem Liebeswerben:</l>
+              <l>So brauche ich Gewalt.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Die fürcht' ich nicht, da ich zu sterben weiß.</l>
+              <l>Dich aber trifft mein Haß, so lang' ich athme!</l>
+            </lg>
+            <stage>Ab; Gulf sieht ihr verwundert nach.</stage>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <l>Mit Drohen zwing ich's nicht, ich muß auf And'res sinnen!</l>
+            <stage>Ab.</stage>
+            <stage><emph>Verwandlung.</emph> Ein kurzer Wald mit Scheideweg, im Vordergrunde ein
+              liegender Baumstamm.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Elfte Scene.</head>
+          <stage>Graf <emph>Hugo</emph> mit Gefolge.</stage>
+          <stage>Nr. 9. Recitativ.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Hier, meine Freunde, sind wir nah'</l>
+              <l>Der Burg des frechen Räubers;</l>
+              <l>Doch nur im Schutz der finstern Nacht</l>
+              <l>Kann uns der Sturm gelingen;</l>
+              <l>D'rum laßt uns hier verweilen.</l>
+              <pb n="22"/>
+              <l>Beflügle den Lauf, zögernde Sonne!</l>
+              <l>Senke dich nieder, schattende Nacht!</l>
+              <l>Umhülle der Liebe kühnes Beginnen!</l>
+              <l>Führe die Retter, führe die Rächer glücklich ans Ziel!</l>
+              <l>Und du, o Liebe, Hoffnung und Sehnsucht,</l>
+              <l>Freundschaft und Rache vollbringet die That!</l>
+            </lg>
+            <stage>Arie mit Chor.</stage>
+            <lg>
+              <l>Ja, hoffe, Kunigunde,</l>
+              <l>Bald ist die That vollbracht!</l>
+              <l>Bald schlägt die schöne Stunde,</l>
+              <l>Wo dir die Freiheit lacht!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Die Rettung naht, die Rache wacht!</l>
+              <l>Bald ist die schöne That vollbracht!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>bewegt.</stage>
+            <lg>
+              <l>O reichbeglückte Stunde,</l>
+              <l>Wo wir uns wiederseh'n,</l>
+              <l>Vereint, im süßen Bunde,</l>
+              <l>Den Pfad der Liebe geh'n.</l>
+            </lg>
+            <stage>Mit männlicher Entschlossenheit.</stage>
+            <lg>
+              <l>Die Rettung naht, die Rache wacht,</l>
+              <l>Die Liebe siegt, die Freiheit lacht!</l>
+              <l>Frohlocke, Kunigunde!</l>
+              <l>Bald schlägt die schöne Stunde,</l>
+              <l>Bald ist die That vollbracht!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Die Rettung naht, die Rache wacht!</l>
+              <l>Die Liebe siegt, die Freiheit lacht,</l>
+              <l>Bald ist die schöne That vollbracht!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zwölfte Scene.</head>
+          <stage>Vorige. Ein Knappe.</stage>
+          <stage>Nr. 10. Recitativ.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Was bringst du uns?</l>
+          </sp>
+          <pb n="23"/>
+          <sp who="#knappe">
+            <speaker>Knappe.</speaker>
+            <lg>
+              <l>Als eben ich im nahen Thal nach Wasser für die Rosse spähte,</l>
+              <l>Sah' ich zwei Männer, eifrig redend, hierher die große Straße ziehn;</l>
+              <l>Sie unbemerkt belauschend, hörte ich,</l>
+              <l>Daß sie von Euch und Kunigunden sprachen.</l>
+              <l>Das schien verdächtig mir, d'rum</l>
+              <l>Eilt' ich voraus, es Euch zu melden.</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Auf, lasset ihnen uns entgegen zieh'n,</l>
+              <l>Vielleicht sind's Freunde, die uns helfen wollen!</l>
+            </lg>
+            <stage>Alle ab; es wird dunkler.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dreizehnte Scene.</head>
+          <stage><emph>Franz</emph> und <emph>Röschen</emph> treten von links auf.</stage>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Recht gern begleit' ich Euch,</l>
+              <l>Doch sagt mir nur wohin?</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Ach, wüßt' ich es nur selbst!</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>zurücksehend.</stage>
+            <lg>
+              <l>O seht, wie weit entfernt</l>
+              <l>Wir schon von Straßburg sind;</l>
+              <l>Der Münsterthurm ist längst</l>
+              <l>Am Horizont entschwunden!</l>
+              <l>Kehrt heim, damit die Nacht</l>
+              <l>Uns nicht im Wald ereile.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Wir werden anderswo</l>
+              <l>Ein gastlich Obdach finden.</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Doch Ihr seid zu ermüdet,</l>
+              <l>Um weiter noch zu geh'n.</l>
+              <l>Und dann, bedenkt doch nur,</l>
+              <l>Wie man Euch lästern wird,</l>
+              <l>Daß Ihr dem Zaub'rer nachlauft. –</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>bittend.</stage>
+            <l>O nenne ihn nicht so!</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>lebhaft.</stage>
+            <lg>
+              <l>Sah' ich es doch mit eig'nen Augen,</l>
+              <l>Wie er auf seinem Mantel jüngst</l>
+              <l>Hoch oben durch die Decke fuhr!</l>
+            </lg>
+          </sp>
+          <pb n="24"/>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Ach, wenn wir ihn nur finden!</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>Kein Mensch weiß ja, wohin er ist.</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Zur Kaiserkrönung wollt' er zieh'n,</l>
+              <l>In Aachen finden wir ihn sicher!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>traurig.</stage>
+            <lg>
+              <l>Nun wohl! auch dahin folg' ich Euch!</l>
+              <l>Doch gönnt Euch etwas Ruhe erst.</l>
+            </lg>
+            <stage>Führt sie zum Baumstamm.</stage>
+            <stage>Terzett.</stage>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>leidenschaftlich.</stage>
+            <lg>
+              <l>Ich kann nicht ruh'n, ich kann nicht rasten,</l>
+              <l>Es treibt, es zieht zu <emph>ihm</emph> mich bin!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Mir bangt, mir graut, ich kann nicht rasten,</l>
+              <l>O kommt, laßt wieder heim uns ziehn!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Zu <emph>ihm</emph>! Auf, laß uns eilen!</l>
+              <l>Zu <emph>ihm</emph>! Ich darf nicht weilen!</l>
+              <l>Mich ruft, mich nennt sein holder Mund.</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Es krächzen Raben, rufen Eulen,</l>
+              <l>Ich höre Sturm im Walde heulen;</l>
+              <l>O kehret heim zur guten Stund'!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Bald bin ich, theurer Freund, bei dir!</l>
+            <stage>Sinkt erschöpft auf den Baumstamm.</stage>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>will sie erheben.</stage>
+            <lg>
+              <l>Ich bitt' Euch, folgt, o folget mir!</l>
+              <l>Ihr sinkt vor Mattigkeit darnieder;</l>
+              <l>O kommt, mein Arm, er trägt Euch gern.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>träumend, im halben Schlafe.</stage>
+            <lg>
+              <l>Ich sehe dich, ich hab' dich wieder!</l>
+              <l>Wie lächelst du mein Freudenstern!</l>
+            </lg>
+            <stage>Entschlummert.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierzehnte Scene.</head>
+          <stage>Vorige. <emph>Mephistopheles</emph> aus der Versenkung.</stage>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>rückwärts.</stage>
+            <lg>
+              <l>Schlaf auf ihre Augenlider!</l>
+              <l>Schweiget, Raben! Sturm, sei fern!</l>
+            </lg>
+          </sp>
+          <pb n="25"/>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <l>schläfrig.</l>
+            <lg>
+              <l>Sie schlummert ein! Sie schläft! O Glück!</l>
+              <l>Nun bringt sie leicht mein Arm zurück!</l>
+            </lg>
+            <stage>Will sie umfassen und sinkt schlummernd hin.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Geister, auf! An Stell' und Ort,</l>
+              <l>Tragt sie sanft in Lüften fort!</l>
+            </lg>
+            <stage>Eine Wolke steigt aus dem Boden, den Baumstamm und die Schlummernden
+              bedeckend.</stage>
+            <lg>
+              <l>Die Zeit erzieht und reift die Saat,</l>
+              <l>Es lohnt sich selber jede That!</l>
+            </lg>
+            <stage>Verschwindet.</stage>
+            <stage>Das Gewölk erhebt sich langsam nach der entgegengesetzten Seite der
+              Bühne.</stage>
+            <stage><emph>Verwandlung.</emph> Festes Schloß, mit einem möglichst weit vorspringenden
+              Thurme, an welchem ein Söller befindlich. Das Thor ist geschlossen. Vorn freier Platz,
+              seitwärts Felsen und Dickicht. – Abenddämmerung.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Fünfzehnte Scene.</head>
+          <stage><emph>Faust</emph>, <emph>Mephistopheles</emph>, <emph>Hugo</emph>, Ritter und
+            Gefolge treten behutsam auf.</stage>
+          <stage>Nr. 11. Recitativ.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Hier ist das Schloß, wir sind am Ziel!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Graf Hugo, zählt auf meinen Beistand,</l>
+              <l>Doch sagt, was Ihr zu thun gedenkt?</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Sobald die Nacht hereingebrochen,</l>
+              <l>Dort Alles fest im Schlafe liegt,</l>
+              <l>Ersteigen still die Mauern wir.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Ich überheb' Euch dieser Mühe.</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Was wollt Ihr thun?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Vertrauet mir!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>(O Himmel, was will er beginnen</l>
+              <l>Und welcher Macht gebietet er?)</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>geht zum Thore des Schlosses und ruft.</stage>
+            <l>Hollah, hollah! Ist Niemand da?</l>
+            <stage>Der Thorwächter erscheint auf der Mauer.</stage>
+            <lg>
+              <l>Sag' Deinem Herrn, dem Ritter Gulf:</l>
+              <l>Ein Fremder wünsche ihn zu sprechen!</l>
+            </lg>
+          </sp>
+          <pb n="26"/>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>ist Faust zum Thore gefolgt, der Thorwächter ab.</stage>
+            <lg>
+              <l>Laßt ab! Bei Gulf hilft Güte nicht;</l>
+              <l>Doch Kunigunde wär' verloren,</l>
+              <l>Wenn er mich hier erkennen sollte!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Noch eh' die Sonne sinkt,</l>
+              <l>Liegt sie in Eurem Arm!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechzehnte Scene.</head>
+          <stage>Vorige. <emph>Gulf</emph> erscheint auf dem Söller.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>(Was giebt ihm solche Zuversicht?)</l>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <l>Sagt, wer Ihr seid, und was Ihr wollt?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Hier, frecher Räuber, steht Graf Hugo</l>
+              <l>Und fordert seine Braut von dir.</l>
+              <l>Wagst du es, sie zurückzuhalten,</l>
+              <l>So bist in wenig Augenblicken</l>
+              <l>Du unter dieser Mauern Schutt begraben.</l>
+              <l>Bedenke dies, und sende Kunigunden.</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>(Sie ist verloren!)</l>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <lg>
+              <l>Eurer Drohung lach' ich!</l>
+              <l>Doch wagt die stolze Spröde auch noch jetzt</l>
+              <l>Zu widerstreben meinem Liebeswerben,</l>
+              <l>So stürz' ich von des Schlosses Zinnen sie</l>
+              <l>Hinab in dieses Felsengrundes Tiefen.</l>
+              <l>Dort mögt Ihr sie Euch holen!</l>
+            </lg>
+            <stage>Ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebzehnte Scene.</head>
+          <stage>Vorige, ohne Gulf.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Freunde, auf!</l>
+              <l>Ersteigt die Mauern, sprengt das Thor!</l>
+              <l>Es gilt ihr Leben und das meine!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Ihr Ritter, haltet ein! Graf Hugo,</l>
+              <l>Ich habe Euch mein Wort gegeben,</l>
+              <l>Nicht zweifelt, daß ich's halten kann!</l>
+            </lg>
+          </sp>
+        </div>
+        <pb n="27"/>
+        <div type="scene">
+          <head>Achtzehnte Scene.</head>
+          <stage>Vorige. <emph>Gulf</emph>, <emph>Kunigunde</emph>, von einer Dienerin gefolgt,
+            treten auf den Söller.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>die Arme nach Hugo breitend.</stage>
+            <l>Mein Hugo!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Kunigunde!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>(Welch ein Weib!)</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>(Bald wird der Gott dem Menschen weichen müssen.)</l>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf</speaker>
+            <stage>zu Kunigunden.</stage>
+            <lg>
+              <l>Zum letztenmal befrag' ich dich:</l>
+              <l>Verschmähst du meine Liebe noch?</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Dich hassend will ich untergeh'n!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Mephistopheles.</stage>
+            <lg>
+              <l>Bewahre mir das holde Weib!</l>
+              <l>Kein Leid darf ihr geschehen!</l>
+            </lg>
+            <stage>Finale</stage>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf.</speaker>
+            <lg>
+              <l>Nun wohlan, ich halte Wort!</l>
+              <l>In dem grausen Felsenschlunde</l>
+              <l>Büßest, Thörin, du zur Stunde!</l>
+              <l>Fort zur Rache! Fort!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Unmenschlicher, halt ein!</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Mein Hugo! Ewig bleib' ich dein!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Genug des Frevels!</l>
+              <l>Rache, brich herein!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigundens_dienerin">
+            <speaker>Kunigundens Dienerin.</speaker>
+            <lg>
+              <l>Habt Erbarmen,</l>
+              <l>Schont der Armen!</l>
+            </lg>
+            <stage>Gulf, Kunigunde und Dienerin ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Neunzehnte Scene.</head>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Er fahre hin zur Höllenpein!</l>
+          </sp>
+          <sp who="#hugos_begleiter">
+            <speaker>Chor der Begleiter Hugo's.</speaker>
+            <lg>
+              <l>Ihr Heil'gen, habt Erbarmen!</l>
+              <l>Stehet bei der Armen!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>(Ha! die Höll' soll ihn verderben!</l>
+              <l>Auf! zur Rache, er soll sterben!</l>
+              <l>Seines Frevels Uebermuth</l>
+              <l>Zücht'ge meiner Rache Wuth!</l>
+              <pb n="28"/>
+              <l>Seiner Lüste wilde Gluth</l>
+              <l>Straf' ich mit zehntausend Qualen!</l>
+              <l>Theuer soll er mir bezahlen</l>
+              <l>Das geliebte, theure Blut.)</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>(Auf! des Himmels schnellste Blitze,</l>
+              <l>Fahrt von eurem Wolkensitze,</l>
+              <l>Hemmt des Wüthrichs Uebermuth!</l>
+              <l>Lodert auf in wilder Wuth!</l>
+              <l>Fasset ihn mit heißer Gluth,</l>
+              <l>Daß er in der Flammenhitze</l>
+              <l>Qualenvoll den Geist verschwitze!</l>
+              <l>Uebet Rach' an seinem Blut!)</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>den Zauber beschwörend.</stage>
+            <lg>
+              <l>(Qualm aus Sümpfen, schwell' nach oben,</l>
+            </lg>
+            <lg>
+              <l>Sammle dich zur Wolke droben;</l>
+              <l>Grille, schaff' den Donner d'rein,</l>
+              <l>Irrlicht, blitz' mit deinem Schein</l>
+              <l>In des Wurmes Sitz hinein:</l>
+              <l>Daß er prasselnd steh' in Flammen!</l>
+              <l>Stürz' mit Krachen dann zusammen, –</l>
+              <l>Ihm zur heißen Todespein!)</l>
+            </lg>
+          </sp>
+          <stage>Blitz und Donner.</stage>
+          <sp who="#hugos_begleiter">
+            <speaker>Hugo's Begleiter.</speaker>
+            <l>Auf, zur Rache! auf!</l>
+            <stage>Stärkerer Donner.</stage>
+          </sp>
+          <sp who="#hugo #hugos_begleiter">
+            <speaker>Hugo und Begleiter.</speaker>
+            <lg>
+              <l>Ha, wie furchtbar! schrecklich toben</l>
+              <l>Grau umhüllte Wetter droben!</l>
+            </lg>
+            <stage>Noch stärkerer Donner.</stage>
+            <l>Donner kracht!</l>
+            <stage>Mehrere Blitzstrahlen fahren nacheinander in das Schloß, welches in Flammen
+              geräth.</stage>
+            <lg>
+              <l>Blitze eilen</l>
+              <l>Durch die Nacht,</l>
+              <l>Und der Erde Tiefen heulen!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>im Innern des Schlosses.</stage>
+            <l>Weh, wir sind verloren!</l>
+          </sp>
+          <sp who="#hugos_begleiter">
+            <speaker>Hugo's Begleiter.</speaker>
+            <lg>
+              <l>Will des Himmels Zorn</l>
+              <l>Selbst den Frevel rächen?</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>im Schlosse.</stage>
+            <lg>
+              <l>Ach! Alles geht zu Grunde!</l>
+              <l>O unheilvolle Stunde!</l>
+            </lg>
+            <pb n="29"/>
+            <stage>Das Thor springt auf, die Bewohner stürzen heraus.</stage>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Ja, der Himmel will mich rächen!</l>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zwanzigste Scene.</head>
+          <stage>Vorige. <emph>Kunigunde</emph>, <emph>Gulf</emph> und Bewohner des Schlosses.
+            Dienerinnen.</stage>
+          <stage><emph>Kunigunde</emph> eilt dem Grafen <emph>Hugo</emph> entgegen.
+              <emph>Gulf</emph> verfolgt sie mit gezogenem Schwert.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Ich bin befreit! Der Himmel will mich schützen;</l>
+              <l>Ich bin nun dein, o namenloses Glück!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Der Liebe bringt er dich zurück,</l>
+              <l>Du bist nun mein, o namenloses Glück!</l>
+            </lg>
+            <stage>Halten sich umarmt, ohne das, was um sie vorgeht, zu bemerken.</stage>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf</speaker>
+            <stage>dringt auf die Liebenden ein.</stage>
+            <lg>
+              <l>Entrinnen magst du seinen Blitzen,</l>
+              <l>Doch meinem Schwert entrinnst du nicht!</l>
+            </lg>
+            <stage>Will Kunigunden tödten, Faust fällt ihm in den Arm, das Schwert entsinkt seiner
+              Hand.</stage>
+            <l>Was ist das? Ha, verflucht!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Der Frevel hast du viel versucht,</l>
+              <l>Dort in der Gluth genieß die Frucht!</l>
+              <l>Mephisto, thue deine Pflicht!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>winkt.</stage>
+            <lg>
+              <l>Geister, auf, ans Licht!</l>
+              <l>In die Gluth den Bösewicht!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Einundzwanzigste Scene.</head>
+          <stage>Vorige, Chor der Geister [aus Versenkungen] treiben <emph>Gulf</emph>, ihn
+            umtanzend, in die Flammen.</stage>
+          <sp who="#chor_der_geister">
+            <speaker>Geister.</speaker>
+            <lg>
+              <l>Hinein, hinein!</l>
+              <l>In den flammenden Reih'n!</l>
+              <l>Es kühlet die sausende Gluth</l>
+              <l>Das üppige, lüsterne Blut!</l>
+            </lg>
+            <stage>Stürzen mit Gulf in die Flammen.</stage>
+          </sp>
+          <sp who="#gulf">
+            <speaker>Gulf</speaker>
+            <stage>sucht zu entrinnen.</stage>
+            <lg>
+              <l>Hinweg! Ha, fürchterlich!</l>
+              <l>Zurück! Ach, rettet mich!</l>
+              <pb n="30"/>
+              <l>Laßt ab! Zurück!</l>
+              <l>O grauenvoll Geschick!</l>
+              <l>Verflucht sei dieser Augenblick!</l>
+              <l>Ach, rettet, rettet mich!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Entsetzen! O Schreckensgeschichte!</l>
+              <l>Er stürzet sich selbst in die Gluth!</l>
+              <l>So strafen des Himmels Gerichte</l>
+              <l>Den Frevler am eigenen Blut!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Erfüllt ist mein Verlangen,</l>
+              <l>Kein Traum ist dieses Glück!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Ich halte dich umfangen,</l>
+              <l>O seliges Geschick!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>d. Liebenden anstarrend.</stage>
+            <lg>
+              <l>In den Himmel ihrer Augen,</l>
+              <l>Heißgeliebt in keuscher Brust,</l>
+              <l>Ueberselig untertauchen:</l>
+              <l>Kein Gedanke faßt die Lust!</l>
+              <l>Und mit leerem Wunsch ihn sehen,</l>
+              <l>Selig und verdammt zu sein,</l>
+              <l>(Mag die Welt in Trümmer gehen,</l>
+              <l>Dieser Himmel werde mein!)</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>höhnisch nach Faust blickend.</stage>
+            <lg>
+              <l>Angefacht ist sein Verlangen,</l>
+              <l>Mächtig bricht die Gluth hervor!</l>
+              <l>In der Sinne Netz gefangen</l>
+              <l>Liegt besiegt der stolze Thor!</l>
+              <l>An des Weibes Reiz zerschellet</l>
+              <l>Ist des Geistes kecker Plan,</l>
+              <l>Was des Frevlers Busen schwellet,</l>
+              <l>Ist der Hölle Angelzahn!</l>
+            </lg>
+            <stage>Im Abgehen winkt Mephisto mit der Hand, das Schloß stürzt mit Krachen zusammen.
+              Der Chor bildet eine Gruppe des Schreckens.</stage>
+          </sp>
+        </div>
+      </div>
+      <pb n="31"/>
+      <div type="act">
+        <head>Zweiter Akt.</head>
+        <stage>Die Bühne stellt die Spitze des Blocksberges dar, mit Felsen und kurzem
+          Tannengestrüppe. – Nacht. – Weite Gegend. – In der Mitte des hintern Vorhanges ein
+          transparentes Licht, in Gestalt eines Kometen mit verwischten Umrissen, das die Bühne matt
+          beleuchtet. Hexen in phantastischem Aufzuge.</stage>
+        <div type="scene">
+          <head>Erste Scene.</head>
+          <stage>Nr. 12. Introduction und Blocksbergsscene.</stage>
+          <stage>Hexen.</stage>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <stage>Die Hexen, zum Theil mit Besen und Ofengabeln in den Händen, tanzen in grotesker
+              Weise.</stage>
+            <lg>
+              <l>Brenne, Laterne!</l>
+              <l>Nahe und ferne</l>
+              <l>Dämmere auf!</l>
+              <l>Flimm're und leuchte</l>
+              <l>Ueber die feuchte</l>
+              <l>Haide hinauf!</l>
+              <l>Daß wir sausen,</l>
+              <l>Daß wir brausen:</l>
+              <l>Hussasa laut!</l>
+              <l>Bis es graut!</l>
+            </lg>
+            <stage>Der Tanz hört auf.</stage>
+          </sp>
+          <sp who="#eine_hexe">
+            <speaker>Eine Hexe.</speaker>
+            <lg>
+              <l>Wenn die Weide sproßt,</l>
+              <l>Wenn der Kukuk ruft</l>
+              <l>Und die Haide schoßt,</l>
+              <l>Zieh'n wir durch die Luft</l>
+              <l>Auf den alten Blocksberg aus!</l>
+              <l>Bei des Irrlicht's Glanz,</l>
+              <l>Um die zwölfte Stund',</l>
+              <l>Sind wir da zum Schmaus,</l>
+              <pb n="32"/>
+              <l>Sind wir da zum Tanz,</l>
+              <l>Von dem ganzen Erdenrund.</l>
+              <l>Und in Saus und Braus</l>
+              <l>Wird die Nacht durchwacht,</l>
+              <l>Geht die Lampe aus:</l>
+              <l>Ist das Fest vollbracht;</l>
+              <l>Wenn es graut, sind wir zu Haus.</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>den Tanz von neuem beginnend.</stage>
+            <l>Brenne, Laterne! u. s. w.</l>
+          </sp>
+          <sp who="#eine_hexe">
+            <speaker>Eine Hexe.</speaker>
+            <lg>
+              <l>Frisch zum Tanze,</l>
+              <l>Rings im Kranze,</l>
+              <l>Hussasa laut!</l>
+            </lg>
+            <stage>Sieht Faust und Mephistopheles kommen.</stage>
+            <lg>
+              <l>Zu dem Feste</l>
+              <l>Kommen Gäste</l>
+              <l>Selten geschaut!</l>
+              <l>Herr und Meister</l>
+              <l>Uns'rer Geister,</l>
+              <l>Mit dem Klugen,</l>
+              <l>Nimmer G'nugen,</l>
+              <l>Der ihm vertraut!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweite Scene.</head>
+          <stage>Vorige. <emph>Faust</emph> und <emph>Mephistopheles</emph>.</stage>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <stage>Die Hexen umtanzen die Kommenden.</stage>
+            <lg>
+              <l>Frisch zum Tanze,</l>
+              <l>Rings im Kranze,</l>
+              <l>Hussasa laut!</l>
+            </lg>
+            <stage>Die Hexen umringen sie.</stage>
+            <lg>
+              <l>Willkommen, willkommen zu Saus und Braus,</l>
+              <l>Willkommen, willkommen zum lust'gen Schmaus!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Sieh' uns nun an Ort und Stelle!</l>
+            <stage>Auf seinen Wink ziehen sich die Hexen zurück.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Suchst du <emph>hier</emph> die Wunderquelle,</l>
+              <l>Wo der <emph>Unsinn</emph> ist zu Haus,</l>
+              <l>Lacht dich <emph>Narr</emph> und <emph>Kluger</emph> ans!</l>
+            </lg>
+          </sp>
+          <pb n="33"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <l>Zweifle nicht an meinem Wort!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Wohl, so zeig' mir an den Ort!</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Eine Jungfrau, grau und kalt,</l>
+              <l>Dreimal dreißig Jahre alt,</l>
+              <l>Ohne Speis und Schlaf bewacht</l>
+              <l>Sie im tiefsten Erdenschacht!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Eine <emph>Quelle</emph>, wohlbedacht,</l>
+              <l>Die <emph>unwiderstehlich</emph> macht,</l>
+              <l>Hast du mir verheißen <emph>hier</emph>.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Kosten sollst du bald von ihr.</l>
+              <l>Wie dem Eisen beim Magnet,</l>
+              <l>Geht es dann bei Weibern dir,</l>
+              <l>Keine, keine widersteht!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Laß das Wunder denn gelingen,</l>
+              <l>Eine Schale flugs mir bringen,</l>
+              <l>Mich gelüstet sehr nach ihr.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Sycorax!</l>
+              <l>Hebe dich aus deiner Kluft!</l>
+            </lg>
+          </sp>
+          <sp who="#sycorax">
+            <speaker>Sycorax</speaker>
+            <stage>aus der Tiefe.</stage>
+            <l>Wer begehret mein? Wer ruft?</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Der Meister ruft!</l>
+              <l>Komm' an die Luft!</l>
+              <l>Sycorax!</l>
+              <l>Bring' in wohlgewasch'ner Schale</l>
+              <l>Einen Trunk zum lust'gen Mahle!</l>
+              <l>Sycorax!</l>
+            </lg>
+            <stage>Unterirdisches Geräusch, ein Fels hinten spaltet sich, man sieht in einer Höhle
+              die Hexenküche.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritte Scene.</head>
+          <stage>Vorige. <emph>Sycorax</emph> mit einem Becher oder einer Schale, steigt aus dem
+            Boden.</stage>
+          <sp who="#sycorax">
+            <speaker>Sycorax.</speaker>
+            <lg>
+              <l>Ich komm', ich komm', ich bring' den Trank</l>
+              <l>In Katzensilber, rein und blank!</l>
+            </lg>
+          </sp>
+          <sp who="#hexen">
+            <speaker>Hexen</speaker>
+            <stage>drängen sich hinzu und langen darnach).</stage>
+            <lg>
+              <l>Die Alte bringt den Wundertrank!</l>
+              <l>O gieb uns! Wir sind liebeskrank!</l>
+            </lg>
+          </sp>
+          <pb n="34"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Schweigt und weicht zurück von ihr!</l>
+              <l>Ich bin Herr im Hause hier!</l>
+            </lg>
+            <stage>Die Hexen ziehen sich zurück.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Wohlan! Ich bin's, der dein begehrt!</l>
+          </sp>
+          <sp who="#sycorax">
+            <speaker>Sycorax</speaker>
+            <stage>reicht ihm die Schale.</stage>
+            <lg>
+              <l>Trink! und nichts ist dir verwehrt.</l>
+              <l>Wo nicht Gold und Silber helfen,</l>
+              <l>Hilft der Wundertrank der Elfen!</l>
+              <l>Trink! trink! trink!</l>
+              <l>Rasch und flink!</l>
+            </lg>
+            <stage>Faust nimmt die Schale.</stage>
+          </sp>
+          <sp who="#hexen">
+            <speaker>Hexen</speaker>
+            <stage>wie vorher.</stage>
+            <lg>
+              <l>Wir sind so krank,</l>
+              <l>Gieb uns den Trank!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Ist es thöricht auch, zu sinnen,</l>
+              <l>Will ich's muthig doch beginnen;</l>
+              <l>Wer hat je, Natur,</l>
+              <l>Ganz ermessen deine Spur?</l>
+              <l>Welche Wege du magst geh'n,</l>
+              <l>Kann kein Sterblicher erspäh'n!</l>
+            </lg>
+            <stage>Er trinkt.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>(Trau' dem Wahne, der dich blendet,</l>
+              <l>Traust der Hölle, die dich pfändet;</l>
+              <l>Könnte je Natur</l>
+              <l>Wohl verlassen ihre Spur?</l>
+              <l>Wer's versucht mit frevlem Sinn,</l>
+              <l>Stürzt in sein Verderben hin!)</l>
+            </lg>
+          </sp>
+          <sp who="#sycorax">
+            <speaker>Sycorax.</speaker>
+            <lg>
+              <l>Willst du leicht den Schatz gewinnen,</l>
+              <l>Darfst nicht lange dich besinnen,</l>
+              <l>Siehest du im Traum</l>
+              <l>Ihn dort schimmern unter'm Baum,</l>
+              <l>Gleich im Traume hebe ihn,</l>
+              <l>Willst du's wachend, ist er hin!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Trink, trink, trink!</l>
+              <l>Rasch und flink!</l>
+              <l>Doch ein Tröpflein laß am Grund</l>
+              <l>Mir, mir, mir!</l>
+              <l>Macht zu Liebeslust gesund</l>
+            </lg>
+            <stage>Aufs Herz zeigend.</stage>
+            <l>Hier, hier, hier!</l>
+          </sp>
+          <pb n="35"/>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Ha! wie ist mir zu Sinnen!</l>
+              <l>Winterfrost und Sommergluth</l>
+              <l>Streiten im bewegten Blut!</l>
+            </lg>
+            <l>Mich durchraset Lust und Wuth!</l>
+            <stage>Wirft die Schale fort.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Sieh, das ist des Trankes Kraft!</l>
+              <l>Seine selt'ne Eigenschaft.</l>
+            </lg>
+          </sp>
+          <sp who="#sycorax">
+            <speaker>Sycorax.</speaker>
+            <l>O vermessenes Beginnen!</l>
+          </sp>
+          <sp who="#drei_hexen">
+            <speaker>Drei Hexen</speaker>
+            <stage>drängen sich liebkosend zu Faust.</stage>
+            <lg>
+              <l>Fühle mich zu dir getrieben,</l>
+              <l>Schöner Mann!</l>
+              <l>Sieh mich an!</l>
+              <l>Will dich herzen, will dich lieben!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Wilder Lust Verlangen</l>
+            </lg>
+            <lg>
+              <l>Regt mich auf, im tiefen Grunde</l>
+              <l>Heiß entflammt ist all mein Blut!</l>
+              <l>Nein, von dieser Fluth</l>
+              <l>Koste nimmer Bös noch Gut!</l>
+            </lg>
+            <lg>
+              <l>Ich allein</l>
+              <l>Will es sein!</l>
+              <l>Auf! zur Stunde,</l>
+              <l>Kunigunde,</l>
+              <l>Bist du mein!</l>
+            </lg>
+            <stage>Die Hexen abwehrend.</stage>
+            <lg>
+              <l>Fort, ihr Schlangen,</l>
+              <l>Fort von hinnen,</l>
+              <l>Nimmer schaut ihr diesen Ort!</l>
+              <l>Ja, das sei die letzte Nacht,</l>
+              <l>Die hier Hexen zugebracht!</l>
+            </lg>
+            <stage>Winkt, das Licht erlöscht und Nacht bedeckt die Gegend.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>In dem Busen brennt die Gluth,</l>
+              <l>Die Begierde kocht im Blut,</l>
+              <l>Und des Auges Sehnen sucht</l>
+              <l>Lüstern die verbot'ne Frucht;</l>
+              <l>Bald zu reicher Lust ersteht,</l>
+              <l>Was die Stunde hier gesä't.</l>
+            </lg>
+          </sp>
+          <pb n="36"/>
+          <sp who="#sycorax">
+            <speaker>Sycorax.</speaker>
+            <lg>
+              <l>Süßer Buhle, hab' dich lieb!</l>
+              <l>Komm' ans Herz, ein Küßchen gieb,</l>
+              <l>Führe mich ins Brautbett ein,</l>
+              <l>Will dein trautes Weibchen sein!</l>
+              <l>Komm' an meine treue Brust,</l>
+              <l>Sollst vergeh'n in Liebeslust!</l>
+            </lg>
+          </sp>
+          <sp who="#hexen">
+            <speaker>Hexen.</speaker>
+            <l>Weh' uns, Weh'!</l>
+            <stage>Die Hexen versinken.</stage>
+            <stage><emph>Verwandlung.</emph> Ein Platz in Aachen, im Hintergrunde der Dom.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierte Scene.</head>
+          <stage><emph>Franz</emph> und <emph>Röschen</emph>.</stage>
+          <stage>Nr. 13. Recitativ.</stage>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Da sind wir mitten nun in Aachen</l>
+              <l>Und wissen nicht, wie es geschah.</l>
+              <l>Doch freut's Euch nicht: Ihr sprecht kein Wort,</l>
+              <l>Und seht so melancholisch d'rein!</l>
+              <l>Erst trieb es Euch so sehr hierher;</l>
+              <l>Nun sind wir da, und Ihr seid doch nicht heiter!</l>
+              <l>Fühlt Ihr Euch krank?</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Nein, guter Franz.</l>
+              <l>Doch ängstigt eine düst're Ahnung mich.</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>O fürchtet nichts, so lang' ich bei Euch bin!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Du treue Seele, könnt' ich dir vergelten!</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>O, redet davon nicht,</l>
+              <l>Es macht das Herz uns Beiden schwer!</l>
+            </lg>
+            <stage>Die Orgel ertönt im Innern des Dom's.</stage>
+            <lg>
+              <l>Doch laßt uns geh'n,</l>
+              <l>Daß nicht die Kaiserkrönung wir versäumen!</l>
+              <l>Wo aber mag sie vor sich geh'n?</l>
+              <l>Ach hört! – Musik in jener Kirche!</l>
+              <l>Vielleicht ist's dort.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Geh'n wir hinein!</l>
+            <stage>Gehen in den Dom.</stage>
+          </sp>
+        </div>
+        <pb n="37"/>
+        <div type="scene">
+          <head>Fünfte Scene.</head>
+          <stage>Orgel und Chor im Dom.</stage>
+          <sp who="#chor">
+            <lg>
+              <l>Sende, Himmel, Segensfülle</l>
+              <l>Auf das theure Paar hernieder!</l>
+              <l>Seines Glückes Tag umhülle</l>
+              <l>Nie ein böses Schicksal wieder!</l>
+              <l>Möge dieses Bund's Gedeih'n</l>
+              <l>Lohn ihm seiner Treue sein!</l>
+            </lg>
+          </sp>
+          <stage>Während dieses Chorals gehen zu verschiedenen Malen Gruppen geputzter Leute in den
+            Dom.</stage>
+        </div>
+        <div type="scene">
+          <head>Sechste Scene.</head>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>eilig aus dem Dom.</stage>
+            <lg>
+              <l>Ich muß ins Freie! Ach! ein Brautpaar</l>
+              <l>Vor dem Altar! Die Glücklichen!</l>
+              <l>Sie sind für ewig nun verbunden!</l>
+              <l>Wie hat ihr Anblick doch von Neuem</l>
+              <l>Die Sehnsucht nach dem theuern Freund geweckt!</l>
+              <l>Wie wird dies arme kranke Herz</l>
+              <l>Die Trennung länger noch ertragen?</l>
+            </lg>
+            <stage>Cavatine.</stage>
+            <lg>
+              <l>Dürft' ich mich nennen sein eigen,</l>
+              <l>Laut es bekennen und zeigen,</l>
+              <l>Würde mein Herz gesund</l>
+              <l>Bis auf den Grund.</l>
+              <l>Alle die Leiden zerrönnen,</l>
+              <l>Wäre kein Scheiden, kein Trennen,</l>
+              <l>Wenn uns des Priester's Hand</l>
+              <l>Segnend verband!</l>
+            </lg>
+            <stage>Mit schmerzlicher Rückerinnerung.</stage>
+            <lg>
+              <l>Aber geschieden vom Lieben,</l>
+              <l>Ist mir kein Frieden geblieben</l>
+              <l>Sank mir des Lebens Pracht</l>
+              <l>Schwindend in Nacht!</l>
+            </lg>
+          </sp>
+        </div>
+        <pb n="38"/>
+        <div type="scene">
+          <head>Siebente Scene.</head>
+          <stage><emph>Röschen</emph>; <emph>Franz</emph>, aus dem Dom.</stage>
+          <stage>Nr. 14. Recitativ.</stage>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>gutmüthig, doch entschlossen.</stage>
+            <l>Lebt wohl! Ich kehre beim nach Straßburg.</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>theilnehmend.</stage>
+            <l>Was ist dir, Franz, auch du verlässest mich?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>nach dem Dom zeigend.</stage>
+            <lg>
+              <l>Ich muß es wohl, da dort sich Jemand findet,</l>
+              <l>Dem lieber Ihr nun folgen werdet.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>lebhaft.</stage>
+            <l>Ist Faust im Dom? Hast du ihn dort geseh'n?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz</speaker>
+            <stage>betrübt.</stage>
+            <lg>
+              <l>Da seht nun selbst, wie Ihr ihn liebt!</l>
+              <l>Ich hoffte, als ich mit Euch ging,</l>
+              <l>Wir würden nie ihn wiedersehn;</l>
+              <l>Und Ihr, gerührt von meiner Liebe,</l>
+              <l>Mir endlich Euer Jawort geben.</l>
+              <l>Doch, nun ist alle Hoffnung hin!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>O zürne nicht! Ich kann nicht anders!</l>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Achte Scene.</head>
+          <stage>Vorige. Die vier Gefährten Faust's kommen aus dem Dom.</stage>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>zu Röschen.</stage>
+            <lg>
+              <l>Ah, siehe da! die schöne Nachbarin!</l>
+              <l>Willkommen hier!</l>
+            </lg>
+          </sp>
+          <sp who="#wagner #kaylinger #moor">
+            <speaker>Wagner, Kaylinger, Moor.</speaker>
+            <l>Willkommen hier!</l>
+            <stage>Alle begrüßen Röschen. Wohlhaldt spricht während des Folgenden eifrig mit ihr,
+              sie sucht sich von ihm loszumachen.</stage>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>zu Franz.</stage>
+            <lg>
+              <l>Auch du hier, tapf'rer Held?</l>
+              <l>Denkst du uns wieder einzufangen?</l>
+            </lg>
+          </sp>
+          <pb n="39"/>
+          <sp who="#moor">
+            <speaker>Moor.</speaker>
+            <l>Wie habt ihr nur den Weg gefunden?</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>Ach, wollte Gott, wir hätten ihn verfehlt!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>zu Wohlhaldt.</stage>
+            <l>Ich bitt' Euch, sprecht nicht so und laßt mich geh'n!</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Verweilet hier nur noch ein wenig,</l>
+              <l>So könnt Ihr mit der schönen Gräfin ihn</l>
+              <l>Dort aus dem Dome kommen seh'n.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Hört auf! Ich glaub' Euch dennoch nicht!</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>zu Franz.</stage>
+            <lg>
+              <l>Du wirst nun wohl bei uns verbleiben,</l>
+              <l>Denn Röschen wird ein Gleiches thun.</l>
+              <l>Wir führen hier ein lustig Leben,</l>
+              <l>Und haben Alles voll im Ueberfluß!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>Laßt mich! Ich mag mit euch nichts theilen.</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Es ist, wie ich es Euch gesagt:</l>
+              <l>Er hat nur Augen noch für <emph>sie</emph>.</l>
+              <l>Drum rächt Euch an dem Falschen</l>
+              <l>Und wählet mich zu Eurem Freund!</l>
+              <l>Ich führ' nach Straßburg Euch zurück,</l>
+              <l>Dort soll der Kirche Band uns einen.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Genug nun der Verleumdung!</l>
+              <l>Verlaßt mich, Unverschämter!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>Hinweg von ihr!</l>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger.</speaker>
+            <l>Was giebt es da?</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <l>Was hast du mit dem armen Kinde?</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <l>Ein bloßer Scherz! (Verdammter Eigensinn!)</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>zu Wagner.</stage>
+            <lg>
+              <l>Er lästert unsern Freund</l>
+              <l>Und schilt ihn falsch und treulos!</l>
+              <l>Faust kann nicht treulos sein!</l>
+            </lg>
+            <stage>Musik im Dome. Poco Adagio. F dur.</stage>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Komm' Röschen, laß uns fliehen!</l>
+              <l>Es droht uns hier nur Unglück.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>ohne auf ihn zu hören.</stage>
+            <l>O Gott, ich soll ihn wiedersehen!</l>
+          </sp>
+        </div>
+        <pb n="40"/>
+        <div type="scene">
+          <head>Neunte Scene.</head>
+          <stage>Vorige. Trauungszug aus der Kirche. Die Hochzeitsgäste gehen paarweise voran.
+            Zuletzt <emph>Faust</emph>, <emph>Hugo</emph> und <emph>Kunigunde</emph>, letztere von
+            Faust geführt, der sich angelegentlich mit ihr beschäftigt. – <emph>Röschen</emph> will
+            zu Faust eilen, <emph>Franz</emph> hält sie zurück.</stage>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Was wollt Ihr thun? So bleibet doch!</l>
+              <l>Ihr störet ja den Trauungszug!</l>
+            </lg>
+            <stage>Mit dem Schluß der Orgelmusik sind die Hochzeitsgäste abgegangen. Hugo und
+              Kunigunde, von zwei Pagen gefolgt, sind mit Faust im Vordergrunde zurück
+              geblieben.</stage>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zu Faust.</stage>
+            <lg>
+              <l>Es wird die Freude dieses schönen Tages</l>
+              <l>Durch Eure unverhoffte Gegenwart,</l>
+              <l>O edler Mann, um Vieles noch erhöht.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>zu Faust.</stage>
+            <lg>
+              <l>Ich weiß, daß Eurer Mitwirkung</l>
+              <l>Ich meine Freiheit danke;</l>
+              <l>So nehmt denn meinen wärmsten Dank!</l>
+            </lg>
+            <stage>Faust verneigt sich.</stage>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zu Faust.</stage>
+            <lg>
+              <l>Erfreut uns diesen Abend</l>
+              <l>Bei unserm Hochzeitfeste</l>
+              <l>Mit Eurer Gegenwart.</l>
+              <l>Bald sehen wir uns wieder!</l>
+            </lg>
+            <stage>Geht mit Kunigunden und den Pagen ab.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ohne die andern Anwesenden zu bemerken.</stage>
+            <lg>
+              <l>Ha, welch' ein Weib!</l>
+              <l>Und ich sollt' ihr entsagen?</l>
+              <l>Der Hölle hätt' ich mich verpflichtet,</l>
+              <l>Damit ein Andrer glücklich sei?</l>
+              <l>Nein, sie sei <emph>mein</emph>! Ich geh' zum Fest! –</l>
+            </lg>
+            <stage>Überlegend.</stage>
+            <lg>
+              <l>Die Nacht, – der wilde Taumel, –</l>
+              <l>Gelegenheit und List, –</l>
+              <l>Was <emph>diese</emph> nicht vermögen,</l>
+              <l>Vollende dann der Zauber!</l>
+            </lg>
+            <stage>Indem er sich umkehrt. um abzugehen, erblickt er seine Freunde.</stage>
+            <lg>
+              <l>Auf, meine Freunde, schmücket euch</l>
+              <l>Zum frohen Hochzeitfeste.</l>
+            </lg>
+            <stage>Will abgehen.</stage>
+          </sp>
+          <pb n="41"/>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>hält ihn zurück, auf Röschen deutend.</stage>
+            <lg>
+              <l>Verweile noch!</l>
+              <l>Es haben sich Bekannte eingefunden.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>(Wie, sie ist hier? und g'rade jetzt?</l>
+              <l>Ha, ich erkenne deine List,</l>
+              <l>Du schadenfroher Teufel!)</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>zu Röschen.</stage>
+            <lg>
+              <l>Blick' hin, sieh' sein Erblassen,</l>
+              <l>Und nenne mich Verleumder!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Es kann nicht sein. –</l>
+            <stage>Schüchtern sich Faust nähernd.</stage>
+            <l>Mein theurer Freund!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>verlegen.</stage>
+            <lg>
+              <l>Dich find' ich hier so unverhofft!</l>
+              <l>Du konntest dich entschließen?</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>mit holder Scham.</stage>
+            <l>Bei dir nur kann ich leben.</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>(Er ist verwirrt und kalt,</l>
+              <l>Das muß sie überzeugen.)</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Du bist so fremd, das tödtet mich.</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ergriffen.</stage>
+            <lg>
+              <l>Nein nein! Nur überrascht!</l>
+              <l>Sei herzlich mir willkommen!</l>
+              <l>Doch nun – auf kurze Zeit verlaß mich!</l>
+            </lg>
+            <stage>Zu Wagner.</stage>
+            <l>Begleite sie in uns're Wohnung!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>im Abgehen.</stage>
+            <lg>
+              <l>Folg' bald und laß mich nicht</l>
+              <l>In Angst vergehen!</l>
+            </lg>
+            <stage>Alle außer Faust ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zehnte Scene.</head>
+          <stage>Nr. 15. Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Wie ist mir? – Welch ein Zwist erhebt</l>
+              <l>Sich mächtig mir im Innern</l>
+              <l>Und theilt mein Herz, daß beide Hälften</l>
+              <l>Sich feindlich befehden? –</l>
+              <l>Zweifache Liebe, gleich stark und gewaltig,</l>
+              <l>Bewegt und treibt mich hin und wieder! –</l>
+            </lg>
+            <stage>Dorthin zeigend, wo Röschen abging.</stage>
+            <lg>
+              <l>Hier die süße Neigung</l>
+              <l>Der kindlich reinen Seele,</l>
+              <pb n="42"/>
+              <l>Die arglos mir vertraut; –</l>
+              <l>Der Liebe ruhig Weben auf stiller Flur,</l>
+              <l>Befreit von allen, mir verhaßten Banden –</l>
+            </lg>
+            <stage>Kunigunden nachzeigend.</stage>
+            <lg>
+              <l>Und dort – der hohen Schönheit Fülle,</l>
+              <l>Mit allen Reizen der Unschuld,</l>
+              <l>Ueppigen Lebens Vollgenuß! –</l>
+              <l>Und ha! (sich hoch hebend) daneben meiner Macht</l>
+              <l>Anlockender Schimmer zu wirken, zu schaffen</l>
+              <l>Großes, – Herrliches, – Gutes! –</l>
+              <l>Sie reißen mich hinüber, – herüber!</l>
+              <l>O! wessen Raub und Beute muß ich bleiben? –</l>
+            </lg>
+            <stage>Arie.</stage>
+            <lg>
+              <l>Blöder Thor! – Ich kann hier fragen? –</l>
+              <l>Wie die Eichen, himmelnah,</l>
+              <l>Nied're Halme überragen, –</l>
+              <l>Ueber alle Frau'n erhaben,</l>
+              <l>Ueberreich an Schönheitsgaben,</l>
+              <l>Wie sie je ein Auge sah –</l>
+              <l>Stehet Kunigunde da! –</l>
+              <l>Aber Röschen's sanft Gemüthe,</l>
+              <l>Ihrer Liebe reine Blüthe,</l>
+              <l>Kindlich winken sie mir zu</l>
+              <l>Stilles Glück und Lebensruh'!</l>
+            </lg>
+            <lg>
+              <l>Doch dort Kampf, sie zu bezwingen,</l>
+              <l>Die Bezwung'ne zu erringen,</l>
+              <l>Die Errung'ne zu besitzen,</l>
+              <l>Den Besitz dann zu beschützen!</l>
+            </lg>
+            <lg>
+              <l>Blöder Thor! kannst du noch wanken?</l>
+              <l>Soll ich Erd' um Himmel tauschen?</l>
+              <l>Soll statt Nektars Aethergluth</l>
+              <l>Kalte Quellfluth mich berauschen?</l>
+            </lg>
+            <pb n="43"/>
+            <lg>
+              <l>Auf, geöffnet sind die Schranken!</l>
+              <l>Sie bezwingen,</l>
+              <l>Sie erringen,</l>
+              <l>Sie besitzen,</l>
+              <l>Sie beschützen</l>
+              <l>Will ich stark mit Mannesmuth!</l>
+            </lg>
+            <stage>Ab.</stage>
+            <stage><emph>Verwandlung.</emph> Glänzender Saal, reich beleuchtet. Zwei Pagen treten
+              auf, setzen zu beiden Seiten der Bühne dicht an die Conlissen Stühle und gehen dann
+              ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Elfte Scene.</head>
+          <stage>Nr. 16. Recitativ.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>tritt, in tiefes Nachdenken versunken, auf.</stage>
+            <lg>
+              <l>Ich bin allein, des Abends Nähe regt</l>
+              <l>Die Thätigkeit zu meinem Hochzeitsfeste;</l>
+              <l>Beschäftigt ist mein Haus,</l>
+              <l>Und fern sind noch die Gäste.</l>
+              <l>Wohlan, mein Herz, so wunderbar bewegt,</l>
+              <l>Sprich! was ist dir? Woher die neue Regung,</l>
+              <l>Die dich so plötzlich ungeahnet hebt?</l>
+              <l>Und meines Busens steigende Bewegung,</l>
+              <l>Die wie geflügelt alle Pulse regt?</l>
+              <l>Ha! wär' das Liebe?! Und, was ich empfunden</l>
+              <l>Für meinen Hugo, wär' es Freundschaft nur?!</l>
+              <l>Hielt nur ein Wahn die Augen mir verbunden,</l>
+              <l>Und jetzt erst spräche dein Gebot, Natur! –</l>
+            </lg>
+            <stage>Arie.</stage>
+            <lg>
+              <l>Wie dich nennen, seltsam Sehnen,</l>
+              <l>Das in mir so wundersüß erwacht?</l>
+              <pb n="44"/>
+              <l>Diese Schwermuth, diese leisen Thränen,</l>
+              <l>Des Gefühles nie gekannte Macht?</l>
+              <l>Heißer glühen die verschämten Wangen,</l>
+              <l>Mich ergreift ein wunderbar Verlangen,</l>
+              <l>Das mich fortzieht, wie mit Geisterhand</l>
+              <l>Und zu Freuden, die ich nie gekannt.</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zwölfte Scene.</head>
+          <stage><emph>Kunigunde</emph>; <emph>Hugo</emph> tritt zu Ende des Gesanges ein, geht
+            liebevoll auf Kunigunden zu, ihr die Hand reichend. Kunigunde sucht ihre Aufregung zu
+            bekämpfen und geht ihm entgegen. Die ankommenden Hochzeitsgäste werden von Hugo und
+            Kunigunden begrüßt.</stage>
+          <stage>Nr. 17. Finale.</stage>
+          <sp who="#hochzeitsgaeste">
+            <speaker>Hochzeitsgäste.</speaker>
+            <lg>
+              <l>Lang' mögen die Theueren leben,</l>
+              <l>Stets herrlicher strahle ihr Glück!</l>
+              <l>Treu bleiben wir ihnen ergeben,</l>
+              <l>Uns trennet kein böses Geschick!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Seid heiter und froh beim fröhlichen Feste!</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Willkommene Gäste, seid heiter und froh!</l>
+          </sp>
+          <sp who="#hugo #kunigunde">
+            <speaker>Hugo, Kunigunde.</speaker>
+            <lg>
+              <l>Laßt Freude und Scherz heut walten aufs beste,</l>
+              <l>Willkommene Gäste, seid heiter und froh!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <l>Lang' mögen die Theueren leben, u. s. w.</l>
+            <stage>Treten zurück.</stage>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>mit Kunigunde in den Vordergrund.</stage>
+            <lg>
+              <l>Die höchste Wonne bebet,</l>
+              <l>Geliebte, mir die Brust!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>sich an ihn schmiegend.</stage>
+            <lg>
+              <l>Die trunk'ne Seele bebet,</l>
+              <l>Geliebter, mir vor Lust.</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>mit Entzücken.</stage>
+            <lg>
+              <l>Die Ahnung meiner Brust,</l>
+              <l>Hoch ist sie übertroffen!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Ich durfte nie sie hoffen,</l>
+              <l>Des Herzens höchste Lust!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo #kunigunde">
+            <speaker>Beide.</speaker>
+            <lg>
+              <l>O überreiche Seligkeit,</l>
+              <l>Die heute uns die Liebe heut!</l>
+            </lg>
+          </sp>
+          <pb n="45"/>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Kaum mag sich's nennen lassen,</l>
+              <l>Wie hoch sie mich entzückt!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Kaum wag' ich es zu fassen,</l>
+              <l>Wie reich sie mich beglückt!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>In deinen Blicken strahlet</l>
+              <l>Allein es mir zurück!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Dein Aug' allein nur malet</l>
+              <l>Ganz meines Herzens Glück!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>vortretend.</stage>
+            <l>Lang' mögen die Theueren leben! etc.</l>
+          </sp>
+          <sp who="#hugo #kunigunde">
+            <speaker>Hugo und Kunigunde.</speaker>
+            <lg>
+              <l>In dir allein nur kann ich's finden,</l>
+              <l>In dir allein nur kann ich's seh'n,</l>
+              <l>Durch dich allein es ganz empfinden</l>
+              <l>Und feine Seligkeit versteh'n.</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dreizehnte Scene.</head>
+          <stage>Vorige. <emph>Faust</emph>. <emph>Mephistopheles</emph> und Faust's
+            Gefährten.</stage>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>sie bewillkommnend.</stage>
+            <lg>
+              <l>Ich freue mich des Antheils,</l>
+              <l>Den ihr an meinem Glück bezeiget;</l>
+            </lg>
+            <stage>Zu Faust.</stage>
+            <l>Seid uns ein vielwillkomm'ner Gast!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Wer möchte nicht, Graf Hugo,</l>
+              <l>Wenn's ihm versagt ist, Eurer Stelle,</l>
+              <l>Doch Eurer Nähe, schöne Kunigunde,</l>
+              <l>Sich gern erfreu'n!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zu den Gästen.</stage>
+            <lg>
+              <l>Ihr wißt, welch einen Freund</l>
+              <l>In diesem Edlen ich besitze!</l>
+              <l>Wir müssen hoch ihn ehren!</l>
+              <l>Er sei des Festes König!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Wir ehren den Edlen vor Allen,</l>
+              <l>Mög' heut' es bei uns ihm gefallen!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zu Mephistopheles und Faust's Gefährten.</stage>
+            <lg>
+              <l>Ihr Freunde meines Freundes, verschmäht es nicht,</l>
+              <l>Die Freude dieses Tag's zu mehren!</l>
+            </lg>
+          </sp>
+        </div>
+        <pb n="46"/>
+        <div type="scene">
+          <head>Vierzehnte Scene.</head>
+          <stage>Vorige. <emph>Röschen</emph> in Männerkleidung und <emph>Franz</emph>.
+              <emph>Hugo</emph> übergiebt <emph>Kunigunden</emph> an <emph>Faust</emph>, die sich
+            mit ihm in den Vordergrund niedersetzt. <emph>Hugo</emph> und
+              <emph>Mephistopheles</emph> setzen sich ihnen gegenüber. Die vier Gefährten Faust's
+            nehmen ebenfalls Platz.</stage>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>hinter der Stuhlreihe, Faust gegenüber.</stage>
+            <lg>
+              <l>Entfernt von ihm muß ich einsam steh'n,</l>
+              <l>Verstohlen nur darf ich nach ihm seh'n.</l>
+              <l>Die Glückliche muß ich beneiden dort,</l>
+              <l>Die mit ihm theilen kann Blick und Wort.</l>
+            </lg>
+            <stage>Pagen und Diener reichen den Gästen brennende Wachsfackeln.</stage>
+            <stage><emph>Fackeltanz der Hochzeitsgäste.</emph> Polonaise, C dur.</stage>
+            <stage>Während des Tanzes hat Faust Kunigunden heimlich seine Liebe erklärt. Der Tanz
+              zieht sich in den Hintergrund.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Kunigunden.</stage>
+            <lg>
+              <l>So hoher Schönheit Fülle,</l>
+              <l>Wer könnte widersteh'n?</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>leise.</stage>
+            <lg>
+              <l>O schweiget! schweiget stille!</l>
+              <l>Nicht mag ich Euch versteh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>heimlich zu Hugo.</stage>
+            <lg>
+              <l>Traut nicht der Freundschaft Hülle,</l>
+              <l>Sein Herz versucht zu seh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>offen und treuherzig.</stage>
+            <lg>
+              <l>Zu edel ist sein Wille,</l>
+              <l>Er kann nicht hintergeh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Mein Herz, o schweige stille,</l>
+              <l>Er kann dich nicht verschmäh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Hinweg, verhaßte Hülle,</l>
+              <l>Ich muß mich frei hier seh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Gelähmet ist mein Wille,</l>
+              <l>Wie mußte mir gescheh'n?</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>So reichen Glanzes Fülle</l>
+              <l>Hab' ich noch nie geseh'n.</l>
+            </lg>
+            <stage>Der Tanz kommt wieder in den Vordergrund, während Faust immer heftiger in
+              Kunigunden dringt und Mephistopheles Hugo zur Eifersucht reizt.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <stage>Während des Chors bleiben die Tänzer ruhig im Vordergrunde stehen.</stage>
+            <lg>
+              <l>Auf, theures Paar! Ins Brautgemach</l>
+              <l>Winkt fröhlich Hymen's Fackel schon!</l>
+              <pb n="47"/>
+              <l>Folg' froh dem frohen Gotte nach,</l>
+              <l>Empfang der treuen Liebe Lohn!</l>
+            </lg>
+            <stage>Nach einigen Takten des Tanzes geht der Chor wieder in den Hintergrund.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Einen Kuß von Eurem Munde,</l>
+              <l>Meine Seele gäb' ich hin!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>O laßt ab, laßt ab zur Stunde,</l>
+              <l>Nimmer bringt es Euch Gewinn!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>wie vorher.</stage>
+            <lg>
+              <l>Bald gereut's Euch dieser Stunde,</l>
+              <l>Hegt noch Zweifel Euer Sinn!</l>
+            </lg>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>(Schnell erlang' ich sich're Kunde,</l>
+              <l>Tret' ich leise näher hin!)</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Geb' ich ihr auch von mir Kunde,</l>
+              <l>Nimmer bringt es mir Gewinn!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Tief im Herzen brennt die Wunde,</l>
+              <l>Nimmer zähm' ich meinen Sinn!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Tief im Herzen brennt die Wunde,</l>
+              <l>Meine Stärke ist dahin!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Wie sie zieh'n in schöner Runde!</l>
+              <l>Wie sie leicht vorüberflieh'n!</l>
+            </lg>
+            <stage>Der Tanz ist wieder im Vordergrunde. Faust wird immer dringender. Hugo nähert
+              sich, um ihn zu belauschen.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <stage>Abermaliger Stillstand des Chors.</stage>
+            <l>Auf, theures Paar! ins Brautgemach! u. s. w.</l>
+            <stage>Nach dem Schlusse des Chors verliert sich der Tanz im Hintergrunde.</stage>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>steht auf und tritt in den Vordergrund.</stage>
+            <lg>
+              <l>Wie in einem Zauberkreis</l>
+              <l>Hält es mich in seiner Nähe,</l>
+              <l>Daß ich nicht zu wählen weiß:</l>
+              <l>Ob ich bleibe, ob ich gehe!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>faßt sie mit Heftigkeit.</stage>
+            <lg>
+              <l>Nein, nicht kannst du mich hassen,</l>
+              <l>Liebend pocht dir die Brust,</l>
+              <l>Nimmer kann ich dich lassen,</l>
+              <l>Dein Besitz nur ist Lust!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>zu Hugo.</stage>
+            <l>Frech und blind ist die Begier!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Weh' mir! Was erblick' ich hier?</l>
+          </sp>
+          <pb n="48"/>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zwischen Faust und Kunigunde tretend; der Chor nähert sich.</stage>
+            <lg>
+              <l>O unerhörter Frevel!</l>
+              <l>Das Weib mir zu verführen,</l>
+              <l>Vor meinen Augen hier!</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <l>O unerhörter Frevel!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <lg>
+              <l>Du kamst mit lüsternem Muth,</l>
+              <l>Des Freundes Ehre zu kränken!</l>
+              <l>Den Schimpf sollst, Frecher, du büßen!</l>
+            </lg>
+            <stage>Zieht den Degen.</stage>
+            <l>Ihn tilget einzig dein Blut!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zieht.</stage>
+            <l>Zurück! Eh' ich dich verderbe!</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Zurück! O Himmel, haltet ein!</l>
+            <stage>Fällt Faust in die Arme.</stage>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>wirft sich zwischen Faust und Hugo.</stage>
+            <l>Zurück! O Himmel, haltet ein!</l>
+          </sp>
+          <sp who="#chor_der_maenner">
+            <speaker>Chor der Männer.</speaker>
+            <l>Der Frevel muß gerochen sein!</l>
+          </sp>
+          <stage>Sie ziehen.</stage>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde</speaker>
+            <stage>ziehen.</stage>
+            <l>Versucht's, wollt ihr verloren sein!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>zu Kunigunden.</stage>
+            <lg>
+              <l>Du selbst! Ha, Falsche! Wohlan!</l>
+              <l>Du kannst mich verrathen? So sterbe!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Weh' mir! Was hab' ich gethan?</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Hinweg! Nicht sollst du es wagen!</l>
+          </sp>
+          <sp who="#chor_der_maenner">
+            <speaker>Chor der Männer.</speaker>
+            <l>Heran, Verräther, heran!</l>
+          </sp>
+          <sp who="#wohlhaldt #wagner #moor #kaylinger">
+            <speaker>Faust's Freunde.</speaker>
+            <l>Treibt euch's zu sterben, wohlan!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Nein, länger will ich's nicht tragen!</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>Wie rett' ich Arme mich hier?</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>zu Hugo.</stage>
+            <l>O schont den Theuren mir!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Fort, Knabe!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Röschen, du hier?</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>zu Faust.</stage>
+            <l>Geliebter! Fliehe mit mir!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Weg, Thörin! Weiche von mir!</l>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>Fort, Röschen! Fliehe von hier!</l>
+            <stage>Franz und Röschen ab.</stage>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo</speaker>
+            <stage>Röschen erkennend.</stage>
+            <lg>
+              <l>Ein Weib? Verführer!</l>
+              <l>Von mir empfange die Strafe dafür!</l>
+            </lg>
+            <stage>Dringt auf Faust ein.</stage>
+          </sp>
+          <pb n="49"/>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>sieht Kunigunden sich entfernen.</stage>
+            <lg>
+              <l>Sie flieht von hinnen?</l>
+              <l>Vor Allem muß mein die Holde ich seh'n!</l>
+            </lg>
+            <stage>Stößt Hugo nieder und eilt Kunigunden nach.</stage>
+            <stage>Im Hintergrunde Gefecht zwischen den Gästen und Faust's Freunden. Während der
+              Verwirrung bei Hugo's Fall entfernen sich letztere. Mephistopheles, der den ganzen
+              Auftritt ruhig und schadenfroh mit angesehen hat, entfernt sich ebenfalls.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Ganzer Chor.</speaker>
+            <l>O seht, o seht den Theuren fallen!</l>
+          </sp>
+          <sp who="#hugo">
+            <speaker>Hugo.</speaker>
+            <l>Weh' mir, schon ist's gescheh'n!</l>
+            <stage>Einige der Gäste nehmen den fallenden Hugo in die Arme.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Ha schrecklich! Die Wangen erbleichen!</l>
+              <l>Es flieht die belebende Gluth!</l>
+              <l>Auf, nicht laßt den Frechen entweichen,</l>
+              <l>Den Frevel entgelte sein Blut!</l>
+            </lg>
+            <stage>Tumult.</stage>
+          </sp>
+        </div>
+      </div>
+      <div type="act">
+        <head>Dritter Akt.</head>
+        <stage>Einsame Gegend auf der Promenade zu Aachen. Helle Mondnacht.</stage>
+        <div type="scene">
+          <head>Erste Scene.</head>
+          <stage>Nr. 18. Recitativ.</stage>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>tritt rasch auf.</stage>
+            <lg>
+              <l>Wie bin ich dieser Menschenmaske satt</l>
+              <l>Und überdrüssig dieser Erdenscholle,</l>
+              <l>Dem Tummelplatze matter Seelen –</l>
+              <l>Gleich muthlos für die Tugend, wie fürs Laster!</l>
+              <l>Ha, Faust, nur du vermochtest es,</l>
+              <l>Mir die Verbannung zu versüßen! –</l>
+              <pb n="50"/>
+              <l>Dich für die Hölle zu gewinnen,</l>
+              <l>Das war der Preis für meine Rückkehr! –</l>
+            </lg>
+            <stage>Hohnlachend.</stage>
+            <lg>
+              <l>Kurzsicht'ger Thor! Du wolltest keck</l>
+              <l>Die ird'schen Schranken überspringen, –</l>
+              <l>Ein Gott sein unter Sterblichen,</l>
+              <l>Und <emph>Gutes</emph> schaffen – durch die Macht des <emph>Bösen</emph>.</l>
+              <l>Was sind nun deine Thaten?</l>
+              <l>Verderben deiner selbst und deiner Mitgeschöpfe!</l>
+              <l>Durch Uebermaß von ird'schen Gütern</l>
+              <l>Hast du der Sünde Viele zugeführt.</l>
+              <l>Verführer hast du streng gerichtet</l>
+              <l>Und dann die Opfer selbst verführt. –</l>
+              <l>Ha, frecher Heuchler! All dein Thun</l>
+              <l>War Wollust nur und Eitelkeit.</l>
+              <l>Du hofftest kühn, die Hölle zu besiegen</l>
+              <l>Und warst doch Sklave deiner Sinnlichkeit.</l>
+              <l>Noch schwelgst du unbewußt der nahen Stunde.</l>
+              <l>Wo deine Rechnung abgeschlossen wird.</l>
+              <l>So schwelg' dich denn noch einmal satt</l>
+              <l>Im wildentbrannten Sinnenrausche!</l>
+              <l>Doch sollst du jetzt schon im Genuß</l>
+              <l>Den Vorgeschmack der Hölle finden.</l>
+              <l>Sie giebt dir nichts umsonst,</l>
+              <l>Ihr Preis bist bald du selbst!</l>
+            </lg>
+            <stage>Arie.</stage>
+            <lg>
+              <l>Stille noch dies Wuthverlangen,</l>
+              <l>Bald geendet ist dein Lauf!</l>
+              <l>Meinen Zögling zu empfangen,</l>
+              <l>Hölle, schleuß die Thore auf!</l>
+            </lg>
+            <stage>Mit zufriedenem Lächeln.</stage>
+            <lg>
+              <l>Köstlich hab' ich sein gepflogen,</l>
+              <l>Wie sich's für den Meister schickt,</l>
+              <pb n="51"/>
+              <l>Groß in Sünden ihn erzogen,</l>
+              <l>Hoch mit Frevel ihn geschmückt.</l>
+              <l>Meiner Lehren reiche Frucht</l>
+              <l>Ist der eitlen Lehre Sucht:</l>
+            </lg>
+            <lg>
+              <l>Uepp'ger Sinne Wust,</l>
+              <l>Ekle Thiereslust,</l>
+              <l>Schwacher Unschuld Trug,</l>
+              <l>Falscher Geisteslug,</l>
+              <l>Mordbefleckt mit Blut,</l>
+              <l>Der Verzweiflung Todeswuth!</l>
+            </lg>
+            <l>Stille noch dies Wuthverlangen u. s. w.</l>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweite Scene.</head>
+          <stage><emph>Mephistopheles</emph>, <emph>Sycorax</emph> und Chor der Hexen.</stage>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>hinter der Scene.</stage>
+            <lg>
+              <l>In nächtlicher Stille,</l>
+              <l>Beim Zirpen der Grille,</l>
+              <l>Im mondlichen Schimmer</l>
+              <l>Rasten wir nimmer!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Schon kehren heim</l>
+              <l>Beim Mondesstrahl,</l>
+              <l>Die ich gesandt</l>
+              <l>Zum Hochzeitsmahl.</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor</speaker>
+            <stage>tritt auf.</stage>
+            <lg>
+              <l>Vom lustigen Hochzeitsmahl,</l>
+              <l>Wo der Bräutigam ward geschlachtet,</l>
+              <l>Bei dem Mörder die Braut übernachtet,</l>
+              <l>Geleitet uns zärtlich ein Mondesstrahl.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Habt ihr treu das Werk vollbracht,</l>
+              <l>Wie's geziemet eurer Macht?</l>
+            </lg>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <l>Sehet, seht den Meister da!</l>
+          </sp>
+          <sp who="#sycorax">
+            <speaker>Sycorax.</speaker>
+            <lg>
+              <l>'s ist vollbracht, wie du befohlen;</l>
+              <l>Bei der Braut, die er gestohlen,</l>
+              <l>Haben wir ihn nach Gebühr</l>
+              <pb n="52"/>
+              <l>Gehetzt und geneckt,</l>
+              <l>Gequält und geschreckt!</l>
+              <l>Was auch Süßes er hat genossen:</l>
+              <l>Bitt'res haben wir d'rein gegossen,</l>
+              <l>Daß dem Kecken es schlecht behagt,</l>
+              <l>Der vom Blocksberg uns verjagt!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Wohlgethan, fürwahr!</l>
+              <l>D'rum über's Jahr</l>
+              <l>Sehen wir uns wieder droben!</l>
+            </lg>
+            <stage>Ab.</stage>
+          </sp>
+          <sp who="#chor">
+            <speaker>Chor.</speaker>
+            <lg>
+              <l>Danken dir, Meister, wollen's loben!</l>
+              <l>Der Tag will beginnen,</l>
+              <l>Der Zauber zerrinnen.</l>
+              <l>Von hinnen!</l>
+            </lg>
+            <stage>Alle rasch ab.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Dritte Scene.</head>
+          <stage>Nr. 19. Recitativ.</stage>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>tritt auf.</stage>
+            <lg>
+              <l>Ich bin erschöpft, ich kann nicht weiter!</l>
+              <l>Welch eine Nacht hab' ich durchwacht!</l>
+              <l>Die Flüche Gulf's aus tobenden Flammen,</l>
+              <l>Der sterbende Hugo und Röschen, – ach!</l>
+              <l>Mit blassem Gesichte und blutendem Herzen. –</l>
+              <l>Woher die grauenvollen Bilder,</l>
+              <l>Die mich gleich Furien geschreckt</l>
+              <l>Im Augenblick der höchsten Freude?</l>
+              <l>Wie? War vielleicht es meine letzte?</l>
+              <l>Die letzte? Ja, sie soll's gewesen sein!</l>
+              <l>Hiermit entsage ich der Hölle Banden!</l>
+              <l>Die mir nicht Wort hielt, mich betrog, verrieth,</l>
+              <l>Sie hat ihr furchtbar Recht an mich verloren!</l>
+              <l>Ihr stolzen Träume, die ihr mich verführtet,</l>
+              <l>Fahrt hin! Ich fühle nun die Schranken,</l>
+              <l>Die Sterbliche nicht überspringen sollen.</l>
+              <pb n="53"/>
+              <l>Ich bin bestraft! – doch noch ist Rettung möglich:</l>
+              <l>Mit reinem Menschensinn will ich mich waffnen,</l>
+              <l>Will mich beschränken auf mich selbst, –</l>
+              <l>Und Röschen soll mein Engel sein!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Vierte Scene.</head>
+          <stage><emph>Faust</emph>. <emph>Wagner</emph> kommt eilig.</stage>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <l>Da find' ich endlich Euch!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Was willst du hier?</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <lg>
+              <l>Ich war besorgt um Euch seit gestern Abend –</l>
+              <l>Ihr war't verloren im Getümmel,</l>
+              <l>Die Angst trieb mich umher. – O Faust!</l>
+              <l>Verlasset diesen Lebenswandel,</l>
+              <l>Er muß Euch ins Verderben führen!</l>
+              <l>Noch ist es Zeit, – darum bedenkt –</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>reicht ihm die Hand.</stage>
+            <lg>
+              <l>Hab' Dank sür deine treue Warnung,</l>
+              <l>Sie tönt in meinem Herzen wieder!</l>
+              <l>Sprich, wo ist Röschen?</l>
+            </lg>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <lg>
+              <l>In der Herberg'</l>
+              <l>Weint sie um Euch!</l>
+              <l>Ach, das ging mir ans Herz.</l>
+              <l>Ich kam heraus, Euch aufzusuchen.</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>im Gefühl künftigen Glücks.</stage>
+            <lg>
+              <l>Ja, Röschen, du und ich! Komm Freund,</l>
+              <l>Zu ihr, sie zu beruhigen,</l>
+              <l>Und dann hinweg aus diesem Lande!</l>
+            </lg>
+            <stage>Beide ab.</stage>
+            <stage><emph>Verwandlung.</emph> Faust's Wohnung. – Auf einem Tische zwei Lichter und
+              Waffen, wobei ein Dolch.</stage>
+          </sp>
+        </div>
+        <pb n="54"/>
+        <div type="scene">
+          <head>Fünfte Scene.</head>
+          <stage>Nr. 20. Finale.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>tiefbetrübt und in sich gekehrt, durch eine Seitenthüre.</stage>
+            <lg>
+              <l>Welch' ein Wahn hat mich verblendet,</l>
+              <l>Daß ich mich von dir gewendet;</l>
+              <l>Kannst, mein Hugo, du verzeihn?</l>
+              <l>Weh'! mein Hugo! nicht mehr mein!</l>
+              <l>Auf! ich will zu seinen Füßen</l>
+              <l>Reuig mein Verbrechen büßen;</l>
+              <l>Wohl mir, wenn durch seine Hand</l>
+              <l>Ich den Tod als Strafe fand!</l>
+              <l>Doch die Schuld gebrochner Treue</l>
+              <l>Nein, sie tilget keine Reue,</l>
+              <l>Wäschet selbst das düst're Grab</l>
+              <l>Nimmer von dem Herzen ab.</l>
+            </lg>
+            <lg>
+              <l>Rache denn, ja Rache übe</l>
+              <l>Ich am Mörder meiner Liebe,</l>
+              <l>Der mich stieß in solche Noth,</l>
+              <l>Seine Strafe sei: der Tod!</l>
+            </lg>
+            <stage>Nimmt den Dolch und verbirgt ihn bei sich.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Sechste Scene.</head>
+          <stage><emph>Kunigunde</emph>, <emph>Röschen</emph>, <emph>Mephistopheles</emph>,
+              <emph>Franz</emph> und <emph>Wohlhaldt</emph>.</stage>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Sprecht, wo sind' ich den Geliebten?</l>
+              <l>Sagt es mir, der Tiefbetrübten,</l>
+              <l>Daß von heißer Sehnsucht Schmerz</l>
+              <l>Er befreie dieses Herz.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Ha! was muß ich hier erblicken!</l>
+              <l>Mich allein nur zu bestricken,</l>
+              <l>Mit verführter Sinne Trug,</l>
+              <l>War dem Frevler nicht genug!</l>
+            </lg>
+          </sp>
+          <pb n="55"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Wie die Turteltäubchen girren,</l>
+              <l>Ihre Klagen mich umschwirren,</l>
+              <l>Eitler Worte leer Getön!</l>
+              <l>Mir nicht länger auszusteh'n!</l>
+            </lg>
+            <stage>Wendet sich mit Hohn ab.</stage>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>zu Röschen.</stage>
+            <lg>
+              <l>Süßes Kind, willst du mich hören?</l>
+              <l>Wonne soll es dir gewähren.</l>
+              <l>Haß' den Falschen, – folge mir!</l>
+              <l>Ich bin treu, ich schwör' es dir!</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Ach, wie soll ich aus den Ketten</l>
+              <l>Des Verführers sie erretten!</l>
+              <l>Was ich rieth und was ich bat,</l>
+              <l>Sie verschmähet Bitt' und Rath!</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Wo mag er weilen? Ach!</l>
+              <l>Mich treibt der Liebe Ungeduld!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Umsonst! sie will mich nicht erhören!</l>
+              <l>Verschmäht von ihr, ich trag' es nicht!</l>
+            </lg>
+            <stage>Ab.</stage>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <lg>
+              <l>Wohlan! ich lasse sie gewähren,</l>
+              <l>Ob auch mein Herz vor Kummer bricht.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>frohlockend.</stage>
+            <lg>
+              <l>Nimmer kann er weiten,</l>
+              <l>Zeit und Stunde eilen,</l>
+              <l>Ihn ereilt die Strafe seiner Schuld.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>Kunigunden erblickend.</stage>
+            <lg>
+              <l>Weh! Ich muß vor Leid vergehen,</l>
+              <l>Die Verhaßte hier zu seren,</l>
+              <l>Die mir seine Liebe stahl.</l>
+              <l>Nicht ertrag' ich diese Qual!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>sanft zu Röschen.</stage>
+            <lg>
+              <l>Dein Geschick ist zu beweinen,</l>
+              <l>Gleich dem meinen,</l>
+              <l>Wenn dein Herz <emph>ihn</emph> liebt,</l>
+              <l>Der mein Lebensglück getrübt.</l>
+            </lg>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>Ja, du bist es, du allein,</l>
+              <l>Die mir schafft so herbe Pein!</l>
+              <l>Ich lebte so selig in meinem Traum,</l>
+              <l>Nichts Glücklicher's faßte der Erdenraum.</l>
+            </lg>
+          </sp>
+          <pb n="56"/>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Sei getrost, die Rache eilt!</l>
+              <l>Sie erfaßt ihn, wo er weilt!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>zwischen sie tretend.</stage>
+            <lg>
+              <l>Bald ist es enthüllt,</l>
+              <l>Euer Schmerz gestillt;</l>
+              <l>Faßt euch in Geduld!</l>
+              <l>Ihn ereilt,</l>
+              <l>Wo er weilt,</l>
+              <l>Seine Schuld!</l>
+            </lg>
+            <stage>Stolz sich erhebend.</stage>
+            <lg>
+              <l>Seht in mir den Richter hier!</l>
+            </lg>
+            <stage>Kunigunde und Röschen entfernen sich schaudernd von ihm.</stage>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Siebente Scene.</head>
+          <stage>Vorige. <emph>Faust</emph> und <emph>Wagner</emph>.</stage>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <l>(Er naht! Bald ist erreicht mein Ziel!)</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <lg>
+              <l>(Er naht! Doch Furcht und Grauen</l>
+              <l>Faßt mich, ihn zu schauen!)</l>
+            </lg>
+          </sp>
+          <sp who="#franz">
+            <speaker>Franz.</speaker>
+            <l>(Er naht! Auf immer flieht mein Ziel!)</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephisto.</speaker>
+            <l>(Er naht! Bald endigt sich das Spiel!)</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>zu Faust.</stage>
+            <lg>
+              <l>Nein, das sind nicht Freundes Blicke!</l>
+              <l>Traue nimmer, kehr' zurücke!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Ein einzig Herz, mir treu ergeben,</l>
+              <l>Genüget mir, beglückt zu leben!</l>
+              <l>Es schlägt entgegen mir</l>
+              <l>In Röschen's Busen hier.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>tritt zwischen Faust und Röschen.</stage>
+            <l>Hinweg, Verräther, von ihr!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>sieht Kunigunden.</stage>
+            <l>Wer wagt es – ha! was muß ich sehen?</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen.</speaker>
+            <l>Ach, wie soll es mir ergehen!</l>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>Kennst du mich nicht?</l>
+              <l>Eh' du ihr nah'st</l>
+              <pb n="57"/>
+              <l>Entbinde dich</l>
+              <l>Bei mir von deines Schwures Pflicht!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Mephistopheles.</stage>
+            <lg>
+              <l>Was will die Thörin länger hier?</l>
+              <l>Befreie schnell, Mephisto, mich von ihr!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>kalt.</stage>
+            <l>Ich habe nimmer Macht an ihr!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>entrüstet.</stage>
+            <l>Verwegener! Gehorche mir!</l>
+          </sp>
+          <sp who="#roeschen">
+            <speaker>Röschen</speaker>
+            <stage>zurückweichend.</stage>
+            <lg>
+              <l>Weh! Es ist um mich geschehen!</l>
+              <l>Ich erliege diesem Schmerz!</l>
+              <l>Er hat die Treue mir gebrochen,</l>
+              <l>Nun, so brich auch du, mein Herz!</l>
+            </lg>
+            <stage>In Verzweiflung ab.</stage>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>ihr nachrufend.</stage>
+            <lg>
+              <l>Bald bist du Arme gerochen,</l>
+              <l>Gleich mir bezwinge den Schmerz!</l>
+            </lg>
+          </sp>
+          <sp who="#franz #wagner">
+            <speaker>Franz u. Wagner</speaker>
+            <stage>untereinander.</stage>
+            <lg>
+              <l>Was will sie beginnen?</l>
+              <l>Was treibt sie von hier?</l>
+            </lg>
+            <stage>Franz folgt ihr.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Wagner.</stage>
+            <lg>
+              <l>Auf, folg' ihr und bewahr'</l>
+              <l>Mir die Theure vor Gefahr!</l>
+            </lg>
+            <stage>Wagner ab</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>verbissen, zu Faust.</stage>
+            <lg>
+              <l>Sie beschützt nicht Erdenmacht.</l>
+              <l>Ihr Geschick, es ist vollbracht!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Achte Scene.</head>
+          <stage>Vorige. <emph>Wohlhaldt</emph>.</stage>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt</speaker>
+            <stage>in Eile, sich furchtsam umsehend.</stage>
+            <lg>
+              <l>Auf, laßt uns schleunig fliehen.</l>
+              <l>Sonst ist's um uns geschehen!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <lg>
+              <l>Welche böse Mär'</l>
+              <l>Treibt voll Furcht dich her?</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <l>Vernimm, was ich geseh'n!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Sprich schnell, was du geseh'n!</l>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <lg>
+              <l>Ob des Grafen Tod</l>
+              <l>Ist Freund Moor bedroht;</l>
+              <pb n="58"/>
+              <l>Schon in Kerkernacht</l>
+              <l>Liegt er wohlbewacht!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>erschrocken vorstürzend.</stage>
+            <l>Ob des Grafen Tod? – ich bebe!</l>
+            <stage>Zu Wohlhaldt.</stage>
+            <lg>
+              <l>Sprich, daß noch Graf Hugo lebe!</l>
+              <l>Daß den Theuren du gesehen!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Neunte Scene.</head>
+          <stage>Vorige. <emph>Kaylinger</emph>.</stage>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>eben so eilig und erschrocken.</stage>
+            <lg>
+              <l>Auf, laßt uns schleunig fliehen,</l>
+              <l>Sonst ist's um uns geschehen!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ihn vorführend, leise.</stage>
+            <lg>
+              <l>Leise sprich! Bei deinem Leben!</l>
+              <l>Was hat Schlimmes sich begeben?</l>
+            </lg>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>leiser, doch daß Kunigunde ihn hören kann.</stage>
+            <lg>
+              <l>Die Gerichte sah ich ziehen,</l>
+              <l>Um den Mörder auszuspäh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde.</speaker>
+            <lg>
+              <l>(Ha! den Mörder! Bang und bänger</l>
+              <l>Wird es mir, nicht trag' ich's länger!)</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>erbebt, schnell.</stage>
+            <lg>
+              <l>Hat der feige Moor bekannt?</l>
+              <l>Wen? wen hat er genannt?</l>
+            </lg>
+          </sp>
+          <sp who="#kaylinger">
+            <speaker>Kaylinger</speaker>
+            <stage>herausplatzend.</stage>
+            <lg>
+              <l>Hugo sei durch dich gefallen,</l>
+              <l>Hört' ich sagen laut von Allen.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>vorstürzend, in Verzweiflung.</stage>
+            <l>Weh' mir! Hugo!</l>
+            <stage>Zu Faust.</stage>
+            <lg>
+              <l>Ha, Verräther!</l>
+              <l>Feiger Mörder, Missethäter!</l>
+              <l>Ihn auch konntest du verderben?</l>
+              <l>Nun wohlan, so mußt du sterben!</l>
+            </lg>
+            <stage>Will Faust durchbohren, Wohlhaldt hält sie zurück, der Dolch fällt zu
+              Boden.</stage>
+          </sp>
+          <sp who="#wohlhaldt">
+            <speaker>Wohlhaldt.</speaker>
+            <l>Rasende! Was soll das sein?</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephisto</speaker>
+            <stage>die Hand ausstreckend.</stage>
+            <l>Zu richten ihn, gebührt nur mir!</l>
+          </sp>
+          <pb n="59"/>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>zu Mephistopheles.</stage>
+            <lg>
+              <l>Hier die Wüthende voll Rache,</l>
+              <l>Draußen des Gerichtes Wache,</l>
+              <l>Feiger Teufel, kannst du sehen,</l>
+              <l>So mich hier zu Grunde gehen?</l>
+              <l>Halte, ich gebiet' es dir,</l>
+              <l>All' die Rasenden von mir!</l>
+            </lg>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zehnte Scene.</head>
+          <stage>Vorige. <emph>Wagner</emph>.</stage>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>in Eile und Schrecken.</stage>
+            <lg>
+              <l>Daß ich diese Unglücksstunde</l>
+              <l>Nimmermehr geseh'n!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>erbebend, zurückweichend.</stage>
+            <l>Welche neue Unglückskunde?</l>
+          </sp>
+          <sp who="#wohlhaldt #kaylinger">
+            <speaker>Wohlhaldt u. Kaylinger.</speaker>
+            <l>Sprich, was ist gescheh'n?</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner</speaker>
+            <stage>im tiefsten Schmerz.</stage>
+            <l>Röschen! –</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>auf Wagner stürzend.</stage>
+            <l>Ha! was werd' ich hören!</l>
+          </sp>
+          <sp who="#wagner">
+            <speaker>Wagner.</speaker>
+            <lg>
+              <l>Verzweifelt eilte sie von hinnen,</l>
+              <l>Bald sah'n wir sie den Strom gewinnen,</l>
+              <l>Nicht war es mehr zu wehren!</l>
+              <l>Ein Augenblick – sie sprang hinab!</l>
+              <l>Und fand in kühler Fluth – ihr Grab!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde">
+            <speaker>Kunigunde</speaker>
+            <stage>die Hände ringend.</stage>
+            <lg>
+              <l>Wohl ihr! Läg' ich bei der Guten,</l>
+              <l>In des Stromes kühlen Fluthen!</l>
+              <l>Doch, was hält mich länger hier,</l>
+              <l>Glückliche, ich folge dir!</l>
+            </lg>
+          </sp>
+          <sp who="#wohlhaldt #kaylinger">
+            <speaker>Wohlhaldt und Kaylinger</speaker>
+            <stage>zu Faust.</stage>
+            <l>Weh! du hast ihr Glück vernichtet!</l>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>in Aufregung.</stage>
+            <lg>
+              <l>Hölle, treibst du solches Spiel!</l>
+              <l>Daß ich je dir konnte glauben! –</l>
+              <l>So die Einz'ge mir zu rauben!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephisto</speaker>
+            <stage>zu Faust.</stage>
+            <l>Die Stunde schlug! Du bist gerichtet!</l>
+          </sp>
+          <pb n="60"/>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>wild.</stage>
+            <lg>
+              <l>Satan! Nein! Das war zu viel!</l>
+              <l>Dieses muß mein Bündniß lösen,</l>
+              <l>Das ich, Teufel, mit dir schloß.</l>
+              <l>Solch ein Opfer mir entrissen</l>
+              <l>Reißt mich aus der Hölle Schoß.</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>verächtlich.</stage>
+            <lg>
+              <l>Alles ward dir frei gegeben,</l>
+              <l>Was erzeugt das Erdenleben:</l>
+              <l>Schönheit, Reichthum, Kraft und Macht</l>
+              <l>Hat die Hölle dir gebracht.</l>
+              <l>Nun ist um des Bundes Zeit!</l>
+              <l>Sie verlangt ihr Opfer heut.</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde #wohlhaldt #wagner #kaylinger">
+            <speaker>Kunigunde, Wohlhaldt, Wagner, Kay</speaker>
+            <stage>erbebend.</stage>
+            <lg>
+              <l>Muß sich so das Räthsel lösen?</l>
+              <l>Wie? Gemeinschaft mit dem Bösen?</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>ebenso.</stage>
+            <lg>
+              <l>Ha, ist's Wahrheit, was er spricht?</l>
+              <l>Nein, hier lügt die Hölle nicht!</l>
+            </lg>
+          </sp>
+          <sp who="#kunigunde #wohlhaldt #wagner #kaylinger">
+            <speaker>Kunigunde, Wohlhaldt, Wagner, Kaylinger.</speaker>
+            <lg>
+              <l>Ha, schändlich sind wir belogen!</l>
+              <l>Ha, schrecklich sind wir betrogen!</l>
+              <l>Hinweg vom Verruchten!</l>
+              <l>Verlaßt den Verfluchten,</l>
+              <l>Der Hölle verworfenen Knecht!</l>
+              <l>Ihr werde ihr fürchterlich Recht!</l>
+            </lg>
+            <stage>Alle ab</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>keck sich brüstend.</stage>
+            <lg>
+              <l>Doch mein Wille ist mein Schutz!</l>
+              <l>Dir, der Hölle, biet' ich Trutz!</l>
+            </lg>
+            <stage>Auf Mephisto losgehend.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>die Hand gegen ihn streckend.</stage>
+            <lg>
+              <l>Du Wurm, zertreten schon in Koth,</l>
+              <l>Dein Dünkel ist der Hölle Spott!</l>
+            </lg>
+            <stage>Die Lichter auf dem Tische verlöschen.</stage>
+          </sp>
+        </div>
+        <pb n="61"/>
+        <div type="scene">
+          <head>Elfte Scene.</head>
+          <stage><emph>Faust</emph>. <emph>Mephistopheles</emph>.</stage>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>vernichtet zurückprallend.</stage>
+            <lg>
+              <l>Verlassen! Allein!</l>
+              <l>Weh mir! Fürchterlich</l>
+              <l>Rächt die Hölle sich!</l>
+              <l>Muß ich, muß ich ihr Opfer sein?</l>
+            </lg>
+            <stage>Steht wie vernichtet, Mephistopheles weidet sich an seiner Angst; Faust sich
+              aufraffend.</stage>
+            <lg>
+              <l>Auf! ich will rechten</l>
+              <l>Mit ihren Mächten,</l>
+              <l>Noch bin ich mein!</l>
+            </lg>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>höhnend.</stage>
+            <lg>
+              <l>Du, im stolzen Wahn,</l>
+              <l>Hast, ein Gott zu sein im Leben,</l>
+              <l>Dich der Hölle Macht ergeben;</l>
+              <l>Ihr gehörst du an!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust.</speaker>
+            <l>Gutes wirkt' ich, reiche Saaten – –</l>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles.</speaker>
+            <lg>
+              <l>Morde, Gräu'l und Frevelthaten,</l>
+              <l>Durch das Schwert, durch Flamm' und Fluth,</l>
+              <l>Hat verübt dein Uebermuth!</l>
+              <l>Frech der Menschheit Recht verhöhnt,</l>
+              <l>Aller Sinne Reiz gefröhnt!</l>
+            </lg>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>in Verzweiflung vorstürzend.</stage>
+            <lg>
+              <l>Sinnenleib, der mich belog,</l>
+              <l>Mich verführte, mich betrog,</l>
+              <l>Werd' vom eignen Geist gerichtet,</l>
+              <l>Durch dich selber sei vernichtet!</l>
+            </lg>
+            <stage>Hebt den Dolch, um sich zu durchbohren.</stage>
+          </sp>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>faßt ihn, der Dolch entfällt seiner Hand.</stage>
+            <l>Ha! nun ganz mein eigen.</l>
+            <stage>Hält ihn fest.</stage>
+          </sp>
+          <sp who="#faust">
+            <speaker>Faust</speaker>
+            <stage>sich vergebens sträubend.</stage>
+            <l>Weh! Verflucht! ich! – du! – die Hölle!</l>
+          </sp>
+          <pb n="62"/>
+          <sp who="#mephistopheles">
+            <speaker>Mephistopheles</speaker>
+            <stage>den Mantel von sich werfend, als Teufel.</stage>
+            <lg>
+              <l>Geister auf! zur Stelle!</l>
+              <l>Schafft uns Bahn!</l>
+              <l>Im lustigen Reigen</l>
+              <l>Wirbelt voran!</l>
+              <l>Hölle, frohlocke!</l>
+              <l>Wir nahen, wir nah'n!</l>
+            </lg>
+            <stage>Man hört den Sturm heulen und ein gewaltiger Donnerschlag zerspaltet die hintere
+              Wand. Hinter derselben öffnet sich ein Feuermeer, durch welches Mephistopheles mit
+              Faust zur Hölle fährt. Furien in Menge umgeben Beide.</stage>
+          </sp>
+          <sp who="#chor_der_geister">
+            <speaker>Chor der Geister.</speaker>
+            <lg>
+              <l>Die Zeit ist verronnen, dein Maß ist voll!</l>
+              <l>Der Hölle bezahlst du den Sündenzoll!</l>
+              <l>Im sausenden Reigen, wirbelnd voran,</l>
+              <l>Schaffen wir Bahn.</l>
+              <l>Hölle, frohlocke! Wir nahen, wir nah'n!</l>
+            </lg>
+          </sp>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

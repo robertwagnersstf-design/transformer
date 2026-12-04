@@ -37,16 +37,13 @@ Matrix&  FeedForward::forward(Matrix& input) {
 };
 
 Matrix&  FeedForward::backward(Matrix& gradient) {
-    this -> d_w.zero_init();
-    this -> d_bias.zero_init();
-
     if( this -> activate )
         this -> net.leaky_relu_backward(this -> d_net);
     else 
-        this -> net.value_init(1.f);
-
+        this -> d_net.value_init(1.f);
+  
     Matrix::ewmm(this -> d_net, gradient, this -> err);
-
+    
     this -> input.transpose();
     Matrix::gemm(this -> input,  this -> err, this -> d_w);
     this -> input.transpose();
@@ -54,7 +51,7 @@ Matrix&  FeedForward::backward(Matrix& gradient) {
     this -> w.transpose();
     Matrix::gemm(this -> err, this ->w, this -> d_error);
     this -> w.transpose();
-
+  
     this -> err.col_sums(this -> d_bias);
 
     return this -> d_error;

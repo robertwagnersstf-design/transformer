@@ -9,19 +9,20 @@
 #include "../linear_algebra/matrix.h"
 #include "../consts.h"
 #include <math.h> 
+#include <cmath>
 
 class Adam {
 public:
     Matrix d_w, m, v;
-    int t = 0;
+    int t = 1;
     float alpha = ALPHA;
-    
+    float min_alpha = .01*ALPHA;
+    static inline float lr = ALPHA;
+
     Adam(size_t r, size_t c);
-    void step();
+    Adam();
     void step(Matrix& d_w);
-    void step_local();
     void learn(Matrix& w);
-    void store(Matrix& d_w);
 };
 
 #endif

@@ -18,6 +18,8 @@
     }
  };
 
+ Matrix::Matrix() { };
+
  float& Matrix::operator()(size_t r, size_t c) {
     if( this -> transposed ) {
         return (*this -> data)[this -> stride * c + r + this -> offset ];
@@ -34,7 +36,7 @@
  
 const Matrix Matrix::operator *(const Matrix& m ) {
    if (this->cols != m.rows) {
-      throw std::runtime_error("Dimension mismatch!");
+      throw std::runtime_error("Dimension mismatch in *");
    }
 
    Matrix target(this -> rows, m.cols, false);
@@ -64,20 +66,22 @@ const Matrix Matrix::operator *(float k ) {
 
 const Matrix& Matrix::operator +=(const Matrix& m ) {
    if (this->cols != m.cols ) {
-      throw std::runtime_error("Dimension mismatch!");
+      throw std::runtime_error("Dimension mismatch in +=");
    }
   if (m.rows == 1 ) {
+      #pragma omp parallel for
       for(size_t i = 0; i < this -> rows; i++ ) {
          for(size_t j = 0; j < this -> cols; j++ ) {
             (*this)(i,j ) += m(0,j);
          }
       }
   } else if(m.rows == this -> rows ){
-   for(size_t i = 0; i < this -> rows; i++ ) {
-         for(size_t j = 0; j < this -> cols; j++ ) {
-            (*this)(i,j ) += m(i,j);
+      #pragma omp parallel for
+      for(size_t i = 0; i < this -> rows; i++ ) {
+            for(size_t j = 0; j < this -> cols; j++ ) {
+               (*this)(i,j ) += m(i,j);
+            }
          }
-      }
    } else {
       throw std::runtime_error("Dimension mismatch!");
    }
@@ -88,6 +92,7 @@ const Matrix& Matrix::operator -=(const Matrix& m ) {
    if (this->cols != m.cols  || this -> rows != m.rows ) {
       throw std::runtime_error("Dimension mismatch!");
    }
+  #pragma omp parallel for
   for(size_t i = 0; i < this -> rows; i++ ) {
       for(size_t j = 0; j < this -> cols; j++ ) {
          (*this)(i,j ) -= m(i,j);
@@ -195,6 +200,7 @@ void Matrix::value_init(float val) {
 }
 
  void Matrix::positional_encoding_init( ) {
+   #pragma omp parallel for
     for(size_t i = 0; i < this -> rows; i++ ) {
       for(size_t j = 0; j < this -> cols; j++ ) { 
          float x = 0.;
@@ -209,6 +215,7 @@ void Matrix::value_init(float val) {
  }
 
 void Matrix::activate_relu(Matrix& m) {
+   #pragma omp parallel for
    for(size_t i = 0; i < this -> rows; i++ ) {
       for(size_t j = 0; j < this -> cols; j++ ) { 
          float x = (*this)(i,j);
@@ -218,6 +225,7 @@ void Matrix::activate_relu(Matrix& m) {
  }
 
 void Matrix::leaky_relu_backward(Matrix& dX) {
+   #pragma omp parallel for
     for (size_t i = 0; i < this -> rows; ++i) {
         for (size_t j = 0; j < this -> cols; ++j) {
             float val = (*this)(i, j);
@@ -227,7 +235,6 @@ void Matrix::leaky_relu_backward(Matrix& dX) {
 }
 
 void Matrix::layer_norm( Matrix& m, Matrix & beta, Matrix & gamma, std::vector<float>& means, std::vector<float>& inv_devs) {
-   
     for (size_t i = 0; i < this -> rows; ++i) {
         // 1. Mittelwert (Mean) berechnen
         float mean = 0.0f;
@@ -255,28 +262,31 @@ void Matrix::layer_norm( Matrix& m, Matrix & beta, Matrix & gamma, std::vector<f
 };
 
 void Matrix::layer_norm_backward( Matrix& g, Matrix& m, std::vector<float>& means, std::vector<float>& inv_devs, Matrix & gamma) {
-   for(size_t i = 0; i < this -> rows; i++ ) {
+  // this = x_hat (vor gamma/beta)
+  for(size_t i = 0; i < this -> rows; i++ ) {
       float sum_mean = 0;
       float sum_std  = 0;
       for(size_t j = 0; j < this -> cols;  j++ ) {
-         sum_mean += g(i,j);
-         sum_std  += g(i,j) * (*this)(i,j);
+         float dxh = g(i,j) * gamma(0,j);
+         sum_mean += dxh;
+         sum_std  += dxh * (*this)(i,j);
       }
       for(size_t j = 0; j < this -> cols;  j++ ) {
-         m(i,j) = ( gamma(0,j) * inv_devs[i]/ this -> cols ) * (this -> cols * g(i,j) - sum_mean - (*this)(i,j) * sum_std);
+         float dxh = g(i,j) * gamma(0,j);
+         m(i,j) = ( inv_devs[i] / this -> cols ) * (this -> cols * dxh - sum_mean - (*this)(i,j) * sum_std);
       }
    }
 };
 
 void Matrix::ms_softmax(Matrix& m) {
-    for (size_t i = 0; i < this -> rows; ++i) {
+   for (size_t i = 0; i < this -> rows; ++i) {
         // 1. Mittelwert (Mean) berechnen
-        float max = 0.0f;
+        float max = (*this)(i, 0);
         for (size_t j = 0; j < this -> cols; ++j) {
             max = (*this)(i, j) > max ? (*this)(i, j) : max;
         }
         
-        float sum_exp = 0.0f;
+        float sum_exp = EPSILON;
         for (size_t j = 0; j < this -> cols; ++j) {
             float x = std::exp((*this)(i, j) - max);
             m(i, j) = x;
@@ -292,12 +302,12 @@ void Matrix::ms_softmax(Matrix& m) {
   void Matrix::ms_softmax() {
     for (size_t i = 0; i < this -> rows; ++i) {
         // 1. Mittelwert (Mean) berechnen
-        float max = 0.0f;
+        float max = (*this)(i, 0);
         for (size_t j = 0; j < this -> cols; ++j) {
             max = (*this)(i, j) > max ? (*this)(i, j) : max;
         }
         
-        float sum_exp = 0.0f;
+        float sum_exp = EPSILON;
         for (size_t j = 0; j < this -> cols; ++j) {
             float x = std::exp((*this)(i, j) - max);
             (*this)(i, j) = x;
@@ -367,6 +377,7 @@ float Matrix::squared_sum() {
    m.transposed = this -> transposed;
    m.offset     = this -> offset;
    m.stride     = this -> stride;
+   #pragma omp parallel for
    for(size_t i = 0; i < this -> rows; i++ ) {
       for(size_t j = 0; j < this -> cols; j++) {
          m(i,j) = (*this)(i,j);
@@ -388,11 +399,17 @@ float Matrix::squared_sum() {
       (*this)(row,j ) = value;
    }
  };
- 
+ void Matrix::reinit(size_t rows, size_t cols) {
+   this -> rows = rows;
+   this -> cols = cols;
+   this->data = std::make_shared<std::vector<float>>();
+   this -> data -> resize(rows * cols, 0.0f);
+ }
+
  void Matrix::print(std::string label) {
     std::cout << "--- " << label << " ---" << std::endl;
     // Festlegen: 2 Nachkommastellen, feste Breite von 10 Zeichen
-    std::cout << std::fixed << std::setprecision(9); 
+    std::cout << std::fixed << std::setprecision(11); 
     
     for (size_t i = 0; i < rows; ++i) {
         for (size_t j = 0; j < cols; ++j) {

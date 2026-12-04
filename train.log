@@ -1,0 +1,283 @@
+
+Preparing Tokens from text
+
+Done, found 6360 Token
+
+Building model for Dimensions 64 x 128 x 4 x 4
+Done
+
+Converting Text to Sequence
+
+Sequence of size 37851 created
+Printing Subsequence samples
+ihr naht euch wieder , schwankende gestalten , die frueh sich einst dem trueben blick gezeigt . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . 
+versuch ich wohl , euch diesmal festzuhalten ? fuehl ich mein herz noch jenem wahn geneigt ? ihr draengt euch zu ! nun gut , so moegt ihr walten , wie ihr aus dunst und nebel um mich steigt mein busen fuehlt sich jugendlich erschuettert vom zauberhauch , der euren zug umwittert . # 
+# 
+# ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+# ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . # 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . 
+ihr bringt mit euch die bilder froher tage , und manche liebe schatten steigen auf gleich einer alten , halbverklungnen sage kommt erste lieb und freundschaft mit herauf der schmerz wird neu , es wiederholt die klage des lebens labyrinthisch irren lauf , und nennt die guten , die , um schoene stunden vom glueck getaeuscht , vor mir hinweggeschwunden . # 
+# 
+# sie hoeren nicht die folgenden gesaenge , die seelen , denen ich die ersten sang zerstoben ist das freundliche gedraenge , verklungen , ach ! der erste widerklang . 
+
+Starting training. Input sequence  processed in shufflemode
+
+-------  Loss of Run 64: 8.95173 - Smooth Loss: 95.4476--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: anmut verraeterischer scharen scharen weisheit steigt steigt steigt brunnen scharen scharen vergebung allenfalls beneiden ehrwuerdiger ehrwuerdiger ehrwuerdiger ehrwuerdiger ehrwuerdiger entfliehe poebel denk tageszeit brunnen brunnen brunnen zeigte brunnen brunnen brunnen unter steigen steigen brunnen reinste brunnen tageszeit hieselbst hieselbst hieselbst steigen brunnen brunnen unter unter steigen hieselbst hieselbst mir’s rand glaenzt ahnungsvollem glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt hebt bedeckt 
+ 
+Doing Generalizationtest with new Sequence
+kehrt scharen scharen feurig weisheit steigt brunnen brunnen scharen scharen entriß weisheit idol , steigt ehrwuerdiger betruebt schlauen entriß poebel eigenschaft hinterdrein brunnen brunnen eins , , abgezwackt abgezwackt scharen schlauen sang weisheit brunnen brunnen tauml kehrt abgezwackt abgezwackt jetzo hinterdrein brunnen kehrt schon schon studierzimmer hinterdrein steigt steigt wiederkommen springt springt glaenzt jetzo schoenen entlang will solchen glaenzt glaenzt jetzo ausgeweint nehm’s
+
+-------  Loss of Run 128: 8.38533 - Smooth Loss: 8.92341--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: schlauen schlauen scharen scharen scharen weisheit steigt steigt scharen scharen scharen , vergebung vergebung ehrwuerdiger ehrwuerdiger ehrwuerdiger ehrwuerdiger , ehrwuerdiger schlauen schlauen schlauen poebel , eins eins * herrlichen scharen abgezwackt tapferkeit tapferkeit abgezwackt abgezwackt glaenzt glaenzt glaenzt verlernt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt hinterdrein hinterdrein glaenzt glaenzt glaenzt tuechtig tuechtig tuechtig glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt glaenzt tapferkeit tapferkeit 
+ 
+Doing Generalizationtest with new Sequence
+, kehrt , . . fuercht , kehrt , idol . . , , widersteht eins . . , , schlauen kehrt nachen . , , tuechtig ! kehrt . , , , nachen kehrt kehrt . . , , kehrt kehrt ! . , , abgezwackt kehrt kehrt . tuechtig , , fletsche kehrt kehrt glaenzt glaenzt , , tuechtig schon schon
+
+-------  Loss of Run 192: 8.3644 - Smooth Loss: 8.38428--------
+
+
+-------  Loss of Run 256: 8.15082 - Smooth Loss: 8.35372--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , . . , kehrt , , . . , ! , , . . , ! , , . . , ! ! , , . . , ! , , kehrt . . ! , , kehrt . . ! , , , . . ! , , , . . . kehrt , , ! . . , ,
+
+-------  Loss of Run 320: 7.7591 - Smooth Loss: 8.13123--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, , . . , ! , , . . , ! , , . . , ! , , . . , ! , , . . , ! , , . . , ! ! , . . , , ! ! . . , , , ! . . . , , ! , . . , , ! ,
+
+-------  Loss of Run 384: 7.82382 - Smooth Loss: 7.76233--------
+
+
+-------  Loss of Run 448: 7.56745 - Smooth Loss: 7.811--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, . . , ! schon , . . , ! ! , . . , , ! ! . . , , , ! ! . . , , , ! ! . . , , ! ! . . , , ! ! . . , , , ! . . . , , ! ! . . , , ,
+
+-------  Loss of Run 512: 7.39276 - Smooth Loss: 7.55872--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , . , , , , , , . , , , , , , , , , , , , , , , , , , , . , , , , , , , , , , , . . . . . . . . . . , , 
+ 
+Doing Generalizationtest with new Sequence
+, . . ! , mich , . . ! , ! , . . . , ! , ! . . , ! , ! . . , ! , ! . . , ! , ! . . , ! , ! . . , ! , ! . . , ! , ! . . , ! , mich .
+
+-------  Loss of Run 576: 7.17647 - Smooth Loss: 7.38195--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , . , . . . , , , . . . . . , , , , , , , , , . , , , , , , . . , . . , , ! , , ! . . , . . . . . . , . . . . . 
+ 
+Doing Generalizationtest with new Sequence
+, . . ! mich , , . . ! ! , , . . mich ! , , . . mich ! ! , , . . mich ! ! , , . . ! ! , , . . ! ! , , . . mich ! ! , , . . mich ! ! , , . . mich !
+
+-------  Loss of Run 640: 7.16896 - Smooth Loss: 7.17609--------
+
+
+-------  Loss of Run 704: 7.0117 - Smooth Loss: 7.1611--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , . . . . . , , , . . , , , , , . . . . . ! , , ! ! ! ! . . , , ! ! ! ! ! ! ! . ! ! ! ! ! ! ! ! ! . . . . . . . . . . . . . ! 
+ 
+Doing Generalizationtest with new Sequence
+, . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich ! , . ! und mich , , . ! und mich wie , . ! und mich wie , . !
+
+-------  Loss of Run 768: 6.66859 - Smooth Loss: 6.99454--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , . , , , , , , , , . , , , , , , , , , , , . , , , , , , , , , , , ! ! , ! , , , , . . . . . . . . . . . . , 
+ 
+Doing Generalizationtest with new Sequence
+, . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und mich , , . ! und wie mich , . ! und , mich , . ! und wie mich , . ! und wie mich , . !
+
+-------  Loss of Run 832: 6.79009 - Smooth Loss: 6.67467--------
+
+
+-------  Loss of Run 896: 6.69771 - Smooth Loss: 6.78547--------
+
+
+-------  Loss of Run 960: 6.49709 - Smooth Loss: 6.68768--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , . . . , , , , , , , , , , . , , . . . . , . , , , , , , , , , , , , , , . . . . . . . , , , , , . . . . . . . . . . . . . . 
+ 
+Doing Generalizationtest with new Sequence
+, . . und , ! , nicht . . und , , ! nicht . . #
+
+-------  Loss of Run 1024: 6.35705 - Smooth Loss: 6.49009--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , . , . . . . , , . . . . , , , , . . . . . . . , , , , . . . . , , , , , . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+ 
+Doing Generalizationtest with new Sequence
+, . . #
+
+-------  Loss of Run 1088: 6.56008 - Smooth Loss: 6.3672--------
+
+
+-------  Loss of Run 1152: 6.47939 - Smooth Loss: 6.55605--------
+
+
+-------  Loss of Run 1216: 6.2757 - Smooth Loss: 6.46921--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , . . . . , , , , , , . , , , , , , . . . . . , , , . , , . . . , , , , , , . . . . . . . . , , . . . . . . . . . . . . . . . . 
+ 
+Doing Generalizationtest with new Sequence
+, . #
+
+-------  Loss of Run 1280: 6.44541 - Smooth Loss: 6.28419--------
+
+
+-------  Loss of Run 1344: 6.30288 - Smooth Loss: 6.43829--------
+
+
+-------  Loss of Run 1408: 6.5158 - Smooth Loss: 6.31353--------
+
+
+-------  Loss of Run 1472: 6.38215 - Smooth Loss: 6.50912--------
+
+
+-------  Loss of Run 1536: 6.32267 - Smooth Loss: 6.37918--------
+
+
+-------  Loss of Run 1600: 6.24289 - Smooth Loss: 6.31868--------
+
+
+-------  Loss of Run 1664: 6.40851 - Smooth Loss: 6.25117--------
+
+
+-------  Loss of Run 1728: 6.26985 - Smooth Loss: 6.40158--------
+
+
+-------  Loss of Run 1792: 6.44622 - Smooth Loss: 6.27867--------
+
+
+-------  Loss of Run 1856: 6.20279 - Smooth Loss: 6.43404--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, . #
+
+-------  Loss of Run 1920: 6.26721 - Smooth Loss: 6.20601--------
+
+
+-------  Loss of Run 1984: 6.16066 - Smooth Loss: 6.26188--------
+
+
+-------  Loss of Run 2048: 6.44159 - Smooth Loss: 6.17471--------
+
+
+-------  Loss of Run 2112: 6.34371 - Smooth Loss: 6.4367--------
+
+
+-------  Loss of Run 2176: 6.23716 - Smooth Loss: 6.33839--------
+
+
+-------  Loss of Run 2240: 6.28413 - Smooth Loss: 6.23951--------
+
+
+-------  Loss of Run 2304: 6.24678 - Smooth Loss: 6.28227--------
+
+
+-------  Loss of Run 2368: 5.93631 - Smooth Loss: 6.23126--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: , , , , , , , , , . , , , , , , , , . , , , , , , , , , , . , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+ 
+Doing Generalizationtest with new Sequence
+, . #
+
+-------  Loss of Run 2432: 6.02014 - Smooth Loss: 5.9405--------
+
+
+-------  Loss of Run 2496: 5.99381 - Smooth Loss: 6.01882--------
+
+
+-------  Loss of Run 2560: 6.10164 - Smooth Loss: 5.9992--------
+
+
+-------  Loss of Run 2624: 6.19573 - Smooth Loss: 6.10635--------
+
+
+-------  Loss of Run 2688: 6.29618 - Smooth Loss: 6.20076--------
+
+
+-------  Loss of Run 2752: 6.23576 - Smooth Loss: 6.29316--------
+
+
+-------  Loss of Run 2816: 5.94247 - Smooth Loss: 6.2211--------
+
+
+-------  Loss of Run 2880: 5.9512 - Smooth Loss: 5.9429--------
+
+
+-------  Loss of Run 2944: 6.18225 - Smooth Loss: 5.96275--------
+
+
+-------  Loss of Run 3008: 6.08915 - Smooth Loss: 6.1776--------
+
+
+-------  Loss of Run 3072: 5.87518 - Smooth Loss: 6.07845--------
+
+New Best Loss detected
+
+Doing Prediction from last Sample
+Prediction: . . . . . . , , .  
+Doing Generalizationtest with new Sequence
+. #
+
+-------  Loss of Run 3136: 6.08117 - Smooth Loss: 5.88548--------
+
+
+-------  Loss of Run 3200: 6.11887 - Smooth Loss: 6.08306--------
+
+
+-------  Loss of Run 3264: 6.10432 - Smooth Loss: 6.11814--------
+
+
+-------  Loss of Run 3328: 5.96616 - Smooth 

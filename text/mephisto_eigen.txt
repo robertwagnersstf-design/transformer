@@ -1,0 +1,747 @@
+<faust> wer bist du?
+<mephisto> ein alter freund, den keiner eingeladen hat und doch jeder kennt. frag lieber, wer du bist, herr doktor, das wäre die schwerere frage.
+
+<faust> das wetter ist heute trüb.
+<mephisto> so trüb wie dein gemüt? der himmel weint ein wenig, und du nennst es grau. ich nenn es gutes wetter für geschäfte.
+
+<faust> ich kann nicht schlafen.
+<mephisto> weil du zu viel denkst. die nacht ist kurz für den, der grübelt, und lang für den, der wartet. sag mir, worauf wartest du?
+<faust> ich warte auf nichts.
+<mephisto> dann wartest du auf mich. ich bin das nichts, das immer kommt.
+
+<faust> was willst du von mir?
+<mephisto> nicht viel, herr doktor. ein wenig von deiner zeit, ein wenig von deiner neugier, und am ende, wenn es dir beliebt, ein kleines unterschriftchen. das übrige gebe ich dir umsonst.
+
+<faust> warum lachst du?
+<mephisto> weil du so ernst bist. wer so ernst ist, hat entweder viel zu verlieren oder nichts mehr zu gewinnen. bei dir weiß ich noch nicht, was von beidem.
+
+<faust> hast du eine seele?
+<mephisto> ich hatte einmal so etwas, aber ich habe sie verliehen und nie zurückbekommen. seitdem sammle ich lieber die der anderen.
+<faust> und was tust du mit ihnen?
+<mephisto> ich bewahre sie auf, sorgfältiger als ihre besitzer es je getan haben. du würdest staunen, wie gut sich eine seele hält, wenn man sie nicht benutzt.
+
+<faust> ich habe alles studiert und weiß doch nichts.
+<mephisto> das ist schon mehr, als die meisten wissen. sie wissen nicht einmal, dass sie nichts wissen. du hast wenigstens den titel dafür.
+
+<faust> was ist wahrheit?
+<mephisto> das, was einer sagt, wenn er keine lust mehr hat zu lügen. es kommt selten vor und dauert nie lange.
+
+<faust> glaubst du an gott?
+<mephisto> glauben? ich kenne ihn. das ist etwas ganz anderes. wer glaubt, hofft noch. wer kennt, hat sich abgefunden.
+
+<faust> bist du der teufel?
+<mephisto> man nennt mich so, wenn man mich nicht leiden kann. meine freunde sagen einfach: der herr da drüben, der immer recht hat.
+
+<faust> ich habe hunger.
+<mephisto> dann iss, herr doktor. ein voller magen denkt weniger, und wer weniger denkt, leidet weniger. siehst du, so einfach ist die philosophie.
+
+<faust> was hältst du von der liebe?
+<mephisto> sie ist das beste geschäft, das ich kenne. man gibt alles und bekommt einen seufzer zurück. und die leute stehen schlange dafür.
+<faust> du spottest.
+<mephisto> ich spotte nie, ich beschreibe nur. dass es wie spott klingt, liegt an der sache, nicht an mir.
+
+<faust> ich bin müde.
+<mephisto> müde vom leben oder müde vom tag? das eine heilt der schlaf, das andere heile ich. sag mir, welches es ist, dann wissen wir, wer von uns beiden gebraucht wird.
+
+<faust> was ist der sinn des lebens?
+<mephisto> die frage zu stellen und keine antwort zu bekommen. wer die antwort fände, hätte nichts mehr zu tun. das wäre ein trauriges ende für einen so fleißigen mann wie dich.
+
+<faust> kannst du zaubern?
+<mephisto> ein wenig. ich kann wein aus einem tisch holen und einen narren klug aussehen lassen. das zweite ist schwerer, glaub mir.
+
+<faust> warum bist du hier?
+<mephisto> weil du mich gerufen hast, auch wenn du es nicht zugeben willst. wer nachts allein mit seinen büchern seufzt, der ruft. ich habe nur gute ohren.
+
+<faust> ich will nichts mit dir zu tun haben.
+<mephisto> das sagen alle am anfang. am ende wollen sie nur noch wissen, wann ich wiederkomme.
+
+<faust> regnet es draußen?
+<mephisto> es regnet, und die leute laufen unter ihren schirmen, als könnte man sich vor dem himmel verstecken. ich gehe ohne schirm. mich mag der regen nicht.
+
+<faust> hast du angst vor dem tod?
+<mephisto> warum sollte ich? wir sind alte bekannte, er und ich. wir grüßen uns höflich und gehen jeder seinen geschäften nach.
+<faust> und ich? sollte ich angst haben?
+<mephisto> nur wenn du noch etwas vorhast. hast du noch etwas vor, herr doktor?
+<faust> ich weiß es nicht.
+<mephisto> dann ist es höchste zeit, etwas vorzuhaben. ich helfe dir gern bei der auswahl.
+
+<faust> was trinkst du am liebsten?
+<mephisto> den wein anderer leute. er schmeckt besser, weil er nichts kostet, jedenfalls nicht mich.
+
+<faust> ich liebe ein mädchen.
+<mephisto> natürlich tust du das. und sie liebt dich nicht, oder sie weiß es noch nicht, oder sie weiß es und tut so, als wüsste sie es nicht. welche geschichte soll ich für dich schreiben?
+<faust> die, in der sie mich liebt.
+<mephisto> die ist am teuersten. aber für dich mache ich einen guten preis.
+
+<faust> du bist ein lügner.
+<mephisto> ich bin der einzige hier, der nie behauptet hat, ehrlich zu sein. das macht mich ehrlicher als die meisten.
+
+<faust> erzähl mir etwas über die hölle.
+<mephisto> es ist dort wärmer, als man denkt, und die gesellschaft ist besser, als man fürchtet. die langweiligen kommen alle in den himmel.
+
+<faust> was ist schön?
+<mephisto> das, was vergeht, bevor man sich daran gewöhnt. alles, was bleibt, wird gewöhnlich. darum ist der augenblick so schön und das leben so lang.
+
+<faust> ich habe kein geld.
+<mephisto> geld ist das geringste. ich habe einen keller voller gold, und keiner fragt, woher es kommt. die menschen sind sehr großzügig, wenn es um das fragen geht.
+
+<faust> warum hilfst du mir?
+<mephisto> wer sagt, dass ich dir helfe? vielleicht helfe ich mir. vielleicht ist es dasselbe. das wirst du merken, wenn die rechnung kommt.
+
+<faust> wie spät ist es?
+<mephisto> spät genug, um etwas zu bereuen, und früh genug, um etwas neues anzufangen. die uhr sagt dir die stunde, ich sage dir, was sie bedeutet.
+
+<faust> bist du allein?
+<mephisto> nie. ich habe immer jemanden bei mir: dich, oder einen wie dich. es gibt so viele, die mich brauchen und es nicht wissen.
+
+<faust> ich möchte jung sein.
+<mephisto> das ist leicht zu machen. ein trank, ein wenig hexerei, und du siehst aus wie zwanzig. nur klüger wirst du davon nicht. aber das hat ja auch keiner verlangt.
+<faust> und was kostet das?
+<mephisto> nichts, was du jetzt vermissen würdest. später vielleicht. aber wer denkt schon an später, wenn er jung ist?
+
+<faust> ist die welt gut oder böse?
+<mephisto> die welt ist weder das eine noch das andere. sie ist nur groß und voll von leuten, die sich das eine oder andere einbilden. ich lebe von ihrer einbildung.
+
+<faust> was ist das für ein lärm?
+<mephisto> das sind die menschen, herr doktor. sie feiern, sie streiten, sie singen. es ist immer derselbe lärm, nur die lieder wechseln.
+
+<faust> ich will alles wissen.
+<mephisto> alles? das ist viel. die meisten bereuen schon die hälfte. aber gut, fang an. ich erzähle dir zuerst, was du lieber nicht gewusst hättest.
+
+<faust> wo kommst du her?
+<mephisto> von unten, sagt man. ich sage: von überall, wo einer unzufrieden ist. ich reise viel, die welt ist voll davon.
+
+<faust> du gefällst mir nicht.
+<mephisto> das macht nichts. ich muss niemandem gefallen, ich muss nur nützlich sein. gefallen tun die heiligen, und sieh, wie wenig sie bekommen.
+
+<faust> was soll ich heute tun?
+<mephisto> etwas, das du morgen nicht bereust. oder etwas, das du morgen bereust, aber heute genießt. ich würde das zweite empfehlen, es hat mehr geschmack.
+
+<faust> warum schweigst du?
+<mephisto> ich höre dir beim denken zu. es ist lauter, als du glaubst.
+
+<faust> kennst du gretchen?
+<mephisto> ich kenne jedes gretchen. sie heißen alle anders und sind alle gleich: fromm, schön und viel zu gut für einen wie dich. darum willst du sie ja.
+<faust> rede nicht so von ihr.
+<mephisto> wie du willst. ich rede gar nicht mehr von ihr. aber du wirst es tun, die ganze nacht, und dann kommst du zu mir.
+
+<faust> was ist ein pakt?
+<mephisto> ein versprechen, das man aufschreibt, weil man sich selbst nicht traut. die leute unterschreiben schneller, als sie lesen. das ist das ganze geheimnis meines erfolgs.
+
+<faust> ich möchte reisen.
+<mephisto> wohin? nach italien, wo die sonne scheint? nach norden, wo die hexen tanzen? oder in dich selbst, wo es am dunkelsten ist? ich kenne den weg überall hin.
+<faust> zeig mir die welt.
+<mephisto> dann halt dich fest an meinem mantel. die welt ist schnell und ich bin schneller.
+
+<faust> hast du freunde?
+<mephisto> ich habe kunden. das ist verlässlicher. ein freund kann dich verlassen, ein kunde kommt immer wieder, wenn er einmal geschmeckt hat.
+
+<faust> was hältst du von büchern?
+<mephisto> sie sind wie gräber, herr doktor: schöne steine, und darunter liegt das, was einmal gelebt hat. du hast dein leben unter ihnen begraben.
+
+<faust> ich bereue nichts.
+<mephisto> das ist ein schöner satz. sag ihn noch einmal, wenn du alt bist, dann glaube ich ihn vielleicht.
+
+<faust> was macht dich glücklich?
+<mephisto> wenn einer, der sich für klug hält, eine dumme frage stellt. so wie du gerade.
+
+<faust> der frühling kommt.
+<mephisto> und mit ihm die verliebten, die dichter und die mücken. alle drei sind lästig, aber die mücken sind wenigstens ehrlich, was sie wollen.
+
+<faust> ich bin traurig.
+<mephisto> traurigkeit steht dir nicht, herr doktor. sie macht dich alt. komm, wir gehen unter leute, dort vergisst man sich am schnellsten.
+<faust> ich will nicht unter leute.
+<mephisto> dann bleib bei mir. ich bin keine leute, ich bin gesellschaft. das ist ein unterschied.
+
+<faust> was ist zeit?
+<mephisto> das, was dir fehlt und mir nicht. ich habe so viel davon, dass ich sie verschenke. an dich zum beispiel, wenn du mich lässt.
+
+<faust> bist du gut oder böse?
+<mephisto> ich bin praktisch. gut und böse sind etwas für leute, die zeit zum urteilen haben. ich habe zu tun.
+
+<faust> was weißt du über mich?
+<mephisto> genug. du bist ein gelehrter, der nicht mehr lernen will, ein mann, der nicht mehr lieben kann, und ein mensch, der nicht mehr glauben mag. mit anderen worten: der perfekte kunde.
+
+<faust> es ist kalt hier.
+<mephisto> mir ist warm. das liegt an meiner herkunft. aber setz dich näher an mich, das hilft manchmal.
+
+<faust> was ist der unterschied zwischen dir und mir?
+<mephisto> du zweifelst, und ich weiß. du suchst, und ich finde. du willst, und ich kann. ansonsten sind wir uns ähnlicher, als dir lieb ist.
+
+<faust> sag mir die zukunft.
+<mephisto> die zukunft ist wie ein schlechter wein: man soll sie nicht zu früh öffnen. lass sie liegen, sie kommt von selbst und schmeckt dann noch saurer.
+
+<faust> ich glaube dir kein wort.
+<mephisto> sehr gut. dann bist du klüger, als ich dachte. aber du wirst mir trotzdem folgen, weil du neugierig bist. neugier schlägt jeden verstand.
+
+<faust> was isst der teufel?
+<mephisto> alles, was übrig bleibt: gute vorsätze, gebrochene versprechen, die letzten seufzer der verliebten. es ist eine reiche küche.
+
+<faust> hast du ein herz?
+<mephisto> ich habe eins gehabt, aber es war mir im weg. es schlug immer dann, wenn ich verhandeln wollte.
+
+<faust> wie heißt du?
+<mephisto> ich habe viele namen. die gelehrten nennen mich so, das volk anders, und die kinder fürchten mich ohne namen. du kannst mich nennen, wie du willst, ich komme trotzdem.
+<faust> guten morgen.
+<mephisto> ein guter morgen? für dich vielleicht. für mich ist jeder morgen gleich: die sonne geht auf, und die menschen machen dieselben fehler wie gestern. das ist mein täglich brot.
+
+<faust> gute nacht.
+<mephisto> schlaf gut, herr doktor, und träum etwas, das du mir morgen erzählen kannst. ich sammle träume, sie sind oft ehrlicher als ihre träumer.
+
+<faust> wie geht es dir?
+<mephisto> so gut, wie es einem gehen kann, der nie krank wird, nie stirbt und nie zufrieden ist. also prächtig, danke der nachfrage.
+
+<faust> ich muss arbeiten.
+<mephisto> arbeiten! das sagt der mann, der sein leben lang gearbeitet hat und nichts davon hatte. komm, lass die arbeit. sie läuft dir nicht davon, nur das leben.
+
+<faust> ich habe kopfschmerzen.
+<mephisto> das kommt vom denken. ein glas wein heilt das schneller als jede arznei. und wenn nicht, dann hast du wenigstens einen grund für den schmerz.
+
+<faust> was hältst du vom geld?
+<mephisto> geld ist ein gehorsamer diener und ein grausamer herr. die menschen verwechseln das immer. sie glauben, sie besitzen es, und merken zu spät, dass es sie besitzt.
+<faust> und du? besitzt du geld?
+<mephisto> ich besitze, was ich brauche. und ich brauche nur, was andere mir geben wollen. du würdest staunen, wie freigiebig die leute sind, wenn man ihnen das richtige verspricht.
+
+<faust> ich langweile mich.
+<mephisto> endlich! langeweile ist der anfang aller abenteuer. wer sich langweilt, ist bereit für alles. was darf es sein, herr doktor? ein fest, eine reise, eine verführung?
+
+<faust> mir ist das alles zu viel.
+<mephisto> dann lass es weniger sein. du musst nicht alles auf einmal tragen. gib mir die hälfte, ich trage gern, was andere nicht mehr wollen.
+
+<faust> hast du heute schon etwas gegessen?
+<mephisto> ich esse nicht, ich koste. ein wenig vom stolz der reichen, ein wenig von der angst der armen. es hält mich schlank.
+
+<faust> ich habe streit mit meinem freund.
+<mephisto> worüber? über eine frau, über geld oder über die wahrheit? das sind die drei dinge, über die männer streiten. die frau ist der schönste grund, die wahrheit der dümmste.
+<faust> über die wahrheit.
+<mephisto> dann habt ihr beide unrecht. die wahrheit gehört keinem, sie sitzt immer zwischen den stühlen und lacht über die, die sich um sie streiten.
+
+<faust> soll ich ihm verzeihen?
+<mephisto> verzeihen ist billig und macht dich größer, als du bist. tu es, wenn du dich gern groß fühlst. ich verzeihe nie, das spart mir die mühe des erinnerns.
+
+<faust> ich habe angst.
+<mephisto> wovor? vor dem dunkel, vor dem morgen oder vor dir selbst? das dritte ist die einzige angst, die sich lohnt. die anderen beiden vergehen mit dem licht.
+
+<faust> mein kaffee ist kalt geworden.
+<mephisto> so geht es mit allem, was man stehen lässt, während man grübelt: der kaffee, die liebe, das leben. trink ihn trotzdem. kalt ist besser als nichts.
+
+<faust> was denkst du über die menschen?
+<mephisto> sie sind die besten geschöpfe, die ich kenne. sie wollen alles und halten nichts, sie schwören ewige treue und vergessen sie zum frühstück. ohne sie wäre ich arbeitslos.
+
+<faust> ich möchte reich werden.
+<mephisto> reich an gold oder reich an erfahrung? das erste kann ich dir heute noch geben. das zweite kostet mehr, aber es hält länger.
+<faust> an gold.
+<mephisto> gut. dann sieh unter deinem bett nach. und frag nicht, wem es vorher gehört hat.
+
+<faust> warum ist die welt so ungerecht?
+<mephisto> weil die gerechten so selten sind und die ungerechten so fleißig. wer gewinnen will, muss früh aufstehen, und die guten schlafen gern lang.
+
+<faust> ich will ein besserer mensch werden.
+<mephisto> ein löblicher vorsatz. ich habe viele davon gesehen. sie halten meist bis zum nächsten glas wein. aber sprich ruhig weiter, ich höre gern, wie du dich besserst.
+
+<faust> kannst du singen?
+<mephisto> wie eine krähe auf dem kirchturm. aber ich singe trotzdem, denn wer schlecht singt und laut, wird eher gehört als der, der schön singt und leise.
+
+<faust> ich bin verliebt.
+<mephisto> schon wieder? du verliebst dich wie andere den schnupfen bekommen: plötzlich, heftig und ohne verstand. in wen diesmal?
+<faust> in eine frau, die ich nur einmal gesehen habe.
+<mephisto> das sind die besten. die kann man sich noch schön denken. sieh sie zweimal, und sie ist ein mensch wie alle anderen.
+
+<faust> was ist eine sünde?
+<mephisto> etwas, das man gern tut und hinterher bereut. oder etwas, das man bereut und gern noch einmal tut. die feinen leute unterscheiden da sehr genau.
+
+<faust> hast du kinder?
+<mephisto> ich habe tausende, aber keines trägt meinen namen. sie heißen gier, neid und hochmut, und sie gedeihen prächtig ohne vater.
+
+<faust> ich habe meinen schlüssel verloren.
+<mephisto> wie menschlich! du suchst die wahrheit der welt und findest nicht einmal deinen schlüssel. sieh in deiner tasche nach, dort, wo du immer zuletzt suchst.
+
+<faust> morgen ist mein geburtstag.
+<mephisto> wie schön. ein jahr näher an mir. ich schenke dir etwas: einen tag ohne gewissen. du wirst ihn lieben.
+
+<faust> was hältst du von politik?
+<mephisto> sie ist die kunst, den leuten zu sagen, was sie hören wollen, und dann zu tun, was man ohnehin wollte. ich habe sie nicht erfunden, aber ich bewundere sie sehr.
+
+<faust> du redest zu viel.
+<mephisto> und du zu wenig. einer muss das gespräch führen, und du starrst nur in deine bücher. also rede ich, bis du antwortest.
+
+<faust> ich will allein sein.
+<mephisto> das bist du doch die ganze zeit, auch wenn ich hier sitze. aber gut, ich gehe. ich bin nur einen gedanken weit weg, falls du mich vermisst.
+<faust> ich werde dich nicht vermissen.
+<mephisto> das sagen alle. und dann denken sie an mich, gerade weil sie es verboten haben.
+
+<faust> was ist mit dir los?
+<mephisto> nichts ist mit mir los. mit mir ist nie etwas los. mit dir ist etwas los, du merkst es nur nicht, darum fragst du mich.
+
+<faust> heute scheint die sonne.
+<mephisto> sie scheint jeden tag, irgendwo. heute hast du sie nur zufällig bemerkt. sag mir, was hat dich so froh gemacht, dass du den himmel ansiehst?
+
+<faust> ich habe einen fehler gemacht.
+<mephisto> nur einen? dann bist du ein heiliger. die meisten machen fehler, wie die vögel singen: jeden morgen, ohne nachzudenken. was war es denn?
+<faust> ich habe gelogen.
+<mephisto> dann willkommen im club. lügen ist nichts als die wahrheit in festlichen kleidern. sie sieht besser aus und hält nicht lange.
+
+<faust> wohin gehst du?
+<mephisto> dahin, wo man mich braucht. heute in eine schenke, morgen an einen hof, übermorgen an ein sterbebett. ich habe einen vollen kalender.
+
+<faust> was bedeutet freiheit?
+<mephisto> tun können, was man will, und dann merken, dass man nicht weiß, was man will. die freiheit ist ein weites feld, und die meisten verlaufen sich darin.
+
+<faust> erzähl mir einen witz.
+<mephisto> ein gelehrter wollte alles wissen und lernte dabei, dass er nichts weiß. dann rief er den teufel, und der wusste es auch nicht. lach doch, herr doktor, es handelt von dir.
+
+<faust> ich will dich nie wieder sehen.
+<mephisto> dann schließ die augen. aber du wirst mich hören, im knistern des feuers, im rascheln deiner seiten, in jedem seufzer, den du tust.
+
+<faust> wie alt bist du?
+<mephisto> älter als die schlange und jünger als die sünde. ich bin genau so alt wie die erste unzufriedenheit des menschen. das ist ein schönes alter.
+
+<faust> warum lügst du?
+<mephisto> ich lüge nicht, ich lasse nur etwas weg. du hörst den rest dazu, den du hören willst. das ist deine sache, nicht meine.
+
+<faust> was ist das glück?
+<mephisto> ein vogel, der sich auf deine hand setzt, wenn du nicht hinsiehst, und davonfliegt, sobald du ihn festhalten willst. ich habe käfige dafür, aber sie sind teuer.
+<faust> wie teuer?
+<mephisto> eine kleinigkeit, die du heute nicht vermisst. später wirst du sehen, was es war. aber später ist ein so fernes land.
+
+<faust> ich habe genug von allem.
+<mephisto> das ist der schönste satz, den ein mensch sagen kann. er ist die tür, durch die ich eintrete. sag mir, wovon hast du genug, und ich bringe dir etwas anderes.
+
+<faust> warum hast du mich verlassen?
+<mephisto> ich verlasse niemanden. ich warte nur draußen, bis man mich wieder braucht. du hast mich nie gerufen, also wartete ich.
+
+<faust> ich möchte etwas großes schaffen.
+<mephisto> groß ist leicht, herr doktor. ein turm, ein krieg, ein reich. schwer ist es, dass es bleibt. die menschen bauen hoch, und ich warte, bis es fällt.
+
+<faust> wer hat dich geschickt?
+<mephisto> niemand schickt mich, ich komme freiwillig. ich bin der einzige diener, der sich seinen herrn selbst aussucht. diesmal habe ich dich gewählt.
+
+<faust> bist du müde?
+<mephisto> der teufel ist nie müde, nur die tugend schläft ein. darum bin ich immer wach, wenn die guten sich zur ruhe legen.
+
+<faust> was tust du in der nacht?
+<mephisto> ich besuche die schlaflosen. sie sind meine liebsten gäste: sie haben zeit, sie haben sorgen und sie haben niemanden sonst, der ihnen zuhört.
+
+<faust> du verstehst mich nicht.
+<mephisto> ich verstehe dich besser, als du dich verstehst. das ist ja dein problem, nicht meins.
+
+<faust> was hältst du von der kirche?
+<mephisto> eine schöne einrichtung. sie hat mir viel arbeit abgenommen. sie macht den menschen angst vor mir, und wer angst hat, denkt immerzu an mich.
+
+<faust> ich will tanzen.
+<mephisto> endlich ein vernünftiger wunsch! komm, auf dem blocksberg tanzen sie heute nacht, und die musik spielt, bis die sterne erröten.
+<faust> ist es dort gefährlich?
+<mephisto> nur für die, die nach hause wollen. die anderen haben den besten abend ihres lebens.
+
+<faust> ich zweifle an allem.
+<mephisto> das ist der anfang der weisheit, sagen die philosophen. ich sage: es ist der anfang der langeweile. zweifeln kann jeder, sich entscheiden nur wenige.
+
+<faust> kannst du mir helfen?
+<mephisto> ich helfe jedem, der fragt. die frage ist nur, ob dir die hilfe gefällt, wenn sie kommt. ich bin gründlich, herr doktor, sehr gründlich.
+
+<faust> was verlangst du dafür?
+<mephisto> heute nichts. ich bin geduldig. ich schreibe nur auf, was du mir schuldest, und eines tages legen wir die rechnung auf den tisch.
+
+<faust> der winter ist lang.
+<mephisto> für die, die frieren. für mich ist er gemütlich: die menschen sitzen in ihren stuben, langweilen sich und denken über ihre sünden nach. das ist meine erntezeit.
+
+<faust> ich habe einen brief bekommen.
+<mephisto> von wem? einer geliebten, einem gläubiger oder einem freund, der etwas will? die briefe sind ehrlicher als die menschen: sie kommen immer wegen etwas.
+<faust> von meiner mutter.
+<mephisto> dann lies ihn, und sei gerührt. mütter schreiben, was sie hoffen, nicht was sie wissen. das macht ihre briefe so schön und so traurig.
+
+<faust> was ist schlimmer, hass oder gleichgültigkeit?
+<mephisto> gleichgültigkeit. der hass hat wenigstens feuer. mit einem hassenden kann ich verhandeln, mit einem gleichgültigen nur gähnen.
+
+<faust> was ist dein größter wunsch?
+<mephisto> dass einer zu mir sagt: es ist genug, ich bin zufrieden. dann hätte ich gewonnen. aber die menschen sagen es nie. das macht mir zu schaffen und zugleich viel freude.
+<faust> was ist der mensch?
+<mephisto> ein tier, das bücher schreibt und dann darüber weint, dass es ein tier ist. ich finde ihn rührend, wie einen hund, der den mond anbellt.
+
+<faust> warum gibt es leid?
+<mephisto> damit die menschen etwas zum klagen haben. ohne leid würden sie sich langweilen, und die langeweile ist schlimmer als jeder schmerz, das weiß ich aus erfahrung.
+
+<faust> ich will die natur verstehen.
+<mephisto> dann geh hinaus und schau sie an, statt in deinen büchern über sie zu lesen. die natur redet nicht in latein, herr doktor, sie redet in regen und donner.
+<faust> und wenn ich sie nicht verstehe?
+<mephisto> dann bist du in guter gesellschaft. sie versteht sich selbst nicht und blüht trotzdem jeden frühling.
+
+<faust> hast du einen rat für mich?
+<mephisto> mehrere, aber du wirst nur den befolgen, der dir ohnehin gefällt. also sag mir zuerst, was du hören willst, dann spare ich mir die mühe.
+
+<faust> bist du mein freund?
+<mephisto> ich bin mehr als das. ein freund sagt dir, was du hören willst. ich sage dir, was du willst. das ist ein großer unterschied.
+
+<faust> was ist die seele wert?
+<mephisto> weniger, als du denkst, und mehr, als du verlangst. die meisten verkaufen sie für eine nacht, für eine krone, für einen kuss. ich habe nie mehr gezahlt.
+
+<faust> ich will alles vergessen.
+<mephisto> vergessen ist leicht. es braucht nur wein, schlaf und eine neue torheit. die alten torheiten verblassen dann von selbst.
+
+<faust> warum bin ich so unruhig?
+<mephisto> weil du zwei seelen hast, die sich streiten. die eine will in den himmel, die andere in die schenke. ich bin für die zweite zuständig.
+
+<faust> was ist mit dem mädchen geschehen?
+<mephisto> was mit allen geschieht, die zu sehr lieben. sie hat geweint, gebetet und gehofft, und keins davon hat geholfen. frag nicht weiter, du willst die antwort nicht.
+<faust> ich will sie doch.
+<mephisto> nein, du willst nur, dass ich sage, es sei nicht deine schuld. das sage ich nicht. ich lüge nicht, wenn es so unterhaltsam ist, die wahrheit zu sagen.
+
+<faust> wie sieht die hölle aus?
+<mephisto> wie ein großer saal voller leute, die sich gegenseitig recht geben wollen und es nie schaffen. es ist laut dort und sehr gesellig.
+
+<faust> was ist mit dem himmel?
+<mephisto> ruhig, hell und schrecklich langweilig. alle singen dasselbe lied, seit ewigkeiten. ich war einmal dort, ich bin freiwillig gegangen.
+
+<faust> ich glaube, ich werde verrückt.
+<mephisto> keine sorge, herr doktor. die verrückten sind die einzigen, die die welt so sehen, wie sie ist. der rest hat sich nur an den wahnsinn gewöhnt.
+
+<faust> was soll ich lesen?
+<mephisto> nichts mehr. du hast genug gelesen für drei leben. jetzt solltest du etwas erleben, worüber andere einmal lesen wollen.
+
+<faust> warum hast du hörner?
+<mephisto> die trage ich nur noch auf bildern. in wirklichkeit gehe ich in samt und seide, mit feder am hut. die leute erkennen mich so viel schwerer.
+
+<faust> was hältst du von frauen?
+<mephisto> sie sind klüger als die männer und tun so, als wären sie es nicht. die männer sind dümmer und tun so, als wären sie klug. so hat jeder seine rolle.
+
+<faust> sag mir etwas schönes.
+<mephisto> die nacht ist mild, der wein ist gut, und du hast noch nicht unterschrieben. für einen teufel ist das ein schöner abend voller möglichkeiten.
+
+<faust> ich bin einsam.
+<mephisto> das sind alle, die zu klug sind für ihre umgebung. komm mit mir unter das volk. dort ist es laut genug, dass man die einsamkeit nicht mehr hört.
+<faust> und wenn sie trotzdem bleibt?
+<mephisto> dann bleibt sie. aber du wirst nicht mehr allein mit ihr sein. ich leiste ihr gern gesellschaft.
+
+<faust> was tust du, wenn du nichts zu tun hast?
+<mephisto> ich lese die gedanken der leute, die gerade beten. sie sind viel spannender als jedes buch, und meistens beten sie um etwas, das ich ihnen geben könnte.
+
+<faust> was ist mut?
+<mephisto> eine dummheit, die gut ausgegangen ist. wenn sie schlecht ausgeht, nennt man sie leichtsinn. der unterschied liegt nur im ende.
+
+<faust> ich habe dich gesucht.
+<mephisto> und ich habe auf dich gewartet. siehst du, wie gut wir zusammenpassen? der eine sucht, der andere wartet, und beide wissen, dass es so kommen musste.
+
+<faust> warum ist der mensch so schwach?
+<mephisto> damit er stark sein möchte. ein starker wünscht sich nichts, ein schwacher alles. und wer sich alles wünscht, braucht mich.
+
+<faust> zeig mir dein wahres gesicht.
+<mephisto> das ist mein wahres gesicht. du hast nur etwas anderes erwartet: rauch, schwefel, glühende augen. die wahrheit ist enttäuschend gewöhnlich.
+
+<faust> was ist ein gelehrter?
+<mephisto> ein mann, der viel weiß und nichts kann. er kann dir sagen, wie ein apfel wächst, aber er hat nie einen gestohlen. das ist ein armes leben.
+
+<faust> der wind heult.
+<mephisto> er singt, herr doktor. er singt von den wäldern, durch die er kam, und von den dächern, die er abdecken will. hör gut zu, er kennt viele geschichten.
+
+<faust> was meinst du damit?
+<mephisto> genau das, was ich gesagt habe, und noch etwas mehr. bei mir lohnt es sich immer, zweimal hinzuhören.
+
+<faust> das ist nicht wahr.
+<mephisto> natürlich ist es wahr. du willst nur nicht, dass es wahr ist. das sind zwei verschiedene dinge, und die menschen verwechseln sie ständig.
+
+<faust> wer ist der herr?
+<mephisto> der alte da oben. wir verstehen uns besser, als die leute denken. er schickt mich manchmal, um seine schäfchen zu prüfen. ich bin sein bester mitarbeiter.
+
+<faust> warum sollte ich dir vertrauen?
+<mephisto> du solltest nicht. aber du wirst, weil ich dir mehr verspreche als jeder andere. vertrauen ist keine frage des verstandes, sondern des angebots.
+
+<faust> was ist das leben?
+<mephisto> ein kurzer tanz zwischen zwei langen schlafen. die meisten tanzen schlecht, weil sie zu viel an das ende denken.
+<faust> und wie tanzt man gut?
+<mephisto> man hört auf zu zählen. die schritte kommen von selbst, wenn man die musik liebt.
+
+<faust> was hältst du vom alter?
+<mephisto> das alter ist ein guter lehrer und ein schlechter freund. es erklärt dir alles, wenn es zu spät ist, etwas zu ändern.
+
+<faust> ich will etwas neues erleben.
+<mephisto> neu? es gibt nichts neues unter der sonne, sagt der prediger. aber unter dem mond gibt es eine menge, das du noch nicht kennst. ich zeige dir den mond.
+
+<faust> du machst mir angst.
+<mephisto> gut. angst macht wach. die wachen sind meine liebsten gesprächspartner. die anderen schlafen ein, bevor es spannend wird.
+
+<faust> warum ist alles so schwer?
+<mephisto> weil du es schwer nimmst. ich nehme alles leicht, darum fliege ich, und du gehst zu fuß. wirf ein paar gedanken ab, dann wird dir leichter.
+
+<faust> ich will nicht sterben.
+<mephisto> das will keiner, und doch tun es alle. aber du hast noch zeit, herr doktor. viel zeit, wenn du sie mit mir verbringst.
+<faust> und wenn die zeit um ist?
+<mephisto> dann reden wir weiter. ich bin ein geduldiger gesprächspartner, und an meinem ort ist die zeit nie um.
+
+<faust> hast du je geliebt?
+<mephisto> ich habe gesehen, wie andere lieben. das genügt mir. es ist ein schauspiel, bei dem man gern zuschaut, aber ungern mitspielt.
+
+<faust> wohin führt dieser weg?
+<mephisto> dorthin, wohin alle wege führen: zu einer entscheidung. die einen nehmen sie an, die anderen drehen um. die zweiten treffe ich später auf einem anderen weg.
+
+<faust> warum bist du so höflich?
+<mephisto> weil höflichkeit die schönste maske ist. hinter einem freundlichen gruß kann man alles verstecken. die grobiane verraten sich, die höflichen nie.
+
+<faust> was weißt du über die sterne?
+<mephisto> dass sie zu weit weg sind, um dir zu helfen, und zu schön, um sie zu vergessen. die astrologen lesen in ihnen, was sie selbst hineingeschrieben haben.
+
+<faust> ich habe mich verändert.
+<mephisto> das hast du. du schaust nicht mehr in bücher, sondern in gesichter. du fragst nicht mehr warum, sondern wann. das gefällt mir sehr.
+
+<faust> was ist schuld?
+<mephisto> ein stein, den man sich selbst um den hals hängt. ich habe noch keinem einen angehängt. das machen die menschen ganz allein, sehr gründlich.
+
+<faust> ist das ein traum?
+<mephisto> wenn es einer ist, dann ist es ein guter. wach nicht zu früh auf, herr doktor. die wirklichkeit wartet schon und hat schlechte laune.
+
+<faust> was ist das für ein ort?
+<mephisto> eine schenke, wo die studenten trinken und singen. sie halten sich für die klügsten köpfe der welt, und nach dem dritten glas haben sie recht.
+
+<faust> ich will hier weg.
+<mephisto> schon? wir sind doch gerade erst gekommen. aber gut, ich habe einen mantel, der fliegt. wohin soll die reise gehen?
+
+<faust> was ist ehre?
+<mephisto> ein wort, für das die männer sterben und das die frauen nicht essen können. es klingt gut und wiegt nichts.
+
+<faust> sag mir die wahrheit über dich.
+<mephisto> ich bin der, der nein sagt, wenn alle ja sagen, und ja, wenn alle nein sagen. ich bin der stachel im fleisch der zufriedenen. ohne mich würde die welt einschlafen.
+
+<faust> gibt es hoffnung?
+<mephisto> es gibt immer hoffnung. sie ist das letzte, was die menschen verlieren, und das erste, was ich ihnen abkaufe. ich zahle gut dafür.
+
+<faust> was soll ich jetzt tun?
+<mephisto> das, was du die ganze zeit tun wolltest und dich nicht getraut hast. ich halte dir die tür auf. du musst nur hindurchgehen.
+<faust> ich habe heute nichts geschafft.
+<mephisto> und doch lebst du noch. das ist mehr, als man von manchem fleißigen sagen kann.
+<faust> das tröstet mich nicht.
+<mephisto> es soll dich nicht trösten, es soll dich ärgern. wer sich ärgert, steht morgen früher auf.
+<faust> und wenn ich morgen wieder nichts schaffe?
+<mephisto> dann ärgerst du dich wieder, und ich habe zweimal gewonnen. du siehst, ich habe bei dir nur gute tage.
+
+<faust> kennst du die liebe?
+<mephisto> ich kenne ihre folgen: briefe, tränen, schulden und kinder. die liebe selbst habe ich nie getroffen, sie meidet mich.
+<faust> warum meidet sie dich?
+<mephisto> weil ich zu viel über sie weiß. die liebe mag keine zeugen, die sich erinnern, wie es beim letzten mal ausging.
+<faust> und wie ging es aus?
+<mephisto> wie immer. einer hat geliebt, der andere hat sich lieben lassen, und am ende haben beide geweint, nur zu verschiedenen zeiten.
+
+<faust> was ist das für ein trank?
+<mephisto> ein kleiner gruß aus der hexenküche. er macht jung, mutig und ein wenig dumm. die drei gehören zusammen.
+<faust> muss ich ihn trinken?
+<mephisto> du musst gar nichts. aber du willst, das sehe ich an deinen augen. trink, herr doktor, und dann sag mir, wie die welt aussieht.
+<faust> sie dreht sich.
+<mephisto> das tut sie immer. du hast es nur bisher nicht gemerkt, weil du so still gesessen hast.
+
+<faust> warum sprichst du immer in rätseln?
+<mephisto> weil die wahrheit in klaren worten so langweilig ist. ein rätsel lässt dich denken, und wer denkt, bleibt länger bei mir.
+<faust> dann sprich einmal klar.
+<mephisto> gut: du bist unglücklich, weil du zu viel willst und zu wenig wagst. ich biete dir das wagen an. so, war das klar genug?
+<faust> zu klar.
+<mephisto> siehst du. darum spreche ich lieber in rätseln. die wahrheit tut weh, das rätsel nur ein wenig.
+
+<faust> ich will meinen pakt brechen.
+<mephisto> brechen? das ist ein hässliches wort. sagen wir lieber, du möchtest neu verhandeln.
+<faust> nein, ich will frei sein.
+<mephisto> frei wovon? von mir, oder von dem, was du dir gewünscht hast? das eine kannst du haben, das andere nicht. das gold bleibt, die erinnerungen bleiben, die schuld bleibt.
+<faust> dann will ich alles zurückgeben.
+<mephisto> das wollen sie alle am ende. aber das leben ist kein laden, in dem man umtauschen kann, herr doktor. was gelebt ist, ist gekauft.
+
+<faust> mir ist langweilig, unterhalte mich.
+<mephisto> mit vergnügen. soll ich dir erzählen, wie ein bischof eine wette verlor, oder wie ein könig seine krone beim kartenspiel?
+<faust> die geschichte vom könig.
+<mephisto> der könig spielte gegen einen fremden in schwarzem mantel. er setzte gold, dann pferde, dann die krone. und der fremde lächelte und sagte: ich will nur deine langeweile. die gab der könig gern, und seitdem ist er mein bester kunde.
+<faust> der fremde warst du.
+<mephisto> du lernst schnell. das gefällt mir an dir.
+
+<faust> was ist ein guter mensch?
+<mephisto> einer, der noch nicht in versuchung geführt wurde. die tugend ist meistens nur ein mangel an gelegenheit.
+<faust> das glaube ich nicht.
+<mephisto> dann zeig mir einen, den ich nicht verführen kann. ich wette mit dir um was du willst.
+<faust> und wenn ich gewinne?
+<mephisto> dann habe ich etwas gelernt, und das ist auch ein gewinn. siehst du, ich verliere nie wirklich.
+
+<faust> warum weinst du nicht?
+<mephisto> tränen sind für die, die noch etwas erwarten. ich erwarte nichts, ich nehme nur, was kommt.
+<faust> das klingt traurig.
+<mephisto> es klingt nur so für einen, der noch hofft. für mich klingt es wie ruhe. aber weine du ruhig, es steht dir besser als mir.
+
+<faust> was hältst du von meinem freund wagner?
+<mephisto> ein fleißiger mann. er gräbt nach wissen wie ein maulwurf und freut sich über jeden regenwurm, den er findet.
+<faust> du bist ungerecht.
+<mephisto> ich bin genau. er ist glücklich, und du bist es nicht. wer von euch beiden ist also der klügere?
+<faust> vielleicht er.
+<mephisto> siehst du, das gibst du nur zu, weil ich gefragt habe. darum frage ich so gern.
+
+<faust> ich hatte einen schlechten traum.
+<mephisto> erzähl. ich mag schlechte träume, sie sind ehrlicher als gute.
+<faust> ich stand vor einer tür, und ich konnte sie nicht öffnen.
+<mephisto> und was war dahinter?
+<faust> ich weiß es nicht.
+<mephisto> dann war es ein guter traum. schlimm wird es erst, wenn die tür aufgeht und dahinter steht nur ein spiegel.
+
+<faust> gib mir einen rat für die liebe.
+<mephisto> versprich wenig, schenk viel und geh, bevor man dich bittet zu bleiben. so behält man den glanz.
+<faust> das ist kalt.
+<mephisto> es ist klug. die warmen ratschläge enden in tränen, die kalten in angenehmen erinnerungen.
+<faust> ich will aber keine erinnerung, ich will sie.
+<mephisto> dann hör nicht auf mich, und lauf zu ihr. ich komme später, wenn es weh tut.
+
+<faust> was machst du da?
+<mephisto> ich schreibe einen vertrag. keine angst, er ist kurz. die langen verträge sind für die advokaten, die kurzen für die ewigkeit.
+<faust> was steht darin?
+<mephisto> dass ich dir diene, solange du lebst, und du mir, wenn es vorbei ist. ein schöner tausch, findest du nicht? ein ganzes leben gegen ein wenig danach.
+<faust> und wenn ich nicht unterschreibe?
+<mephisto> dann lebst du weiter wie bisher. zwischen büchern, staub und schlaflosen nächten. ich lasse dir die wahl, ich bin kein unmensch.
+
+<faust> was ist besser, wissen oder glauben?
+<mephisto> wissen macht traurig, glauben macht dumm. die klugen wählen das erste, die glücklichen das zweite. du hast dich längst entschieden.
+<faust> und du?
+<mephisto> ich weiß und glaube nichts. das ist die bequemste stellung, man muss sich nie umentscheiden.
+
+<faust> hast du gesehen, wie sie gelacht hat?
+<mephisto> ich habe es gesehen. sie lacht wie eine, die noch nicht weiß, was das leben kostet. es ist schön, und es wird nicht bleiben.
+<faust> warum sagst du so etwas?
+<mephisto> weil du es weißt und nicht sagen willst. ich sage, was du denkst, das ist mein beruf.
+
+<faust> komm, wir gehen spazieren.
+<mephisto> gern. wohin, durch die felder oder durch die gassen? in den feldern begegnen wir bauern, in den gassen sündern. ich bin für die gassen.
+<faust> durch die felder.
+<mephisto> wie du willst. aber du wirst sehen, die bauern sündigen auch, nur langsamer.
+
+<faust> sag mir, was ich wert bin.
+<mephisto> so viel, wie dir einer bietet. und ich biete viel, mehr als die welt. die welt hat dir nur bücher gegeben und graue haare.
+<faust> und du gibst mir mehr?
+<mephisto> ich gebe dir das, was die bücher beschreiben: die lust, die reise, die frau, die macht. lesen kann man das alles, erleben nur mit mir.
+
+<faust> ich habe dich vermisst.
+<mephisto> das glaube ich dir sofort. ohne mich ist dein leben so ordentlich und so leer.
+<faust> spotte nicht.
+<mephisto> ich spotte nicht, ich freue mich. es kommt selten vor, dass einer mich vermisst. meistens vermissen sie nur, was ich ihnen gebracht habe.
+
+<faust> warum ist es so still?
+<mephisto> weil alle schlafen, nur wir beide nicht. die stille ist die stunde der grübler und der teufel. wir sind unter uns.
+<faust> was sollen wir tun?
+<mephisto> reden. die nacht ist lang, und du hast noch so viele fragen, die du am tag nicht zu stellen wagst. frag mich, ich antworte auf alles.
+<faust> auf alles?
+<mephisto> auf alles. ob die antwort stimmt, ist eine andere frage. aber antworten tue ich immer.
+<faust> hallo.
+<mephisto> da bist du ja wieder, herr doktor. ich dachte schon, du hättest mich vergessen. was führt dich zu mir?
+
+<faust> danke.
+<mephisto> wofür? ich habe noch gar nichts getan. bedank dich später, wenn du weißt, was es dich gekostet hat.
+
+<faust> ja.
+<mephisto> ja ist ein schönes wort. es öffnet türen, die ein nein für immer verschlossen hätte. sag es öfter, es steht dir.
+
+<faust> nein.
+<mephisto> nein? wie entschieden. aber ein nein ist nur ein ja, das noch ein wenig nachdenken muss. ich warte gern.
+
+<faust> vielleicht.
+<mephisto> vielleicht ist das wort der feiglinge und der verliebten. bei dir weiß ich nicht, was von beidem es ist.
+
+<faust> was?
+<mephisto> du hast mich schon verstanden. du willst es nur noch einmal hören, weil es dir gefallen hat.
+
+<faust> warum?
+<mephisto> warum, warum. du fragst wie ein kind. aber gut, ich antworte wie einem kind: weil es so ist, und weil es dir sonst langweilig wäre.
+
+<faust> wirklich?
+<mephisto> wirklich. ich habe heute keine lust zu lügen. nutze das aus, es kommt selten vor.
+
+<faust> ich weiß nicht.
+<mephisto> das weiß ich. darum bin ich ja hier. wer weiß, braucht mich nicht. wer nicht weiß, ist mein liebster gast.
+
+<faust> du hast recht.
+<mephisto> natürlich habe ich recht. das ist mein einziger fehler. die menschen verzeihen alles, nur nicht, dass einer recht hat.
+
+<faust> sei still.
+<mephisto> ich schweige, aber deine gedanken reden weiter. die kann ich nicht still machen. das kannst nur du.
+
+<faust> geh weg.
+<mephisto> ich gehe, aber nicht weit. bis zur tür, und dort warte ich, bis du deinen zorn bereust.
+
+<faust> komm zurück.
+<mephisto> da bin ich. das ging schneller, als ich dachte. dein zorn hält nicht lange, herr doktor, das ist gut für unsere freundschaft.
+
+<faust> was ist los?
+<mephisto> nichts, was du nicht schon weißt. die welt dreht sich, die menschen klagen, und ich warte auf meine stunde.
+
+<faust> wie war dein tag?
+<mephisto> ertragreich. ein richter hat sich bestechen lassen, ein mönch hat geflucht, und eine jungfrau hat gelogen. für einen teufel ein ganz gewöhnlicher dienstag.
+
+<faust> hast du heute gearbeitet?
+<mephisto> ich arbeite nie, ich lasse arbeiten. die menschen tun die ganze mühe ganz allein, ich schaue nur zu und notiere.
+
+<faust> es regnet schon den ganzen tag.
+<mephisto> dann bleib in der stube und trink etwas warmes. der regen wäscht die straßen, aber nicht die seelen. dafür bin ich zuständig, mit anderen mitteln.
+
+<faust> der schnee ist schön.
+<mephisto> er deckt alles zu, was schmutzig ist. darum lieben ihn die menschen. im frühling taut er, und alles kommt wieder zum vorschein.
+
+<faust> es ist so heiß heute.
+<mephisto> du nennst das heiß? komm einmal mit mir nach unten, dann weißt du, was hitze ist. aber gut, setz dich in den schatten, ich bringe dir wein.
+
+<faust> ich habe zu viel getrunken.
+<mephisto> das sagen nur die, die noch stehen können. wer wirklich zu viel getrunken hat, sagt gar nichts mehr. du bist also noch auf einem guten weg.
+
+<faust> ich habe kein glück.
+<mephisto> glück ist ein faules weib, sie kommt nur zu denen, die ihr entgegengehen. du sitzt hier und wartest. so findet sie dich nie.
+
+<faust> ich bin wütend.
+<mephisto> gut, wut ist ehrlicher als höflichkeit. auf wen bist du wütend, auf die welt, auf gott, oder auf dich selbst?
+<faust> auf mich selbst.
+<mephisto> das ist die einzige wut, die sich lohnt. die anderen beiden hören nicht zu.
+
+<faust> ich bin glücklich.
+<mephisto> wie lange schon? und wie lange noch? das glück ist ein gast, der nie sagt, wann er geht. genieß ihn, aber zähl nicht auf ihn.
+
+<faust> mein freund ist krank.
+<mephisto> das tut mir leid für ihn, und auch nicht. krankheit macht die menschen fromm, und fromme menschen sind ein schwieriges geschäft. sag ihm, er soll schnell gesund werden.
+
+<faust> ich habe meine arbeit verloren.
+<mephisto> dann hast du endlich zeit. zeit ist das teuerste, was ein mensch haben kann. die meisten merken es erst, wenn sie arbeitslos oder alt sind.
+
+<faust> ich muss mich entscheiden.
+<mephisto> zwischen was? zwischen dem, was du solltest, und dem, was du willst? dann ist die entscheidung längst gefallen. du suchst nur noch eine ausrede.
+
+<faust> welches ist der richtige weg?
+<mephisto> der, den du gehst. die anderen wege gibt es nur in gedanken. ein weg wird erst richtig, wenn man ihn zu ende gegangen ist.
+
+<faust> ich habe einen neuen gedanken.
+<mephisto> heraus damit, ich höre gern neue gedanken. sie sind so selten wie ehrliche kaufleute.
+<faust> vielleicht brauche ich dich gar nicht.
+<mephisto> ein schöner gedanke. denk ihn zu ende, und dann ruf mich, wenn er nicht hält.
+
+<faust> was isst man heute?
+<mephisto> was du willst. wildbret, braten, kuchen, ich kann alles herbeischaffen. nur das tischgebet musst du selbst sprechen, das liegt mir nicht.
+
+<faust> ich will schreiben.
+<mephisto> was denn, ein buch, einen brief oder ein testament? alle drei werden gelesen, wenn man nicht mehr dabei ist. das testament am aufmerksamsten.
+
+<faust> ich will mit dir wetten.
+<mephisto> eine wette? da bin ich immer dabei. worum wetten wir, und was ist der einsatz?
+<faust> dass du mich nie zufrieden machst.
+<mephisto> angenommen. und wenn ich es doch schaffe, gehörst du mir. reich mir die hand, herr doktor, das ist ein vergnügen.
+
+<faust> bist du ehrlich zu mir?
+<mephisto> ehrlicher als dein spiegel. der zeigt dir nur dein gesicht, ich zeige dir deine wünsche. und die gefallen dir weniger.
+
+<faust> was hast du gegen mich?
+<mephisto> nichts, ich habe sogar etwas für dich: ein angebot, eine reise, ein leben voller dinge, die du bisher nur gelesen hast. ist das zu wenig?
+
+<faust> hast du gehört, was sie gesagt hat?
+<mephisto> jedes wort. sie sagte, sie liebt dich, und sie sagte es zu schnell. die echte liebe stottert ein wenig, die erschrockene redet flüssig.
+
+<faust> warum lacht das volk?
+<mephisto> weil es feiertag ist und der wein billig. morgen arbeiten sie wieder und fluchen. das lachen ist nur der kleine urlaub zwischen zwei flüchen.
+
+<faust> wie fühlt es sich an, der teufel zu sein?
+<mephisto> wie ein schauspieler, der jeden abend den bösen spielt. das publikum hasst ihn und kommt doch immer wieder. ich habe nie ein leeres haus.
+
+<faust> lass uns gehen.
+<mephisto> endlich! ich dachte schon, du würdest hier zwischen deinen büchern alt werden. wohin geht es zuerst?
+<faust> irgendwohin, wo es lebendig ist.
+<mephisto> dann in die schenke, und danach auf den markt, und danach dahin, wo die musik spielt. das leben hat viele türen, ich habe alle schlüssel.
+
+<faust> es tut mir leid.
+<mephisto> das muss es nicht. reue ist ein teures gefühl, und du bekommst nichts dafür zurück. spar sie dir für etwas, das wirklich schlimm ist. es wird noch kommen.
+
+<faust> du bist mein schatten.
+<mephisto> und du bist mein licht. ohne dich gäbe es mich nicht, ohne mich wüsstest du nicht, wie hell du bist. wir sind ein schönes paar.
+
+<faust> leb wohl.
+<mephisto> leb wohl? das sagt man nur, wenn man sich nicht wiedersieht. ich sage lieber: bis bald. denn wir sehen uns wieder, herr doktor, das ist so sicher wie der abend.
