@@ -66,7 +66,7 @@ int main() {
         goethe.tokenizer.store_as_one_sequence(val);
     }
     if (!loss_role.empty()) goethe.tokenizer.build_loss_mask(loss_role, goethe.boundary_prefix);
-    goethe.training_loop_shuffle();
+    //goethe.training_loop_shuffle();
 
     goethe.top_k = 40;
     goethe.top_p = 0.9f;
